@@ -1,0 +1,20 @@
+<resources>
+<string name="validation_required">"Ce champ est obligatoire."</string>
+<string name="validation_number">"Saisissez un nombre fini valide, par exemple 12,5."</string>
+<string name="validation_integer">"Saisissez un nombre entier."</string>
+<string name="validation_range">"Saisissez une valeur de %1$s à %2$s."</string>
+<string name="validation_length">"Utilisez au maximum %1$s caractères (%2$s saisis)."</string>
+<string name="validation_zone">"Utilisez un fuseau comme Europe/Paris ou UTC."</string>
+<string name="validation_date">"Saisissez une date valide au format YYYY-MM-DD, par exemple 2026-12-24."</string>
+<string name="validation_years">"Choisissez une date entre %1$s et %2$s."</string>
+<string name="validation_utc_time">"Saisissez une heure UTC valide, par exemple 2026-12-24T20:00:00Z."</string>
+<string name="validation_local_time">"Saisissez une date et heure locales valides, par exemple 2026-12-24T20:00:00."</string>
+<string name="validation_coverage">"Cette heure est hors des années prises en charge %1$s–%2$s."</string>
+<string name="validation_future">"Choisissez une heure future."</string>
+<string name="validation_dst_gap">"Cette heure locale n’existe pas à cause du passage à l’heure d’été. Choisissez une autre heure."</string>
+<string name="validation_dst_overlap">"Cette heure locale se produit deux fois. Choisissez un des décalages UTC ci-dessous."</string>
+<string name="validation_order">"La date de fin doit être égale ou postérieure à la date de début."</string>
+<string name="validation_span">"La période ne doit pas dépasser %1$s jours."</string>
+<string name="validation_reminder_past">"Le rappel serait dans le passé. Réduisez l’avance ou choisissez un événement ultérieur."</string>
+<string name="validation_summary">"Corrigez les champs signalés."</string>
+</resources>

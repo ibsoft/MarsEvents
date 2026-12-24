@@ -37,7 +37,7 @@ internal fun drawMoonInset(canvas:Canvas,data:MoonOverlayData,g:MarsGeometry,rec
         canvas.drawText(if(m.moon==MarsMoon.PHOBOS)"P"else"D",x(m.westArcsec)+4,y(m.northArcsec)-3,p)
     }
     p.color=ink;p.textSize=9f;canvas.drawText("JPL · N ↑  W →",rect.left+6,rect.top+13,p)
-    p.textSize=8f;canvas.drawText("Grey: shadow estimate",rect.left+6,rect.bottom-6,p)
+    p.textSize=8f;canvas.drawText(AppText.get(R.string.ui_724),rect.left+6,rect.bottom-6,p)
 }
 internal fun drawMeridianLabels(canvas:Canvas,g:MarsGeometry,cx:Float,cy:Float,radius:Float,red:Boolean) {
     val pen=Paint(Paint.ANTI_ALIAS_FLAG).apply{color=if(red)Color.RED else Color.rgb(255,215,150);textSize=10f;textAlign=Paint.Align.CENTER}

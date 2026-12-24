@@ -1,0 +1,250 @@
+{
+  "schema": 1,
+  "language": "el",
+  "reviewed": "2026-12-24",
+  "regions": [
+    {
+      "id": "olympus",
+      "file": "landform-olympus.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02805/PIA02805.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02805/PIA02805.jpg",
+      "source": "https://science.nasa.gov/photojournal/major-martian-volcanoes-from-mola-olympus-mons/",
+      "credit": "NASA/MOLA Science Team",
+      "date": "2000-09-07",
+      "sha256": "1676380819eb0e88fa931040112bbf27ab633d1d43ca3eba62cf6f3428f22c75",
+      "pixels": [
+        2100,
+        900
+      ],
+      "bytes": 270868,
+      "title": "Olympus Mons",
+      "summary": "Ένα τεράστιο ασπιδοειδές ηφαίστειο δυτικά της κύριας ανύψωσης της Tharsis.",
+      "body": "Διαδοχικές εκχύσεις λάβας σχημάτισαν το πλατύ ηφαίστειο. Ο απότομος περιφερειακός κρημνός και οι γύρω αποθέσεις καταγράφουν μεγάλες καταρρεύσεις των πλαγιών. Το υψόμετρο ως προς μια επιφάνεια αναφοράς διαφέρει από το ύψος πάνω από τις γύρω πεδιάδες.\n\nROI: συγκρίνετε τις καλδέρες της κορυφής, τον κρημνό και τις περιφερειακές αποθέσεις σε τροχιακές εικόνες. Από τη Γη τα σχετικά νέφη μπορεί να διακρίνονται ευκολότερα από το ανάγλυφο.",
+      "caption": "Ανάγλυφο MOLA πάνω σε εικόνες Viking· κατακόρυφη μεγέθυνση 10:1.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/major-martian-volcanoes-from-mola-olympus-mons/",
+        "https://planetarynames.wr.usgs.gov/Feature/4453"
+      ],
+      "roi": {
+        "latitude": 18.65,
+        "longitudeEast": 226.2,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/4453",
+        "network": "MDIM 2.1",
+        "name": "Olympus Mons"
+      }
+    },
+    {
+      "id": "tharsis",
+      "file": "landform-tharsis.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02049/PIA02049.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02049/PIA02049.jpg",
+      "source": "https://science.nasa.gov/photojournal/regional-view-of-the-tharsis-volcanoes/",
+      "credit": "NASA/JPL/MSSS",
+      "date": "2000-06-07",
+      "sha256": "ce46e6bb83dda4ae68600927a4804d377feb6acbdad2f698b2aadd1be284977e",
+      "pixels": [
+        768,
+        640
+      ],
+      "bytes": 60174,
+      "title": "Ηφαίστεια της Tharsis",
+      "summary": "Τα Arsia, Pavonis και Ascraeus Mons σχηματίζουν μεγάλη ηφαιστειακή αλυσίδα.",
+      "body": "Το Pavonis βρίσκεται κοντά στον ισημερινό. Ο αέρας που ανυψώνεται πάνω από τα ηφαίστεια ψύχεται και μπορεί να σχηματίσει νέφη πάγου νερού. Το ιστορικό λευκό σχήμα W περιλάμβανε νέφη πάνω από αυτά και το Olympus Mons.\n\nROI: συγκρίνετε τις τρεις κορυφές και τη νεφοκάλυψη σε παρόμοια τοπική ηλιακή ώρα. Τα νέφη είναι ατμοσφαιρικά φαινόμενα, όχι χιονισμένες κορυφές.",
+      "caption": "Μωσαϊκό κόκκινου/μπλε φίλτρου του Mars Global Surveyor· τα φωτεινά στοιχεία είναι νέφη.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/regional-view-of-the-tharsis-volcanoes/",
+        "https://planetarynames.wr.usgs.gov/Feature/5947"
+      ],
+      "roi": {
+        "latitude": 0.0,
+        "longitudeEast": 260.0,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/5947",
+        "network": "MDIM 2.0",
+        "name": "Tharsis"
+      }
+    },
+    {
+      "id": "elysium",
+      "file": "landform-elysium.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00412/PIA00412.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00412/PIA00412.jpg",
+      "source": "https://science.nasa.gov/photojournal/elysium/",
+      "credit": "NASA/JPL/USGS",
+      "date": "1998-06-08",
+      "sha256": "ae4fc0eb5e49df6efc04cbbfb485a1e4477ec613baaaf10f181b06479bcfdfe0",
+      "pixels": [
+        2100,
+        2491
+      ],
+      "bytes": 402970,
+      "title": "Ηφαιστειακή περιοχή Elysium",
+      "summary": "Elysium Mons, Hecates Tholus και Albor Tholus.",
+      "body": "Πρόκειται για το δεύτερο μεγάλο ηφαιστειακό σύμπλεγμα του Άρη μετά τη Tharsis. Ηφαιστειακές πεδιάδες περιβάλλουν τα βουνά, ενώ η Elysium Fossae καταγράφει ρηγμάτωση και σχηματισμό τάφρων. Ορισμένα κανάλια υποδεικνύουν αλληλεπίδραση ηφαιστειακής δράσης με υπόγειο νερό ή πάγο.\n\nROI: συγκρίνετε τα ηφαίστεια, τις γύρω πεδιάδες και τις κοντινές τάφρους σε τροχιακές εικόνες.",
+      "caption": "Έγχρωμο σύνθετο Viking με τον βορρά επάνω· συνδυάζει εικόνες διαφορετικής ανάλυσης.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/elysium/",
+        "https://planetarynames.wr.usgs.gov/Feature/1783"
+      ],
+      "roi": {
+        "latitude": 25.02,
+        "longitudeEast": 147.21,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/1783",
+        "network": "MDIM 2.1",
+        "name": "Elysium Mons"
+      }
+    },
+    {
+      "id": "valles",
+      "file": "landform-valles.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00003/PIA00003.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00003/PIA00003.jpg",
+      "source": "https://science.nasa.gov/photojournal/valles-marineris-hemisphere/",
+      "credit": "NASA/JPL/USGS",
+      "date": "1996-06-03",
+      "sha256": "143dacd6a48baad4e9a7ad88dd9ec40d600c436ab0f484fbea2c3fd7bb0d6b4e",
+      "pixels": [
+        6736,
+        6359
+      ],
+      "bytes": 3032049,
+      "title": "Valles Marineris",
+      "summary": "Σύστημα φαραγγιών μήκους περίπου 4.000 km μαζί με τη Noctis Labyrinthus.",
+      "body": "Ο εφελκυσμός του φλοιού που συνδέεται με την ανύψωση της Tharsis συνέβαλε στο άνοιγμα αυτού του τεράστιου συστήματος. Κατολισθήσεις και αποθέσεις τροποποίησαν αργότερα τα τοιχώματα και τους πυθμένες. Δεν σχηματίστηκε απλώς από ένα ποτάμι όπως το Grand Canyon.\n\nROI: εξετάστε στρωματωμένα τοιχώματα, αποθέσεις κατολισθήσεων και ενώσεις φαραγγιών σε τροχιακές εικόνες. Ο μικρός τηλεσκοπικός δίσκος δεν αποκαλύπτει τόσο λεπτό ανάγλυφο.",
+      "caption": "Μωσαϊκό ημισφαιρίου από Viking· ενισχυμένα χρώματα και εξομαλυμένη φωτεινότητα.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/valles-marineris-hemisphere/",
+        "https://science.nasa.gov/resource/the-grand-canyon-of-mars-valles-marineris/",
+        "https://planetarynames.wr.usgs.gov/Feature/6288"
+      ],
+      "roi": {
+        "latitude": -14.01,
+        "longitudeEast": 301.41,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/6288",
+        "network": "MDIM 2.1",
+        "name": "Valles Marineris"
+      }
+    },
+    {
+      "id": "hellas",
+      "file": "landform-hellas.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia21/pia21570/PIA21570.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia21/pia21570/PIA21570.jpg",
+      "source": "https://science.nasa.gov/photojournal/to-great-depths/",
+      "credit": "NASA/JPL-Caltech/Univ. of Arizona",
+      "date": "2017-03-22",
+      "sha256": "1efbacada98995e2dc32ebfbfc77c136572bb28a814e380be69e13e621c4364c",
+      "pixels": [
+        2880,
+        1800
+      ],
+      "bytes": 900989,
+      "title": "Λεκάνη Hellas",
+      "summary": "Αρχαία λεκάνη πρόσκρουσης διαμέτρου περίπου 2.300 km.",
+      "body": "Ο χαμηλός πυθμένας μπορεί να κρύβεται από πάχνη, νέφη πάγου νερού και σκόνη. Η προέλευση του παράξενου κυψελοειδούς εδάφους στην ανατολική Hellas παραμένει αδιευκρίνιστη. Η φωτεινή όψη της Hellas δεν αποδεικνύει από μόνη της ενεργή θύελλα σκόνης.\n\nROI: συγκρίνετε τη φωτεινότητα σε διαδοχικές ημερομηνίες και εξετάστε τις στρώσεις του πυθμένα σε εικόνες διαστημικών αποστολών.",
+      "caption": "Λεπτομέρεια HiRISE της ανατολικής Hellas· βορράς επάνω, κλίμακα προβολής 50 cm/pixel.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/to-great-depths/",
+        "https://planetarynames.wr.usgs.gov/Feature/2429"
+      ],
+      "roi": {
+        "latitude": -39.67,
+        "longitudeEast": 70.0,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/2429",
+        "network": "MDIM 2.0",
+        "name": "Hellas"
+      }
+    },
+    {
+      "id": "gale",
+      "file": "landform-gale.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia15/pia15292/PIA15292.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia15/pia15292/PIA15292.jpg",
+      "source": "https://science.nasa.gov/photojournal/mount-sharp-inside-gale-crater-mars/",
+      "credit": "NASA/JPL-Caltech/ESA/DLR/FU Berlin/MSSS",
+      "date": "2012-03-28",
+      "sha256": "acb4bfa3ab613f275e090913db531d5f454bc414a6fd66bee55f71f99492a58a",
+      "pixels": [
+        2560,
+        1440
+      ],
+      "bytes": 297358,
+      "title": "Κρατήρας Gale και Mount Sharp",
+      "summary": "Ένα στρωματωμένο βουνό μέσα σε κρατήρα πλάτους περίπου 154 km.",
+      "body": "Το Mount Sharp, με επίσημη ονομασία Aeolis Mons, υψώνεται περίπου 5,5 km πάνω από τον πυθμένα στη σύγκριση της πηγής. Οι ιζηματογενείς στρώσεις του διατηρούν αλλαγές περιβάλλοντος μετά την πρόσκρουση που σχημάτισε τον Gale. Το Curiosity μελετά αυτό το γεωλογικό αρχείο.\n\nROI: εξετάστε στρωματωμένες πλαγιές και μεταβάσεις μεταξύ αποθέσεων σε εικόνες rover και τροχιακών σκαφών. Δεν είναι ασπιδοειδές ηφαίστειο.",
+      "caption": "Προοπτική από τροχιακά δεδομένα χωρίς κατακόρυφη μεγέθυνση· τα στοιχεία σχεδιασμού του 2012 είναι ιστορικά.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/mount-sharp-inside-gale-crater-mars/",
+        "https://science.nasa.gov/photojournal/curiosity-looks-downslope-from-the-sulfate-unit/",
+        "https://planetarynames.wr.usgs.gov/Feature/2071"
+      ],
+      "roi": {
+        "latitude": -5.37,
+        "longitudeEast": 137.81,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/2071",
+        "network": "MDIM 2.1",
+        "name": "Gale"
+      }
+    },
+    {
+      "id": "syrtis",
+      "file": "landform-syrtis.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia01/pia01592/PIA01592.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia01/pia01592/PIA01592.jpg",
+      "source": "https://science.nasa.gov/photojournal/a-closer-hubble-encounter-with-mars-syrtis-major/",
+      "credit": "Steve Lee (University of Colorado), Jim Bell (Cornell University), Mike Wolff (Space Science Institute), and NASA",
+      "date": "1999-08-23",
+      "sha256": "5e6bce1a4de639146a4b31908a8f1274affef965470e4d47ee396f2365f518c2",
+      "pixels": [
+        800,
+        800
+      ],
+      "bytes": 28494,
+      "title": "Syrtis Major",
+      "summary": "Χαρακτηριστική σκοτεινή περιοχή με ηφαιστειακό έδαφος.",
+      "body": "Σκοτεινές βασαλτικές επιφάνειες έρχονται σε αντίθεση με τη φωτεινότερη σκόνη. Οι άνεμοι ανακατανέμουν τη σκόνη και αλλάζουν την όψη της περιοχής· δεν πρόκειται για βλάστηση. Η Hellas βρίσκεται νοτιότερα.\n\nROI: συγκρίνετε το σκοτεινό περίγραμμα και τη φωτεινή Hellas σε παρόμοια γεωμετρία παρατήρησης. Ατμοσφαιρική αχλύς, σκόνη και γήινο seeing επηρεάζουν την αντίθεση.",
+      "caption": "Έγχρωμο σύνθετο Hubble με τρία φίλτρα, Απρίλιος–Μάιος 1999· η Hellas είναι φωτεινή στα νότια.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/a-closer-hubble-encounter-with-mars-syrtis-major/",
+        "https://science.nasa.gov/resource/syrtis-major/",
+        "https://planetarynames.wr.usgs.gov/Feature/5795"
+      ],
+      "roi": {
+        "latitude": 9.88,
+        "longitudeEast": 70.0,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/5795",
+        "network": "MDIM 2.0",
+        "name": "Syrtis Major"
+      }
+    },
+    {
+      "id": "jezero",
+      "file": "landform-jezero.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24921/PIA24921.jpg",
+      "asset_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia24/pia24921/PIA24921.jpg?w=1280&h=359&fit=clip",
+      "source": "https://science.nasa.gov/photojournal/detailed-panorama-of-mars-jezero-crater-delta/",
+      "credit": "NASA/JPL-Caltech/ASU/MSSS",
+      "date": "2022-09-14",
+      "sha256": "166e6f7d9a00231ddd0135e1ca03350269adae3ae4997fb647dd1d49ec1571a6",
+      "pixels": [
+        1280,
+        359
+      ],
+      "bytes": 93726,
+      "title": "Δέλτα του κρατήρα Jezero",
+      "summary": "Ιζήματα από αρχαίο ποτάμι που κατέληγε σε λίμνη.",
+      "body": "Οι στρωματωμένες αποθέσεις καταγράφουν μεταφορά και εναπόθεση ιζημάτων. Το Perseverance μελετά πετρώματα και παλαιά περιβάλλοντα στην περιοχή. Ένα περιβάλλον που θα μπορούσε να υποστηρίξει ζωή δεν αποδεικνύει ότι υπήρξε ζωή.\n\nROI: εξετάστε τη στρωμάτωση του μετώπου του δέλτα, διαβρωμένα υπολείμματα και αλλαγές στο μέγεθος των κόκκων σε εικόνες rover.",
+      "caption": "Πανόραμα Mastcam-Z με ενισχυμένα χρώματα, Ιούνιος 2022· προεπισκόπηση NASA με σύνδεσμο στο πρωτότυπο.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/detailed-panorama-of-mars-jezero-crater-delta/",
+        "https://planetarynames.wr.usgs.gov/Feature/14300"
+      ],
+      "roi": {
+        "latitude": 18.21,
+        "longitudeEast": 77.62,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/14300",
+        "network": "MDIM 2.1",
+        "name": "Jezero"
+      }
+    }
+  ]
+}

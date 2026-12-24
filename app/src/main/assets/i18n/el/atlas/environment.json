@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "language": "el",
+  "reviewed": "2026-12-24",
+  "regions": [
+    {
+      "id": "soil",
+      "file": "landform-soil.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia16/pia16174/PIA16174.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia16/pia16174/PIA16174.jpg",
+      "source": "https://science.nasa.gov/photojournal/wind-blown-martian-sand/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2012-10-30",
+      "sha256": "85e4078accd1b88255531705ce572bf95c414a8f3523281e6b4b867c7429c6b2",
+      "pixels": [
+        2316,
+        1152
+      ],
+      "bytes": 530146,
+      "title": "Έδαφος, άμμος και ρεγόλιθος",
+      "summary": "Το χαλαρό επιφανειακό υλικό καταγράφει τη γεωλογία και τη δράση του ανέμου.",
+      "body": "Ο ρεγόλιθος περιλαμβάνει θραύσματα πετρωμάτων, άμμο και λεπτή σκόνη. Σε δείγματα άμμου υπάρχουν βασαλτικά ορυκτά, ενώ ο οξειδωμένος σίδηρος συμβάλλει στην κόκκινη όψη του Άρη. Το αρειανό έδαφος δεν είναι συνηθισμένο εύφορο χώμα και ένα δείγμα δεν περιγράφει ολόκληρο τον πλανήτη.\n\nROI: η Rocknest στον Gale δείχνει υλικό ταξινομημένο από τον άνεμο. Συγκρίνετε χονδρούς κόκκους, λεπτή σκόνη και προστατευμένες αποθέσεις. Οι κόκκοι δεν διακρίνονται από τη Γη.",
+      "caption": "Mastcam του Curiosity στη Rocknest: αρχικά χρώματα αριστερά, ισορροπία λευκού για γήινο φωτισμό δεξιά.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/wind-blown-martian-sand/",
+        "https://science.nasa.gov/mars/facts/",
+        "https://mars.nasa.gov/files/msl/2014-MSL-extended-mission-plan.pdf"
+      ]
+    },
+    {
+      "id": "storms",
+      "file": "landform-storms.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22487/PIA22487.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22487/PIA22487.jpg",
+      "source": "https://science.nasa.gov/photojournal/mars-before-and-after-dust-storm/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2018-07-19",
+      "sha256": "432670669985f22c254839064d1538fcbc14a2e696bafa8714b33c4a3ac3c4e2",
+      "pixels": [
+        1816,
+        1024
+      ],
+      "bytes": 48309,
+      "title": "Θύελλες σκόνης και κίνηση άμμου",
+      "summary": "Τοπικές θύελλες μπορούν να εξελιχθούν σε περιφερειακά ή σχεδόν πλανητικά φαινόμενα.",
+      "body": "Η αιωρούμενη λεπτή σκόνη μειώνει το ηλιακό φως και αλλάζει τη θέρμανση της ατμόσφαιρας. Η άμμος κινείται κοντύτερα στο έδαφος· η πλανητική αχλύς δεν είναι τείχος αιωρούμενης άμμου. Μεγάλα φαινόμενα ευνοούνται τη νότια άνοιξη και το καλοκαίρι, αλλά όχι κάθε αρειανό έτος.\n\nROI: συγκρίνετε Hellas, Syrtis Major και γειτονικές περιοχές σε διαδοχικές ημερομηνίες. Αναζητήστε εξάπλωση φωτεινής σκόνης και μείωση αντίθεσης, ελέγχοντας seeing και επεξεργασία. Δεν παρέχεται ζωντανή πρόγνωση θυελλών.",
+      "caption": "Σύγκριση MRO MARCI πριν και κατά το φαινόμενο σκόνης του 2018· ιστορική στατική εικόνα.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/mars-before-and-after-dust-storm/",
+        "https://www.jpl.nasa.gov/news/storm-chasers-on-mars-searching-for-dusty-secrets/",
+        "https://www.nasa.gov/missions/martian-dust-could-help-explain-water-loss-plus-other-learnings-from-global-storm/"
+      ]
+    },
+    {
+      "id": "devils",
+      "file": "landform-devils.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26574/PIA26574.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26574/PIA26574.jpg",
+      "source": "https://science.nasa.gov/photojournal/dust-devil-photobombs-perseverances-selfie/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2025-05-21",
+      "sha256": "36484bc7acaffc2c65327c51c9628f93bfb088f7a46e7792bc4f06e1a10a41ae",
+      "pixels": [
+        12033,
+        7168
+      ],
+      "bytes": 8381083,
+      "title": "Dust devils — στρόβιλοι σκόνης",
+      "summary": "Περιστρεφόμενοι στρόβιλοι που ανυψώνουν επιφανειακή σκόνη.",
+      "body": "Το ηλιοθερμαινόμενο έδαφος θερμαίνει τον αέρα πάνω του. Ο ανερχόμενος αέρας μπορεί να οργανωθεί σε περιστρεφόμενο στρόβιλο, ορατό όταν μεταφέρει σκόνη. Τα dust devils εμφανίζονται και σε καθαρό καιρό και μπορεί να αφήσουν σκοτεινά ίχνη απομακρύνοντας φωτεινότερη σκόνη. Διαφέρουν από τις περιφερειακές θύελλες.\n\nROI: εξετάστε ίχνη και στενές στήλες σε εικόνες rover ή τροχιακών σκαφών. Με συνηθισμένα επίγεια τηλεσκόπια δεν διακρίνονται μεμονωμένα dust devils.",
+      "caption": "Selfie του Perseverance, 10 Μαΐου 2025: dust devil περίπου 5 km μακριά, αριστερά του rover· μωσαϊκό ενισχυμένων χρωμάτων.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/dust-devil-photobombs-perseverances-selfie/",
+        "https://science.nasa.gov/photojournal/dust-devils-in-gusev-crater-sol-463/"
+      ]
+    },
+    {
+      "id": "magnetic",
+      "file": "landform-magnetic.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02008/PIA02008.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02008/PIA02008.jpg",
+      "source": "https://science.nasa.gov/photojournal/magnetic-strips-preserve-record-of-ancient-mars/",
+      "credit": "NASA, Jack Connerney, Mario Acuna, Carol Ladd",
+      "date": "1999-05-03",
+      "sha256": "5d6542c9f85a07d0f69606b2088bade43b5d7c767af54ade3834cbc8ec920c56",
+      "pixels": [
+        1152,
+        879
+      ],
+      "bytes": 147884,
+      "title": "Μαγνητικά πεδία και ηλιακός άνεμος",
+      "summary": "Αρχαίος μαγνητισμός στον φλοιό χωρίς παγκόσμιο πεδίο όπως της Γης.",
+      "body": "Ο Άρης δεν διαθέτει σήμερα παγκόσμιο μαγνητικό πεδίο από ενεργό δυναμό. Μαγνητισμένα πετρώματα, ιδιαίτερα στα αρχαία νότια εδάφη, διατηρούν ενδείξεις παλαιών πεδίων. Ο ηλιακός άνεμος αλληλεπιδρά με την ιονόσφαιρα και δημιουργεί επαγόμενο μαγνητικό περιβάλλον. Η ατμοσφαιρική διαφυγή περιλαμβάνει πολλές διεργασίες.\n\nROI: μελετήστε τον μαγνητικό χάρτη Terra Cimmeria–Terra Sirenum. Οι ζώνες δεν είναι ορατές λωρίδες στο έδαφος και δεν αποδεικνύουν μόνες τους τεκτονική πλακών.",
+      "caption": "Μαγνητικός χάρτης MGS: ψευδή κόκκινα και μπλε χρώματα δηλώνουν αντίθετες κατευθύνσεις πεδίου, όχι χρώματα εδάφους.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/magnetic-strips-preserve-record-of-ancient-mars/",
+        "https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/"
+      ]
+    },
+    {
+      "id": "atmosphere",
+      "file": "landform-atmosphere.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26519/PIA26519.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26519/PIA26519.jpg",
+      "source": "https://science.nasa.gov/photojournal/curiosity-views-twilight-clouds/",
+      "credit": "NASA/JPL-Caltech/MSSS/SSI",
+      "date": "2025-02-11",
+      "sha256": "539eb74bcb5e6bd09d8d7f3d4ddd54b3e3e0e077a316ba2415d072f407a365be",
+      "pixels": [
+        572,
+        1001
+      ],
+      "bytes": 43142,
+      "title": "Ατμόσφαιρα, νέφη και πίεση",
+      "summary": "Αραιή ατμόσφαιρα με κυρίαρχο το διοξείδιο του άνθρακα.",
+      "body": "Πάνω από 95% της ατμόσφαιρας είναι CO₂, με μικρότερες ποσότητες αζώτου και αργού. Η επιφανειακή πίεση είναι συνήθως κάτω από 1% της γήινης στο επίπεδο της θάλασσας και αλλάζει με υψόμετρο και εποχή. Τα νέφη περιέχουν πάγο νερού ή, ψηλότερα και σε χαμηλότερες θερμοκρασίες, πάγο CO₂.\n\nROI: συγκρίνετε αχλύ στο χείλος, πολικές νεφώσεις και νέφη ηφαιστείων. Οι εικόνες λυκόφωτος από rover δείχνουν λεπτομέρειες. Τα εικονιζόμενα νέφη CO₂ εκτιμήθηκαν στα 60–80 km πάνω από τον Gale.",
+      "caption": "Νέφη λυκόφωτος από το Curiosity, 17 Ιανουαρίου 2025· ενισχυμένα χρώματα και τρεις γωνίες κρυμμένες από τον τροχό φίλτρων.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/curiosity-views-twilight-clouds/",
+        "https://science.nasa.gov/mars/facts/",
+        "https://science.nasa.gov/wp-content/uploads/2024/03/44747_MSL-Landing.pdf"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<resources>
+<string name="extra_0">"προγραμματισμένο"</string>
+<string name="extra_1">"έληξε"</string>
+<string name="extra_2">"απορρίφθηκε"</string>
+<string name="extra_3">"απορρίφθηκε η άδεια"</string>
+<string name="extra_4">"σε σίγαση"</string>
+<string name="extra_5">"παραδόθηκε"</string>
+<string name="extra_6">"ήρεμος"</string>
+<string name="extra_7">"κανονικός"</string>
+<string name="extra_8">"ενεργός"</string>
+<string name="extra_9">"υψηλός"</string>
+<string name="extra_10">"Ανεξάρτητη αριθμητική αναζήτηση · πειραματική"</string>
+<string name="extra_11">"Planetary Events · δημοσιευμένη βασική ημερομηνία περιόδου"</string>
+<string name="extra_12">"Ανεξάρτητο μοντέλο Astronomy Engine / NASA Mars24"</string>
+<string name="extra_13">"JPL DE421 / IAU 2015 · εποχικός πίνακας 2 ωρών Planetary Events"</string>
+<string name="extra_14">"Μέγιστη φάση: γωνία φάσης 37.9°, φωτισμός 89%, έλλειμμα 0.72″"</string>
+<string name="extra_15">"Western quadrature — ο Άρης βρίσκεται 90° δυτικά του Ήλιου"</string>
+<string name="extra_16">"Ls 45° — σχηματισμός νεφικής ζώνης αφηλίου"</string>
+<string name="extra_17">"Άρης σε στάση: αρχή ανάδρομης κίνησης"</string>
+<string name="extra_18">"Αντίθεση του Άρη"</string>
+<string name="extra_19">"Ελάχιστη απόσταση Γης–Άρη (0.678 au, 101.4 εκατομμύρια km)"</string>
+<string name="extra_20">"Άρης στο αφήλιο (Ls ≈ 71°)"</string>
+<string name="extra_21">"Άρης σε στάση: τέλος ανάδρομης κίνησης"</string>
+<string name="extra_22">"Ls 90° — βόρειο θερινό ηλιοστάσιο στον Άρη"</string>
+<string name="extra_23">"Eastern quadrature — ο Άρης βρίσκεται 90° ανατολικά του Ήλιου"</string>
+<string name="extra_24">"Μέγιστη φάση: γωνία φάσης 38.4°, φωτισμός 89%, έλλειμμα 0.75″"</string>
+<string name="extra_25">"Αρχικό μήνυμα παρόχου"</string>
+<string name="extra_26">"Πειραματική, ανεξάρτητα υπολογισμένη πρόβλεψη MarsEvents."</string>
+<string name="extra_27">"Πειραματικός υπολογισμός διάβασης. Astronomy Engine 2.1.19 (MIT). Η τοποθεσία αποκρύπτεται."</string>
+<string name="extra_28">"Πρωτότυπα έγγραφα πηγών και αδειών"</string>
+</resources>

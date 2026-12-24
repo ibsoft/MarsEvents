@@ -84,7 +84,7 @@ internal class Mp4Writer(file:File,private val width:Int,private val height:Int)
         while(true) {
             val index=encoder.dequeueOutputBuffer(info,if(end)10_000L else 0L)
             when {
-                index==MediaCodec.INFO_TRY_AGAIN_LATER->{if(!end)return;check(System.nanoTime()<deadline){"Video encoder did not finish"}}
+                index==MediaCodec.INFO_TRY_AGAIN_LATER->{if(!end)return;check(System.nanoTime()<deadline){AppText.get(R.string.ui_400)}}
                 index==MediaCodec.INFO_OUTPUT_FORMAT_CHANGED->{check(!started);track=output.addTrack(encoder.outputFormat);output.start();started=true}
                 index>=0->{
                     val buffer=checkNotNull(encoder.getOutputBuffer(index))

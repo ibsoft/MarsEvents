@@ -71,8 +71,8 @@ import kotlin.math.*
             if(section==5) item {Column(verticalArrangement=Arrangement.spacedBy(12.dp)) {CampaignView(site,instant,red,onTime)}}
             if(section==0) {
             item {MarsDisk(geometry,red,zoom,rotation,mirror,{zoom=(zoom*it).coerceIn(0.5f,4f)},Modifier.fillMaxWidth().height(300.dp),showGrid=schematic,showFeatures=features,pan=Offset(panX,panY),onPan={panX=(panX+it.x).coerceIn(-1.5f,1.5f);panY=(panY+it.y).coerceIn(-1.5f,1.5f)},magnetic=magnetic,guides=guides,exaggeration=exaggeration,moons=moons)}
-            item {FilterChip(moons,{moons=!moons},label={Text("Phobos & Deimos · orbit overview")})}
-            if(moons)item {Text("P: Phobos · D: Deimos. Grey indicates an approximate cylindrical shadow; hollow points are behind Mars. JPL positions: 2026–2027.",style=MaterialTheme.typography.bodySmall)}
+            item {FilterChip(moons,{moons=!moons},label={Text(AppText.get(R.string.ui_758))})}
+            if(moons)item {Text(AppText.get(R.string.ui_759),style=MaterialTheme.typography.bodySmall)}
             item {FilterChip(schematic,{schematic=!schematic},label={Text(stringResource(R.string.schematic_mode))})}
             item {FilterChip(magnetic,{magnetic=!magnetic},label={Text(stringResource(R.string.magnetic_map))})}
             item {FilterChip(guides,{guides=!guides},label={Text(stringResource(R.string.height_guides))})}
@@ -87,7 +87,7 @@ import kotlin.math.*
                 TextButton(onClick={onPause();rangeStart?.let{onTime(it)}}){Text(stringResource(R.string.stop))}
                 listOf(1L,60L,600L,3600L,21600L).forEach {v->FilterChip(selected=speed==v,onClick={onSpeed(v)},label={Text("${v}×")},modifier=Modifier.padding(3.dp))}
             }}
-            item {Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(6.dp)){listOf(1,3,7).forEach {days->FilterChip(rangeDays==days,{onPause();rangeDays=days;rangeAnchor=night?.start?.toString()},label={Text("$days night${if(days==1)"" else "s"}")})}}}
+            item {Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(6.dp)){listOf(1,3,7).forEach {days->FilterChip(rangeDays==days,{onPause();rangeDays=days;rangeAnchor=night?.start?.toString()},label={Text(stringResource(R.string.nights_count,days))})}}}
             if(rangeStart!=null&&rangeEnd!=null) item {
                 Text("${displayTime(rangeStart,site,utc)} → ${displayTime(rangeEnd,site,utc)}",style=MaterialTheme.typography.bodySmall)
                 val duration=Duration.between(rangeStart,rangeEnd).toMillis().toFloat()
@@ -115,9 +115,9 @@ import kotlin.math.*
                 data.positions.find {it.target==org.marsevents.core.Target.MARS}?.let {p->
                     Text(stringResource(R.string.equatorial_metrics,number(p.rightAscensionHours,5),number(p.declination,4)))
                 }
-                Text("Local solar time at disk centre: ${number(geometry.localSolarTimeHours,2)} h · ${if(geometry.localSolarTimeHours>12)"evening terminator" else "morning terminator"}")
-                geometry.geocentricRightAscensionHours?.let{Text("Geocentric RA ${number(it,5)} h · Dec ${number(geometry.geocentricDeclination ?: 0.0,4)}°")}
-                Text(geometry.source,style=MaterialTheme.typography.bodySmall)
+                Text(AppText.get(R.string.ui_763, number(geometry.localSolarTimeHours,2), if(geometry.localSolarTimeHours>12)AppText.get(R.string.ui_761) else AppText.get(R.string.ui_762)))
+                geometry.geocentricRightAscensionHours?.let{Text(AppText.get(R.string.ui_764, number(it,5), number(geometry.geocentricDeclination ?: 0.0,4)))}
+                Text(AppText.known(geometry.source),style=MaterialTheme.typography.bodySmall)
                 Text(stringResource(R.string.season_model_note),style=MaterialTheme.typography.bodySmall)
                 if(TimeScales.extrapolated(instant)) Text(stringResource(R.string.leap_extrapolated),color=MaterialTheme.colorScheme.error)
             }}}

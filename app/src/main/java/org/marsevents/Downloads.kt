@@ -72,26 +72,26 @@ internal fun imageExport(g:MarsGeometry,map:MarsSurface):ByteArray {
     c.drawText("MarsEvents",60f,90f,p)
     val globe=renderMarsBitmap(g,false,1000,map);c.drawBitmap(globe,100f,150f,null);globe.recycle()
     p.color=Color.WHITE;p.textSize=26f;c.drawText(g.instant.toString(),60f,1200f,p)
-    p.textSize=22f;c.drawText("Geocentric, north up. Astronomy Engine 2.1.19 / IAU",60f,1250f,p)
-    c.drawText("Illustrative map: Solar System Scope / INOVE, CC BY 4.0.",60f,1290f,p)
+    p.textSize=22f;c.drawText(AppText.get(R.string.ui_703),60f,1250f,p)
+    c.drawText(AppText.get(R.string.ui_704),60f,1290f,p)
     return ByteArrayOutputStream().use {b.compress(Bitmap.CompressFormat.PNG,100,it);b.recycle();it.toByteArray()}
 }
 internal fun reportExport(data:ScreenData,map:MarsSurface):ByteArray {
     val doc=PdfDocument();val page=doc.startPage(PdfDocument.PageInfo.Builder(595,842,1).create());val c=page.canvas
     val p=Paint(Paint.ANTI_ALIAS_FLAG).apply {color=Color.BLACK;textSize=26f}
-    c.drawText("MarsEvents observation geometry",36f,54f,p);p.textSize=11f
+    c.drawText(AppText.get(R.string.ui_705),36f,54f,p);p.textSize=11f
     val g=(data.geometry as? Calculation.Available)?.value
     if(g!=null) {
         c.drawText(g.instant.toString(),36f,82f,p)
         val b=renderMarsBitmap(g,false,300,map);c.drawBitmap(b,148f,110f,null);b.recycle()
-        c.drawText("Diameter: ${number(g.diameterArcsec,2)} arcsec",36f,445f,p)
-        c.drawText("Illumination: ${number(g.illuminatedFraction*100,1)}%",36f,465f,p)
-        c.drawText("Central meridian: ${number(g.centralMeridianWest,1)} deg west",36f,485f,p)
+        c.drawText(AppText.get(R.string.ui_706, number(g.diameterArcsec,2)),36f,445f,p)
+        c.drawText(AppText.get(R.string.ui_707, number(g.illuminatedFraction*100,1)),36f,465f,p)
+        c.drawText(AppText.get(R.string.ui_708, number(g.centralMeridianWest,1)),36f,485f,p)
     }
     var y=525f
-    data.positions.forEach {pos->c.drawText("${pos.target}: altitude ${number(pos.altitude,2)} deg; azimuth ${number(pos.azimuth,2)} deg",36f,y,p);y+=20}
+    data.positions.forEach {pos->c.drawText(AppText.get(R.string.ui_709, pos.target, number(pos.altitude,2), number(pos.azimuth,2)),36f,y,p);y+=20}
     p.textSize=10f
-    listOf("Airless topocentric positions. Geocentric disk, north up.","Experimental. Not a photograph or a forecast of clouds or aurorae.","Source: Astronomy Engine 2.1.19 (MIT); IAU rotation; IERS time table.","Source/model limitations: github.com/cosinekitty/astronomy", "Map: Solar System Scope / INOVE, CC BY 4.0 (illustrative).", "https://www.solarsystemscope.com/textures/", "Site name and exact location omitted.").forEach {c.drawText(it,36f,y+28,p);y+=17}
+    listOf(AppText.get(R.string.ui_710),AppText.get(R.string.ui_711),AppText.get(R.string.ui_712),AppText.get(R.string.ui_713), AppText.get(R.string.ui_714), "https://www.solarsystemscope.com/textures/", AppText.get(R.string.ui_715)).forEach {c.drawText(it,36f,y+28,p);y+=17}
     doc.finishPage(page)
     return ByteArrayOutputStream().use {doc.writeTo(it);doc.close();it.toByteArray()}
 }
@@ -137,7 +137,7 @@ internal fun reportExport(data:ScreenData,map:MarsSurface):ByteArray {
         ExportButton(R.string.save_altitudes,!busy&&data!=null){export("MarsEvents-altitudes-$stamp.csv"){Exports.altitudeCsv(checkNotNull(data).samples).toByteArray()}}
         ExportButton(R.string.save_report,!busy&&data!=null){export(name("pdf")){reportExport(checkNotNull(data),MarsTexture.load(context))}}
         ExportButton(R.string.save_csv,!busy&&events!=null){export(name("csv")){Exports.eventsCsv(checkNotNull(events)).toByteArray()}}
-        ExportButton(R.string.save_ics,!busy&&events!=null){export(name("ics")){Exports.calendar(checkNotNull(events),prefs.site?.id ?: "none",Instant.now()).toByteArray()}}
+        ExportButton(R.string.save_ics,!busy&&events!=null){export(name("ics")){localizedCrossingCalendar(checkNotNull(events),prefs.site?.id ?: "none",Instant.now()).toByteArray()}}
         ExportButton(R.string.save_positions,!busy&&data!=null){export("MarsEvents-positions-$stamp.csv"){Exports.positionsCsv(checkNotNull(data).positions).toByteArray()}}
         ExportButton(R.string.save_backup,!busy){backupConfirm=true}
         MoreAction(stringResource(R.string.import_backup),R.drawable.ic_plus,onClick={importer.launch(arrayOf("application/json","application/octet-stream"))},enabled=!busy)

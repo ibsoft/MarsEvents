@@ -6,8 +6,8 @@ android {
         applicationId = "org.marsevents"
         minSdk = 26
         targetSdk = 37
-        versionCode = 10
-        versionName = "1.1.4"
+        versionCode = 13
+        versionName = "1.1.7"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildTypes {

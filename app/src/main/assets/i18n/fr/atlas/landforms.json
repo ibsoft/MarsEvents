@@ -1,0 +1,250 @@
+{
+  "schema": 1,
+  "language": "fr",
+  "reviewed": "2026-12-24",
+  "regions": [
+    {
+      "id": "olympus",
+      "file": "landform-olympus.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02805/PIA02805.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02805/PIA02805.jpg",
+      "source": "https://science.nasa.gov/photojournal/major-martian-volcanoes-from-mola-olympus-mons/",
+      "credit": "NASA/MOLA Science Team",
+      "date": "2000-09-07",
+      "sha256": "1676380819eb0e88fa931040112bbf27ab633d1d43ca3eba62cf6f3428f22c75",
+      "pixels": [
+        2100,
+        900
+      ],
+      "bytes": 270868,
+      "title": "Olympus Mons",
+      "summary": "Un immense volcan bouclier à l’ouest du principal soulèvement de Tharsis.",
+      "body": "Des émissions successives de lave ont construit cet édifice très large. L’escarpement périphérique et les dépôts alentour témoignent de grands effondrements des flancs. L’altitude par rapport à un niveau de référence diffère de la hauteur au-dessus des plaines.\n\nROI : comparez les caldeiras, l’escarpement et les dépôts périphériques sur les images orbitales. Depuis la Terre, les nuages associés peuvent être plus reconnaissables que le relief.",
+      "caption": "Relief MOLA sur des images Viking ; exagération verticale de 10:1.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/major-martian-volcanoes-from-mola-olympus-mons/",
+        "https://planetarynames.wr.usgs.gov/Feature/4453"
+      ],
+      "roi": {
+        "latitude": 18.65,
+        "longitudeEast": 226.2,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/4453",
+        "network": "MDIM 2.1",
+        "name": "Olympus Mons"
+      }
+    },
+    {
+      "id": "tharsis",
+      "file": "landform-tharsis.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02049/PIA02049.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02049/PIA02049.jpg",
+      "source": "https://science.nasa.gov/photojournal/regional-view-of-the-tharsis-volcanoes/",
+      "credit": "NASA/JPL/MSSS",
+      "date": "2000-06-07",
+      "sha256": "ce46e6bb83dda4ae68600927a4804d377feb6acbdad2f698b2aadd1be284977e",
+      "pixels": [
+        768,
+        640
+      ],
+      "bytes": 60174,
+      "title": "Volcans de Tharsis",
+      "summary": "Arsia, Pavonis et Ascraeus Mons forment une grande chaîne volcanique.",
+      "body": "Pavonis se situe près de l’équateur. L’air ascendant se refroidit au-dessus des volcans et peut former des nuages de glace d’eau. Le W blanc historique comprenait des nuages au-dessus de ces volcans et d’Olympus Mons.\n\nROI : comparez les sommets et leur couverture nuageuse à des heures solaires locales similaires. Ces nuages ne sont pas des sommets enneigés.",
+      "caption": "Mosaïque Mars Global Surveyor en filtres rouge et bleu ; les zones brillantes sont des nuages.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/regional-view-of-the-tharsis-volcanoes/",
+        "https://planetarynames.wr.usgs.gov/Feature/5947"
+      ],
+      "roi": {
+        "latitude": 0.0,
+        "longitudeEast": 260.0,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/5947",
+        "network": "MDIM 2.0",
+        "name": "Tharsis"
+      }
+    },
+    {
+      "id": "elysium",
+      "file": "landform-elysium.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00412/PIA00412.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00412/PIA00412.jpg",
+      "source": "https://science.nasa.gov/photojournal/elysium/",
+      "credit": "NASA/JPL/USGS",
+      "date": "1998-06-08",
+      "sha256": "ae4fc0eb5e49df6efc04cbbfb485a1e4477ec613baaaf10f181b06479bcfdfe0",
+      "pixels": [
+        2100,
+        2491
+      ],
+      "bytes": 402970,
+      "title": "Région volcanique d’Elysium",
+      "summary": "Elysium Mons, Hecates Tholus et Albor Tholus.",
+      "body": "C’est le deuxième grand complexe volcanique de Mars après Tharsis. Des plaines volcaniques entourent les édifices, tandis qu’Elysium Fossae témoigne de fractures et de fossés. Certains chenaux indiquent des interactions entre volcanisme et eau ou glace souterraine.\n\nROI : comparez les volcans, les plaines et les fossés voisins sur les images orbitales.",
+      "caption": "Composition couleur Viking, nord en haut ; combinaison de plusieurs résolutions.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/elysium/",
+        "https://planetarynames.wr.usgs.gov/Feature/1783"
+      ],
+      "roi": {
+        "latitude": 25.02,
+        "longitudeEast": 147.21,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/1783",
+        "network": "MDIM 2.1",
+        "name": "Elysium Mons"
+      }
+    },
+    {
+      "id": "valles",
+      "file": "landform-valles.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00003/PIA00003.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00003/PIA00003.jpg",
+      "source": "https://science.nasa.gov/photojournal/valles-marineris-hemisphere/",
+      "credit": "NASA/JPL/USGS",
+      "date": "1996-06-03",
+      "sha256": "143dacd6a48baad4e9a7ad88dd9ec40d600c436ab0f484fbea2c3fd7bb0d6b4e",
+      "pixels": [
+        6736,
+        6359
+      ],
+      "bytes": 3032049,
+      "title": "Valles Marineris",
+      "summary": "Un système de canyons d’environ 4 000 km avec Noctis Labyrinthus.",
+      "body": "L’étirement de la croûte lié au soulèvement de Tharsis a contribué à ouvrir cet immense système. Glissements de terrain et dépôts ont ensuite modifié ses parois et ses fonds. Ce n’est pas simplement un équivalent fluvial du Grand Canyon terrestre.\n\nROI : examinez les parois stratifiées, les glissements et les jonctions sur les images orbitales ; un petit disque télescopique ne révèle pas ce relief fin.",
+      "caption": "Mosaïque hémisphérique Viking ; couleurs renforcées et luminosité normalisée.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/valles-marineris-hemisphere/",
+        "https://science.nasa.gov/resource/the-grand-canyon-of-mars-valles-marineris/",
+        "https://planetarynames.wr.usgs.gov/Feature/6288"
+      ],
+      "roi": {
+        "latitude": -14.01,
+        "longitudeEast": 301.41,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/6288",
+        "network": "MDIM 2.1",
+        "name": "Valles Marineris"
+      }
+    },
+    {
+      "id": "hellas",
+      "file": "landform-hellas.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia21/pia21570/PIA21570.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia21/pia21570/PIA21570.jpg",
+      "source": "https://science.nasa.gov/photojournal/to-great-depths/",
+      "credit": "NASA/JPL-Caltech/Univ. of Arizona",
+      "date": "2017-03-22",
+      "sha256": "1efbacada98995e2dc32ebfbfc77c136572bb28a814e380be69e13e621c4364c",
+      "pixels": [
+        2880,
+        1800
+      ],
+      "bytes": 900989,
+      "title": "Bassin d’Hellas",
+      "summary": "Un ancien bassin d’impact d’environ 2 300 km de diamètre.",
+      "body": "Givre, nuages de glace d’eau et poussière peuvent masquer son fond. L’origine du terrain cellulaire inhabituel de l’est d’Hellas reste indéterminée. Une Hellas brillante ne prouve pas à elle seule une tempête active.\n\nROI : comparez sa luminosité à plusieurs dates et examinez les couches du fond à la résolution des sondes spatiales.",
+      "caption": "Détail HiRISE de l’est d’Hellas ; nord en haut, échelle projetée de 50 cm/pixel.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/to-great-depths/",
+        "https://planetarynames.wr.usgs.gov/Feature/2429"
+      ],
+      "roi": {
+        "latitude": -39.67,
+        "longitudeEast": 70.0,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/2429",
+        "network": "MDIM 2.0",
+        "name": "Hellas"
+      }
+    },
+    {
+      "id": "gale",
+      "file": "landform-gale.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia15/pia15292/PIA15292.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia15/pia15292/PIA15292.jpg",
+      "source": "https://science.nasa.gov/photojournal/mount-sharp-inside-gale-crater-mars/",
+      "credit": "NASA/JPL-Caltech/ESA/DLR/FU Berlin/MSSS",
+      "date": "2012-03-28",
+      "sha256": "acb4bfa3ab613f275e090913db531d5f454bc414a6fd66bee55f71f99492a58a",
+      "pixels": [
+        2560,
+        1440
+      ],
+      "bytes": 297358,
+      "title": "Cratère Gale et mont Sharp",
+      "summary": "Une montagne stratifiée dans un cratère d’environ 154 km.",
+      "body": "Le mont Sharp, officiellement Aeolis Mons, s’élève d’environ 5,5 km au-dessus du fond selon cette comparaison. Ses couches sédimentaires conservent les changements d’environnement après l’impact ayant formé Gale. Curiosity étudie ces archives géologiques.\n\nROI : examinez les pentes stratifiées et les transitions entre dépôts sur les images orbitales et des rovers. Ce n’est pas un volcan bouclier.",
+      "caption": "Perspective issue de données orbitales sans exagération verticale ; les indications de planification de 2012 sont historiques.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/mount-sharp-inside-gale-crater-mars/",
+        "https://science.nasa.gov/photojournal/curiosity-looks-downslope-from-the-sulfate-unit/",
+        "https://planetarynames.wr.usgs.gov/Feature/2071"
+      ],
+      "roi": {
+        "latitude": -5.37,
+        "longitudeEast": 137.81,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/2071",
+        "network": "MDIM 2.1",
+        "name": "Gale"
+      }
+    },
+    {
+      "id": "syrtis",
+      "file": "landform-syrtis.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia01/pia01592/PIA01592.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia01/pia01592/PIA01592.jpg",
+      "source": "https://science.nasa.gov/photojournal/a-closer-hubble-encounter-with-mars-syrtis-major/",
+      "credit": "Steve Lee (University of Colorado), Jim Bell (Cornell University), Mike Wolff (Space Science Institute), and NASA",
+      "date": "1999-08-23",
+      "sha256": "5e6bce1a4de639146a4b31908a8f1274affef965470e4d47ee396f2365f518c2",
+      "pixels": [
+        800,
+        800
+      ],
+      "bytes": 28494,
+      "title": "Syrtis Major",
+      "summary": "Une région sombre caractéristique associée à des terrains volcaniques.",
+      "body": "Les surfaces basaltiques sombres contrastent avec la poussière claire. Les vents redistribuent cette poussière et changent leur aspect ; il ne s’agit pas de végétation. Hellas se trouve au sud.\n\nROI : comparez le contour sombre et la brillante Hellas avec une géométrie similaire. Brume, poussière au sol et turbulence atmosphérique terrestre modifient le contraste.",
+      "caption": "Composition Hubble à trois filtres, avril–mai 1999 ; Hellas apparaît brillante au sud.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/a-closer-hubble-encounter-with-mars-syrtis-major/",
+        "https://science.nasa.gov/resource/syrtis-major/",
+        "https://planetarynames.wr.usgs.gov/Feature/5795"
+      ],
+      "roi": {
+        "latitude": 9.88,
+        "longitudeEast": 70.0,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/5795",
+        "network": "MDIM 2.0",
+        "name": "Syrtis Major"
+      }
+    },
+    {
+      "id": "jezero",
+      "file": "landform-jezero.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24921/PIA24921.jpg",
+      "asset_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia24/pia24921/PIA24921.jpg?w=1280&h=359&fit=clip",
+      "source": "https://science.nasa.gov/photojournal/detailed-panorama-of-mars-jezero-crater-delta/",
+      "credit": "NASA/JPL-Caltech/ASU/MSSS",
+      "date": "2022-09-14",
+      "sha256": "166e6f7d9a00231ddd0135e1ca03350269adae3ae4997fb647dd1d49ec1571a6",
+      "pixels": [
+        1280,
+        359
+      ],
+      "bytes": 93726,
+      "title": "Delta du cratère Jezero",
+      "summary": "Des sédiments d’une ancienne rivière se jetant dans un lac.",
+      "body": "Les couches du delta enregistrent le transport et le dépôt des sédiments. Perseverance étudie ici les roches et les environnements anciens. Un milieu autrefois potentiellement habitable ne prouve pas l’existence de vie.\n\nROI : examinez les couches du front du delta, les vestiges érodés et les variations de granulométrie sur les images du rover.",
+      "caption": "Panorama Mastcam-Z aux couleurs renforcées, juin 2022 ; aperçu NASA avec lien vers l’original.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/detailed-panorama-of-mars-jezero-crater-delta/",
+        "https://planetarynames.wr.usgs.gov/Feature/14300"
+      ],
+      "roi": {
+        "latitude": 18.21,
+        "longitudeEast": 77.62,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/14300",
+        "network": "MDIM 2.1",
+        "name": "Jezero"
+      }
+    }
+  ]
+}

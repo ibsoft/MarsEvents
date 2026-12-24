@@ -87,14 +87,14 @@ internal val MarsShapes=Shapes(extraSmall=RoundedCornerShape(8.dp),small=Rounded
     SplashMission(R.drawable.splash_perseverance,"Perseverance","NASA/JPL-Caltech",red,Modifier.weight(1f))
     SplashMission(R.drawable.splash_ingenuity,"Ingenuity","NASA/JPL-Caltech",red,Modifier.weight(1f))
    }
-   Text("Mars exploration · mission imagery",style=MaterialTheme.typography.labelSmall,color=p.onSurfaceVariant,textAlign=androidx.compose.ui.text.style.TextAlign.Center)
+   Text(AppText.get(R.string.ui_245),style=MaterialTheme.typography.labelSmall,color=p.onSurfaceVariant,textAlign=androidx.compose.ui.text.style.TextAlign.Center)
   }
  }
 }
 @Composable private fun SplashMission(image:Int,name:String,credit:String,red:Boolean,modifier:Modifier){
  val p=MaterialTheme.colorScheme
  Column(modifier.clip(RoundedCornerShape(20.dp)).background(p.surfaceContainerLow).border(1.dp,p.primary.copy(alpha=.25f),RoundedCornerShape(20.dp)),verticalArrangement=Arrangement.spacedBy(8.dp)){
-  Image(painterResource(image),if(name=="Ingenuity")"Ingenuity flight model photograph"else"$name · artist concept",Modifier.fillMaxWidth().aspectRatio(1.8f),contentScale=if(name=="Ingenuity")androidx.compose.ui.layout.ContentScale.Fit else androidx.compose.ui.layout.ContentScale.Crop,colorFilter=if(red)ColorFilter.tint(Color.Red,BlendMode.Modulate)else null)
+  Image(painterResource(image),if(name=="Ingenuity")AppText.get(R.string.ui_246)else AppText.get(R.string.ui_247, name),Modifier.fillMaxWidth().aspectRatio(1.8f),contentScale=if(name=="Ingenuity")androidx.compose.ui.layout.ContentScale.Fit else androidx.compose.ui.layout.ContentScale.Crop,colorFilter=if(red)ColorFilter.tint(Color.Red,BlendMode.Modulate)else null)
   Column(Modifier.padding(start=12.dp,end=12.dp,bottom=12.dp),verticalArrangement=Arrangement.spacedBy(4.dp)){
    Text(name,style=MaterialTheme.typography.titleSmall,color=p.onSurface)
    Text(credit,style=MaterialTheme.typography.labelSmall,color=p.onSurfaceVariant)

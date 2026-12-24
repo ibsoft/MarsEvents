@@ -51,12 +51,12 @@ data class PlannedNight(val date:LocalDate,val night:Night?,val windows:List<Obs
             }
         }
     }
-    LazyColumn(Modifier.testTag("night-planner").semantics{stateDescription=if(nights==null)"Calculating"else"Ready ${nights!!.size}"},contentPadding=PaddingValues(20.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
+    LazyColumn(Modifier.testTag("night-planner").semantics{stateDescription=if(nights==null)AppText.get(R.string.ui_426)else AppText.get(R.string.ui_427, nights!!.size)},contentPadding=PaddingValues(20.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
         item {SectionHeading(R.drawable.nav_events,R.string.night_planner)}
         item {Text(stringResource(R.string.night_definition),style=MaterialTheme.typography.bodySmall)}
         item {Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(6.dp)) {
             listOf(1,3,7,14,30).forEach {n->FilterChip(days==n,{days=n},label={Text(stringResource(R.string.nights_count,n))})}
-            FilterChip(days==273&&customStart=="2026-10-01",{customStart="2026-10-01";days=273},label={Text("2026–2027 season")})
+            FilterChip(days==273&&customStart=="2026-10-01",{customStart="2026-10-01";days=273},label={Text(AppText.get(R.string.ui_428))})
             FilterChip(customStart.isNotEmpty(),{input=days.toString();startInput=start.toString();custom=true},label={Text(stringResource(R.string.custom_range))})
         }}
         item {Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {
@@ -80,7 +80,7 @@ data class PlannedNight(val date:LocalDate,val night:Night?,val windows:List<Obs
             }
         }}
         item {Text(stringResource(R.string.planner_thresholds,number(maxOf(prefs.minAltitude,site.horizon),0),number(prefs.maxSun,0)),style=MaterialTheme.typography.bodySmall)}
-        if(nights==null) item {LinearProgressIndicator(progress={progress},modifier=Modifier.fillMaxWidth());Text("${(progress*days).toInt()} / $days nights",style=MaterialTheme.typography.bodySmall)}
+        if(nights==null) item {LinearProgressIndicator(progress={progress},modifier=Modifier.fillMaxWidth());Text(AppText.get(R.string.ui_429, (progress*days).toInt(), days),style=MaterialTheme.typography.bodySmall)}
         fun include(c:Crossing)=if(c.kind==Crossing.Kind.TARGET_RISE||c.kind==Crossing.Kind.TARGET_SET)marsCrossings else sunCrossings
         val filtered=nights?.map{day->day.copy(windows=day.windows.filter{Duration.between(it.start,it.end).toMinutes()>=minimumMinutes},night=day.night?.let{it.copy(crossings=it.crossings.filter(::include))})}
             ?.filter {(!(onlyWindows||minimumMinutes>0)||it.windows.isNotEmpty())&&(!upcoming||it.night?.end?.isAfter(instant)==true)}
@@ -88,14 +88,14 @@ data class PlannedNight(val date:LocalDate,val night:Night?,val windows:List<Obs
         if(!filtered.isNullOrEmpty())item {CalendarTimeline(filtered){customStart=start.toString();onTime(it)}}
         if(filtered!=null) item {Column(verticalArrangement=Arrangement.spacedBy(12.dp)) {
             val selected=filtered.filter{it.date.toString() !in excluded}
-            Row{TextButton(onClick={excluded=ArrayList(excluded.filterNot{id->filtered.any{it.date.toString()==id}})}){Text("Select shown nights")};TextButton(onClick={excluded=ArrayList((excluded+filtered.map{it.date.toString()}).distinct())}){Text("Clear selection")}}
-            Text("${selected.size} selected nights",style=MaterialTheme.typography.bodySmall)
+            Row{TextButton(onClick={excluded=ArrayList(excluded.filterNot{id->filtered.any{it.date.toString()==id}})}){Text(AppText.get(R.string.ui_430))};TextButton(onClick={excluded=ArrayList((excluded+filtered.map{it.date.toString()}).distinct())}){Text(AppText.get(R.string.ui_431))}}
+            Text(AppText.get(R.string.ui_432, selected.size),style=MaterialTheme.typography.bodySmall)
             val crossings=selected.flatMap{it.night?.crossings ?: emptyList()}
             FileExport(stringResource(R.string.save_csv),"MarsEvents-nights-$start.csv","text/csv",crossings.isNotEmpty()){Exports.eventsCsv(crossings).toByteArray()}
             val windows=selected.flatMap{it.windows}
-            ReminderAction(windows.map{"Mars observing window" to it.start},site,"Remind selected windows")
+            ReminderAction(windows.map{AppText.get(R.string.ui_434) to it.start},site,AppText.get(R.string.ui_435))
             FileExport(stringResource(R.string.save_ics),"MarsEvents-nights-$start.ics","text/calendar",crossings.isNotEmpty()||windows.isNotEmpty()){
-                Exports.entriesCalendar(crossings.map{Exports.CalendarEntry("${site.id}|${it.kind}|${it.instant}",it.kind.name.replace('_',' '),it.instant)}+windows.map{Exports.CalendarEntry("${site.id}|window|${it.start}","Mars observing window",it.start,it.end)},Instant.now()).toByteArray()
+                localizedCalendar(crossings.map{Exports.CalendarEntry("${site.id}|${it.kind}|${it.instant}",crossingName(it.kind,Target.MARS),it.instant)}+windows.map{Exports.CalendarEntry("${site.id}|window|${it.start}",AppText.get(R.string.ui_434),it.start,it.end)},Instant.now()).toByteArray()
             }
             FileExport(stringResource(R.string.download_windows),"MarsEvents-windows-$start.csv","text/csv",windows.isNotEmpty()){
                 ("start_utc,end_utc,duration_minutes,peak_sample_altitude_deg\r\n"+windows.joinToString("\r\n",postfix="\r\n"){"${it.start},${it.end},${Duration.between(it.start,it.end).toMinutes()},${it.peakSampleAltitude}"}).toByteArray()
@@ -104,7 +104,7 @@ data class PlannedNight(val date:LocalDate,val night:Night?,val windows:List<Obs
         if(filtered?.isEmpty()==true) item {Text(stringResource(R.string.no_matching_nights))}
         items(filtered ?: emptyList(),key={it.date.toString()}) {day->
             Card(Modifier.fillMaxWidth()) {Column(Modifier.padding(16.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
-                Row(verticalAlignment=androidx.compose.ui.Alignment.CenterVertically){Checkbox(day.date.toString() !in excluded,{checked->excluded=ArrayList(if(checked)excluded-day.date.toString() else (excluded+day.date.toString()).distinct())},modifier=Modifier.semantics{contentDescription="Select night ${day.date}"});Text(day.date.toString(),style=MaterialTheme.typography.titleLarge)}
+                Row(verticalAlignment=androidx.compose.ui.Alignment.CenterVertically){Checkbox(day.date.toString() !in excluded,{checked->excluded=ArrayList(if(checked)excluded-day.date.toString() else (excluded+day.date.toString()).distinct())},modifier=Modifier.semantics{contentDescription=AppText.get(R.string.ui_440, day.date)});Text(day.date.toString(),style=MaterialTheme.typography.titleLarge)}
                 if(day.night==null) Text(stringResource(R.string.out_of_coverage)) else {
                     Text(stringResource(R.string.window_count,day.windows.size))
                     for(w in day.windows) Text(displayTime(w.start,site,prefs.utc)+" — "+displayTime(w.end,site,prefs.utc)+" · "+number(w.peakSampleAltitude,1)+"°")
@@ -117,7 +117,7 @@ data class PlannedNight(val date:LocalDate,val night:Night?,val windows:List<Obs
                         Text(stringResource(R.string.crossing_note),style=MaterialTheme.typography.bodySmall)
                         if(day.night.crossings.isEmpty())Text(stringResource(R.string.no_crossing))
                         FileExport(stringResource(R.string.save_ics),"MarsEvents-${day.date}.ics","text/calendar",day.windows.isNotEmpty(),uniform=false){
-                            Exports.entriesCalendar(day.windows.map{Exports.CalendarEntry("${site.id}|window|${it.start}","Mars observing window",it.start,it.end)},Instant.now()).toByteArray()
+                            localizedCalendar(day.windows.map{Exports.CalendarEntry("${site.id}|window|${it.start}",AppText.get(R.string.ui_434),it.start,it.end)},Instant.now()).toByteArray()
                         }
                         day.night.crossings.forEach {event->
                             Text(crossingName(event.kind,Target.MARS),style=MaterialTheme.typography.titleSmall)
@@ -129,10 +129,10 @@ data class PlannedNight(val date:LocalDate,val night:Night?,val windows:List<Obs
         }
     }
     if(custom) {
-        val date=runCatching{LocalDate.parse(startInput)}.getOrNull();val count=input.toIntOrNull()
+        val date=runCatching{LocalDate.parse(startInput.trim())}.getOrNull();val count=input.trim().toIntOrNull()
         AlertDialog(onDismissRequest={custom=false},title={Text(stringResource(R.string.custom_range))},text={Column(verticalArrangement=Arrangement.spacedBy(12.dp)) {
-            OutlinedTextField(startInput,{startInput=it},label={Text(stringResource(R.string.start_date))},singleLine=true)
-            OutlinedTextField(input,{input=it},label={Text(stringResource(R.string.range_days))},singleLine=true)
+            ValidatedTextField(startInput,{startInput=it},validation={FormInput.date(it,2000,2050)},label={Text(stringResource(R.string.start_date))},singleLine=true)
+            ValidatedTextField(input,{input=it},validation={FormInput.integer(it,1,366)},label={Text(stringResource(R.string.range_days))},singleLine=true)
         }},confirmButton={TextButton(enabled=date!=null&&date.year in 2000..2050&&count!=null&&count in 1..366,onClick={customStart=checkNotNull(date).toString();days=checkNotNull(count);custom=false}){Text(stringResource(R.string.apply))}},dismissButton={TextButton(onClick={custom=false}){Text(stringResource(R.string.cancel))}})
     }
 }

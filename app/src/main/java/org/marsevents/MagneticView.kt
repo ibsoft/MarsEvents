@@ -38,10 +38,10 @@ import java.time.Instant
             if(windows.isEmpty())Text(stringResource(R.string.no_feature_window))
             windows.forEach{Text(displayTime(it.start,site,utc)+" — "+displayTime(it.end,site,utc))}
         }
-        val entries=n.facing.map{Exports.CalendarEntry("magnetic-face|${site.id}|${it.start}","Mars magnetic regions facing Earth",it.start,it.end)}+
-            n.night.map{Exports.CalendarEntry("magnetic-night|${site.id}|${it.start}","Mars night-side magnetic regions",it.start,it.end)}
+        val entries=n.facing.map{Exports.CalendarEntry("magnetic-face|${site.id}|${it.start}",AppText.get(R.string.ui_163),it.start,it.end)}+
+            n.night.map{Exports.CalendarEntry("magnetic-night|${site.id}|${it.start}",AppText.get(R.string.ui_165),it.start,it.end)}
         FileExport(stringResource(R.string.save_ics),"MarsEvents-magnetic-windows-${g.instant.toString().replace(':','-')}.ics","text/calendar",entries.isNotEmpty()){
-            Exports.entriesCalendar(entries,Instant.now()).toByteArray()
+            localizedCalendar(entries,Instant.now()).toByteArray()
         }
     }
     map?.let{field->FileExport(stringResource(R.string.magnetic_data_download),"MarsEvents-NASA-MGS-field.csv","text/csv"){
@@ -49,7 +49,7 @@ import java.time.Instant
             for(row in 0 until 180)for(col in 0 until 360){val lat=-89.5+row;val east=.5+col;append("$lat,$east,${field.sample(lat,wrapDegrees(-east)) ?: ""}\r\n")}
         }.toByteArray()
     }}
-    FileExport("Download selected magnetic region · CSV","MarsEvents-selected-magnetic-region.csv","text/csv"){
+    FileExport(AppText.get(R.string.ui_168),"MarsEvents-selected-magnetic-region.csv","text/csv"){
         buildString{append("latitude_deg,longitude_west_deg,fractional_area_weight,selection_source\r\n");ReferenceRegion.cells.forEach{append("${it.latitude},${it.longitudeWest},${it.areaWeight},Planetary_Events_NASA_MGS\r\n")}}.toByteArray()
     }
     TextButton(onClick={links.openUri("https://mgs-mager.gsfc.nasa.gov/publications/pnas_102_42_connerney/data/pnas_102_42_connerney_data.html")}){Text("NASA MGS MAG/ER ↗")}

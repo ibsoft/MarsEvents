@@ -1,0 +1,17 @@
+<resources>
+<string name="landforms_title">"Βουνά και περιοχές"</string>
+<string name="landforms_intro">"Εξερευνήστε ηφαίστεια, φαράγγια και λεκάνες. Οι εικόνες είναι ιστορικές επιστημονικές παρατηρήσεις, όχι ζωντανές λήψεις. Οι δείκτες ROI εντοπίζουν περιοχές μελέτης, όχι αποτυπώματα εικόνων ή μετρημένα όρια."</string>
+<string name="landforms_download">"Λήψη οδηγού και εικόνων · ZIP"</string>
+<string name="landforms_released">"Δημοσίευση εικόνας %1$s"</string>
+<string name="science_environment">"Περιβάλλον του Άρη"</string>
+<string name="environment_intro">"Έδαφος, άμμος, θύελλες, dust devils, μαγνητισμός και ατμόσφαιρα. Οι επιστημονικές εικόνες και οι στόχοι μελέτης εξηγούν τις διεργασίες· δεν δείχνουν τις τρέχουσες συνθήκες."</string>
+<string name="landforms_map">"Επιστημονικά ROI · χάρτης"</string>
+<string name="landforms_map_note">"Πλανητοκεντρικό πλάτος· ανατολικό μήκος 0–360°. Τα σημεία είναι κέντρα ονομασμένων χαρακτηριστικών του Gazetteer, όχι πολύγωνα. Υπόβαθρο: ενδεικτική υφή Solar System Scope / INOVE, CC BY 4.0. Το μέγεθος του δείκτη δεν αντιστοιχεί σε ανάγλυφο ή λεπτομέρεια εικόνας."</string>
+<string name="landforms_coordinates">"Πλάτος %1$s° · μήκος %2$s° E · %3$s"</string>
+<string name="landforms_map_png">"Λήψη χάρτη ROI · PNG"</string>
+<string name="landforms_roi_csv">"Λήψη συντεταγμένων ROI · CSV"</string>
+<string name="mars_alerts_title">"Ειδοποιήσεις αντίθεσης και συμβάντων"</string>
+<string name="mars_alerts_intro">"Επερχόμενα συμβάντα του Άρη για τα επόμενα τρία γήινα έτη. Επιλέξτε συμβάν ή προγραμματίστε όσα εμφανίζονται και ορίστε χρόνο προειδοποίησης και προαιρετικές ώρες ησυχίας. Το Android μπορεί να καθυστερήσει την ειδοποίηση για εξοικονόμηση μπαταρίας."</string>
+<string name="mars_alerts_all">"Όλα τα συμβάντα"</string>
+<string name="mars_alerts_manage">"Διαχείριση αποθηκευμένων ειδοποιήσεων"</string>
+</resources>

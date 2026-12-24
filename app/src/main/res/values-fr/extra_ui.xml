@@ -1,0 +1,31 @@
+<resources>
+<string name="extra_0">"programmé"</string>
+<string name="extra_1">"expiré"</string>
+<string name="extra_2">"ignoré"</string>
+<string name="extra_3">"autorisation refusée"</string>
+<string name="extra_4">"supprimé"</string>
+<string name="extra_5">"envoyé"</string>
+<string name="extra_6">"calme"</string>
+<string name="extra_7">"normal"</string>
+<string name="extra_8">"actif"</string>
+<string name="extra_9">"élevé"</string>
+<string name="extra_10">"Recherche numérique indépendante · expérimentale"</string>
+<string name="extra_11">"Planetary Events · date clé publiée de la saison"</string>
+<string name="extra_12">"Modèle indépendant Astronomy Engine / NASA Mars24"</string>
+<string name="extra_13">"JPL DE421 / IAU 2015 · table saisonnière de Planetary Events à pas de 2 heures"</string>
+<string name="extra_14">"Phase maximale : angle de phase 37.9°, éclairement 89%, défaut 0.72″"</string>
+<string name="extra_15">"Quadrature occidentale (Mars à 90° à l’ouest du Soleil)"</string>
+<string name="extra_16">"Ls 45° — formation de la ceinture nuageuse de l’aphélie"</string>
+<string name="extra_17">"Mars stationnaire : début du mouvement rétrograde"</string>
+<string name="extra_18">"Opposition de Mars"</string>
+<string name="extra_19">"Rapprochement maximal Terre–Mars (0.678 au, 101.4 millions de km)"</string>
+<string name="extra_20">"Mars à l’aphélie (Ls ≈ 71°)"</string>
+<string name="extra_21">"Mars stationnaire : fin du mouvement rétrograde"</string>
+<string name="extra_22">"Ls 90° — solstice d’été boréal sur Mars"</string>
+<string name="extra_23">"Quadrature orientale (Mars à 90° à l’est du Soleil)"</string>
+<string name="extra_24">"Phase maximale : angle de phase 38.4°, éclairement 89%, défaut 0.75″"</string>
+<string name="extra_25">"Message original du fournisseur"</string>
+<string name="extra_26">"Prévision expérimentale calculée indépendamment par MarsEvents."</string>
+<string name="extra_27">"Passage calculé expérimental. Astronomy Engine 2.1.19 (MIT). Position masquée."</string>
+<string name="extra_28">"Documents originaux des sources et licences"</string>
+</resources>

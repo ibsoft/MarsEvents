@@ -134,3 +134,18 @@ Per the latest owner correction, Tonight and its observing card now precede Mars
 - [x] Translate all 28 reference chapters and chapter downloads into Greek, Spanish and French.
 - [x] Extend splash to 6.8 seconds and animate Mars, stars and orbit; respect disabled animations.
 - [x] Verify French selection and recreation, release checks, and Xiaomi update.
+
+## 1.1.5 complete built-in localization
+- [x] Localize remaining UI, accessibility labels, rendered reports/maps and calendar text in Greek, Spanish and French.
+- [x] Localize general/polar seasons, image metadata, ROI notes and mission catalogues, including their downloads.
+- [x] Review Greek scientific terminology and retain clear established English terms per owner preference.
+- [x] Complete final reviewed-APK device tests and verify Xiaomi update without changing the saved language.
+
+## Release 1.1.6 — completed
+- Added localized field-level validation across equipment, sites, dates, journal, reminders and bounded searches.
+- Verified 74 core tests and five Android tests, release build/lint, and Xiaomi installation.
+
+## Release 1.1.7 — completed
+- Added live apparent disk diameter, 13 illustrated scientific guide entries and eight documented feature-centre ROIs with image, map, CSV, Markdown and ZIP downloads.
+- Added opposition/event alert selection with lead time, quiet hours and saved-alert management.
+- Verified four-language resources, science and reminder device tests, corrected numeric CSV regression, release assembly/lint and final Xiaomi in-place installation. See docs/RELEASE-1.1.7.md.

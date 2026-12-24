@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "language": "es",
+  "reviewed": "2026-12-24",
+  "regions": [
+    {
+      "id": "soil",
+      "file": "landform-soil.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia16/pia16174/PIA16174.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia16/pia16174/PIA16174.jpg",
+      "source": "https://science.nasa.gov/photojournal/wind-blown-martian-sand/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2012-10-30",
+      "sha256": "85e4078accd1b88255531705ce572bf95c414a8f3523281e6b4b867c7429c6b2",
+      "pixels": [
+        2316,
+        1152
+      ],
+      "bytes": 530146,
+      "title": "Suelo, arena y regolito",
+      "summary": "El material suelto registra la geología y la acción del viento.",
+      "body": "El regolito incluye fragmentos de roca, arena y polvo fino. Las arenas analizadas contienen minerales basálticos; el hierro oxidado contribuye al color rojo. El suelo marciano no es tierra fértil corriente, y una muestra local no representa todo el planeta.\n\nROI: Rocknest, en Gale, muestra material clasificado por el viento. Compare granos gruesos, polvo fino y depósitos protegidos. Estas texturas no se resuelven desde la Tierra.",
+      "caption": "Mastcam de Curiosity en Rocknest: colores originales a la izquierda y balance de blancos terrestre a la derecha.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/wind-blown-martian-sand/",
+        "https://science.nasa.gov/mars/facts/",
+        "https://mars.nasa.gov/files/msl/2014-MSL-extended-mission-plan.pdf"
+      ]
+    },
+    {
+      "id": "storms",
+      "file": "landform-storms.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22487/PIA22487.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22487/PIA22487.jpg",
+      "source": "https://science.nasa.gov/photojournal/mars-before-and-after-dust-storm/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2018-07-19",
+      "sha256": "432670669985f22c254839064d1538fcbc14a2e696bafa8714b33c4a3ac3c4e2",
+      "pixels": [
+        1816,
+        1024
+      ],
+      "bytes": 48309,
+      "title": "Tormentas de polvo y arena móvil",
+      "summary": "Las tormentas locales pueden crecer hasta eventos regionales o casi planetarios.",
+      "body": "El polvo fino suspendido atenúa la luz solar y modifica el calentamiento atmosférico. La arena se mueve más cerca del suelo; la bruma planetaria no es una pared de arena. Los grandes eventos se favorecen en primavera/verano australes, pero no ocurren cada año marciano.\n\nROI: compare Hellas, Syrtis Major y alrededores en distintas fechas. Busque expansión de polvo brillante y pérdida de contraste, comprobando turbulencia terrestre y procesado. No es una previsión meteorológica en directo.",
+      "caption": "Comparación MRO MARCI antes y durante el evento de 2018; imagen histórica fija.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/mars-before-and-after-dust-storm/",
+        "https://www.jpl.nasa.gov/news/storm-chasers-on-mars-searching-for-dusty-secrets/",
+        "https://www.nasa.gov/missions/martian-dust-could-help-explain-water-loss-plus-other-learnings-from-global-storm/"
+      ]
+    },
+    {
+      "id": "devils",
+      "file": "landform-devils.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26574/PIA26574.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26574/PIA26574.jpg",
+      "source": "https://science.nasa.gov/photojournal/dust-devil-photobombs-perseverances-selfie/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2025-05-21",
+      "sha256": "36484bc7acaffc2c65327c51c9628f93bfb088f7a46e7792bc4f06e1a10a41ae",
+      "pixels": [
+        12033,
+        7168
+      ],
+      "bytes": 8381083,
+      "title": "Remolinos de polvo",
+      "summary": "Vórtices convectivos giratorios que levantan polvo superficial.",
+      "body": "El suelo calentado por el Sol calienta el aire. La corriente ascendente puede formar un vórtice visible cuando arrastra polvo. Estos remolinos pueden aparecer con cielo despejado y dejar huellas oscuras al retirar polvo más claro. Son distintos de las tormentas regionales.\n\nROI: examine huellas y columnas estrechas en imágenes orbitales o de rovers. Los telescopios terrestres corrientes no resuelven remolinos individuales.",
+      "caption": "Selfie de Perseverance, 10 de mayo de 2025: remolino a unos 5 km, a la izquierda del rover; colores realzados.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/dust-devil-photobombs-perseverances-selfie/",
+        "https://science.nasa.gov/photojournal/dust-devils-in-gusev-crater-sol-463/"
+      ]
+    },
+    {
+      "id": "magnetic",
+      "file": "landform-magnetic.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02008/PIA02008.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02008/PIA02008.jpg",
+      "source": "https://science.nasa.gov/photojournal/magnetic-strips-preserve-record-of-ancient-mars/",
+      "credit": "NASA, Jack Connerney, Mario Acuna, Carol Ladd",
+      "date": "1999-05-03",
+      "sha256": "5d6542c9f85a07d0f69606b2088bade43b5d7c767af54ade3834cbc8ec920c56",
+      "pixels": [
+        1152,
+        879
+      ],
+      "bytes": 147884,
+      "title": "Campos magnéticos y viento solar",
+      "summary": "Magnetismo antiguo en la corteza sin un campo global como el terrestre.",
+      "body": "Marte no tiene hoy un campo global generado por una dinamo activa. La corteza magnetizada, especialmente en terrenos antiguos del sur, conserva campos anteriores. El viento solar interactúa con la ionosfera y crea un entorno magnético inducido. La pérdida atmosférica implica varios procesos.\n\nROI: estudie el mapa magnético Terra Cimmeria–Terra Sirenum. Sus bandas no son franjas visibles del terreno ni demuestran por sí solas tectónica de placas.",
+      "caption": "Mapa magnético MGS: rojo y azul falsos indican direcciones opuestas del campo, no colores del terreno.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/magnetic-strips-preserve-record-of-ancient-mars/",
+        "https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/"
+      ]
+    },
+    {
+      "id": "atmosphere",
+      "file": "landform-atmosphere.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26519/PIA26519.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26519/PIA26519.jpg",
+      "source": "https://science.nasa.gov/photojournal/curiosity-views-twilight-clouds/",
+      "credit": "NASA/JPL-Caltech/MSSS/SSI",
+      "date": "2025-02-11",
+      "sha256": "539eb74bcb5e6bd09d8d7f3d4ddd54b3e3e0e077a316ba2415d072f407a365be",
+      "pixels": [
+        572,
+        1001
+      ],
+      "bytes": 43142,
+      "title": "Atmósfera, nubes y presión",
+      "summary": "Una atmósfera tenue dominada por dióxido de carbono.",
+      "body": "Más del 95% de la atmósfera es CO₂, con menores cantidades de nitrógeno y argón. La presión superficial suele ser inferior al 1% de la terrestre al nivel del mar y varía con altitud y estación. Las nubes contienen hielo de agua o, a mayor altura y menor temperatura, hielo de CO₂.\n\nROI: compare bruma del limbo, nubes polares y volcánicas. Las imágenes crepusculares de rovers muestran detalles; las nubes de CO₂ ilustradas se estimaron a 60–80 km sobre Gale.",
+      "caption": "Nubes crepusculares de Curiosity, 17 de enero de 2025; colores realzados y tres esquinas ocultas por la rueda de filtros.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/curiosity-views-twilight-clouds/",
+        "https://science.nasa.gov/mars/facts/",
+        "https://science.nasa.gov/wp-content/uploads/2024/03/44747_MSL-Landing.pdf"
+      ]
+    }
+  ]
+}

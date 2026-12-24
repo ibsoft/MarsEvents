@@ -24,10 +24,10 @@ import org.marsevents.core.*
     Row(Modifier.horizontalScroll(rememberScrollState()),horizontalArrangement=Arrangement.spacedBy(6.dp)){SurfaceFeatures.catalogue.forEachIndexed{i,f->FilterChip(selected and (1 shl i)!=0,{selected=selected xor (1 shl i)},label={Text(f.name)})}}
     predictions?.let {all->val nights=all.filterIndexed{i,_->selected and (1 shl i)!=0}
         FileExport(stringResource(R.string.save_csv),"MarsEvents-features-${g.instant.toString().replace(':','-')}.csv","text/csv",nights.isNotEmpty()){Exports.featuresCsv(nights).toByteArray()}
-        val entries=nights.flatMap{n->n.transits.map{Exports.CalendarEntry("feature-transit|${n.feature.id}|$it", "Mars ${n.feature.name} central meridian",it)}+n.intervals.map{Exports.CalendarEntry("feature-window|${n.feature.id}|${site.id}|${it.start}","Mars ${n.feature.name} observing window",it.start,it.end)}}
-        FileExport(stringResource(R.string.save_ics),"MarsEvents-features.ics","text/calendar",entries.isNotEmpty()){Exports.entriesCalendar(entries,Instant.now()).toByteArray()}
+        val entries=nights.flatMap{n->n.transits.map{Exports.CalendarEntry("feature-transit|${n.feature.id}|$it", AppText.get(R.string.ui_419, n.feature.name),it)}+n.intervals.map{Exports.CalendarEntry("feature-window|${n.feature.id}|${site.id}|${it.start}",AppText.get(R.string.ui_421, n.feature.name),it.start,it.end)}}
+        FileExport(stringResource(R.string.save_ics),"MarsEvents-features.ics","text/calendar",entries.isNotEmpty()){localizedCalendar(entries,Instant.now()).toByteArray()}
     }
-    FileExport("Download planning and USGS coordinates · CSV","MarsEvents-feature-coordinates.csv","text/csv"){
+    FileExport(AppText.get(R.string.ui_422),"MarsEvents-feature-coordinates.csv","text/csv"){
         buildString{append("feature,planning_lat_deg,planning_west_lon_deg,usgs_lat_deg,usgs_west_lon_deg,usgs_source\r\n");SurfaceFeatures.landmarks.forEach{f->val original=SurfaceFeatures.gazetteerLandmarks.single{it.id==f.id};append("${Exports.csvCell(f.name)},${f.latitude},${f.longitudeWest},${original.latitude},${original.longitudeWest},${original.source}\r\n")}}.toByteArray()
     }
     Text(stringResource(R.string.landmark_legend),style=MaterialTheme.typography.titleSmall)
@@ -44,7 +44,7 @@ import org.marsevents.core.*
                 p.transits.forEach {t->
                     TextButton(onClick={onTime(t)}){Text(stringResource(R.string.feature_transit,displayTime(t,site,utc)))}
                     FileExport(stringResource(R.string.save_ics),"MarsEvents-${f.id}-${t.toString().replace(':','-')}.ics","text/calendar",uniform=false){
-                        Exports.entriesCalendar(listOf(Exports.CalendarEntry("feature-transit|${f.id}|$t","Mars ${f.name} central meridian",t)),Instant.now()).toByteArray()
+                        localizedCalendar(listOf(Exports.CalendarEntry("feature-transit|${f.id}|$t",AppText.get(R.string.ui_419, f.name),t)),Instant.now()).toByteArray()
                     }
                 }
                 Text(stringResource(R.string.feature_windows),style=MaterialTheme.typography.titleSmall)

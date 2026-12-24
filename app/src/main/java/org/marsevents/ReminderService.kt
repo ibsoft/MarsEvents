@@ -38,7 +38,7 @@ internal object ReminderScheduler {
  fun schedule(c:Context,r:ObservingReminder) {if(r.state=="scheduled")c.getSystemService(AlarmManager::class.java).setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP,maxOf(r.due.toEpochMilli(),System.currentTimeMillis()+1000),pending(c,r.id,"fire"))}
  fun cancel(c:Context,id:String){c.getSystemService(AlarmManager::class.java).cancel(pending(c,id,"fire"));c.getSystemService(NotificationManager::class.java).cancel(id,1)}
  fun create(c:Context,input:ObservingReminder):ObservingReminder {
-  require(input.event>Instant.now()&&input.due>Instant.now());require(ReminderRules.observable(input)){"Mars does not meet the selected visibility criteria at this event."}
+  require(input.event>Instant.now()&&input.due>Instant.now());require(ReminderRules.observable(input)){AppText.get(R.string.ui_347)}
   var chosen=input
   ReminderStore(c).update {rows->val previous=rows.find{it.event==input.event&&it.title==input.title&&it.site?.id==input.site?.id};chosen=input.copy(id=previous?.id ?: input.id);rows.filterNot{it.id==chosen.id}+chosen}
   schedule(c,chosen);return chosen
@@ -60,12 +60,12 @@ internal object ReminderScheduler {
   val state=when{now>r.event.plusSeconds(3600)->"expired";!enabled(c)->"permission denied";!ReminderRules.mayDeliver(r,now)||!ReminderRules.observable(r)->"suppressed";else->"delivered"}
   store.update{rows->rows.map{if(it.id==id)it.copy(state=state)else it}}
   if(state!="delivered")return
-  val manager=c.getSystemService(NotificationManager::class.java);manager.createNotificationChannel(NotificationChannel(channel,"Mars observing reminders",NotificationManager.IMPORTANCE_DEFAULT).apply{description="User-scheduled, best-effort Mars reminders";lockscreenVisibility=Notification.VISIBILITY_PRIVATE})
+  val manager=c.getSystemService(NotificationManager::class.java);manager.createNotificationChannel(NotificationChannel(channel,AppText.get(R.string.ui_356),NotificationManager.IMPORTANCE_DEFAULT).apply{description=AppText.get(R.string.ui_357);lockscreenVisibility=Notification.VISIBILITY_PRIVATE})
   val open=Intent(c,MainActivity::class.java).setAction(Intent.ACTION_VIEW).setData(Uri.parse(ObservationLinks.create(r.event))).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
-  val public=Notification.Builder(c,channel).setSmallIcon(R.drawable.ic_orbit).setContentTitle("MarsEvents reminder").setContentText("Open MarsEvents for details").build()
-  val notification=Notification.Builder(c,channel).setSmallIcon(R.drawable.ic_orbit).setContentTitle(r.title).setContentText("${r.event.atZone(r.site?.zone ?: ZoneOffset.UTC)} · best-effort reminder").setVisibility(Notification.VISIBILITY_PRIVATE).setPublicVersion(public).setAutoCancel(true)
+  val public=Notification.Builder(c,channel).setSmallIcon(R.drawable.ic_orbit).setContentTitle(AppText.get(R.string.ui_358)).setContentText(AppText.get(R.string.ui_359)).build()
+  val notification=Notification.Builder(c,channel).setSmallIcon(R.drawable.ic_orbit).setContentTitle(r.title).setContentText(AppText.get(R.string.ui_360, r.event.atZone(r.site?.zone ?: ZoneOffset.UTC))).setVisibility(Notification.VISIBILITY_PRIVATE).setPublicVersion(public).setAutoCancel(true)
    .setContentIntent(PendingIntent.getActivity(c,0,open,PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)).setDeleteIntent(pending(c,id,"dismiss"))
-   .addAction(Notification.Action.Builder(null,"Snooze 10 min",pending(c,id,"snooze")).build()).addAction(Notification.Action.Builder(null,"Dismiss",pending(c,id,"dismiss")).build()).build()
+   .addAction(Notification.Action.Builder(null,AppText.get(R.string.ui_361),pending(c,id,"snooze")).build()).addAction(Notification.Action.Builder(null,AppText.get(R.string.ui_362),pending(c,id,"dismiss")).build()).build()
   manager.notify(id,1,notification)
  }
 }

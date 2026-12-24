@@ -29,26 +29,26 @@ import kotlin.math.*
     val chosen=LocalDate.parse(date);val hours=days[chosen].orEmpty()
     var index by rememberSaveable(date){mutableIntStateOf(hours.indexOfFirst{instant>=it.instant&&instant<it.instant.plusSeconds(3600)}.coerceAtLeast(0))}
     val hour=hours.getOrNull(index) ?: return
-    Text("Forecast explorer",style=MaterialTheme.typography.titleLarge)
+    Text(AppText.get(R.string.ui_113),style=MaterialTheme.typography.titleLarge)
     Text("${days.firstKey()} – ${days.lastKey()} · ${zone.id}",style=MaterialTheme.typography.bodySmall)
     Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.SpaceBetween){
-        TextButton(enabled=chosen>days.firstKey(),onClick={date=days.keys.last{it<chosen}.toString()}){Text("‹ Previous day")}
+        TextButton(enabled=chosen>days.firstKey(),onClick={date=days.keys.last{it<chosen}.toString()}){Text(AppText.get(R.string.ui_114))}
         Text(chosen.toString(),Modifier.padding(top=12.dp))
-        TextButton(enabled=chosen<days.lastKey(),onClick={date=days.keys.first{it>chosen}.toString()}){Text("Next day ›")}
+        TextButton(enabled=chosen<days.lastKey(),onClick={date=days.keys.first{it>chosen}.toString()}){Text(AppText.get(R.string.ui_115))}
     }
-    val description="Hourly clouds, temperature and dew point, surface wind and ${level} hPa wind. Tap to select an hour."
+    val description=AppText.get(R.string.ui_116, level)
     Canvas(Modifier.fillMaxWidth().height(330.dp).clipToBounds().semantics{contentDescription=description}.pointerInput(hours){detectTapGestures{p->index=(((p.x/size.width*1000-95)/880).coerceIn(0f,1f)*(hours.size-1)).roundToInt()}}){
         val c=drawContext.canvas.nativeCanvas;c.save();c.clipRect(0f,0f,size.width,size.height);c.scale(size.width/1000f,size.height/640f);drawWeatherCharts(c,hours,level,zone,red,index);c.restore()
     }
-    if(hours.size>1)Slider(index.toFloat(),{index=it.roundToInt()},valueRange=0f..hours.lastIndex.toFloat(),steps=(hours.size-2).coerceAtLeast(0),modifier=Modifier.semantics{contentDescription="Forecast hour"})
+    if(hours.size>1)Slider(index.toFloat(),{index=it.roundToInt()},valueRange=0f..hours.lastIndex.toFloat(),steps=(hours.size-2).coerceAtLeast(0),modifier=Modifier.semantics{contentDescription=AppText.get(R.string.ui_117)})
     Text(displayTime(hour.instant,site,utc),style=MaterialTheme.typography.titleMedium)
     val lead=Duration.between(forecast.fetched,hour.instant).toDays()
-    if(lead>5)Text(if(lead>10)"Beyond 10 days: highly uncertain trend." else "Beyond 5 days: forecast confidence decreases.",style=MaterialTheme.typography.bodySmall)
+    if(lead>5)Text(if(lead>10)AppText.get(R.string.ui_118) else AppText.get(R.string.ui_119),style=MaterialTheme.typography.bodySmall)
     val delta=hour.values["temperature_2m"]?.let{temp->hour.values["dew_point_2m"]?.let{temp-it}}
-    Text("Temperature − dew point: ${delta?.let{number(it,1)} ?: "—"} °C · ${when{delta==null->"unavailable";delta<2->"higher dew risk";delta<3->"possible dew";else->"larger dew-point margin"}}",style=MaterialTheme.typography.bodySmall)
-    TextButton(onClick={onTime(hour.instant)}){Text("Observe at this hour")}
+    Text(AppText.get(R.string.ui_126, delta?.let{number(it,1)} ?: "—", when{delta==null->AppText.get(R.string.ui_122);delta<2->AppText.get(R.string.ui_123);delta<3->AppText.get(R.string.ui_124);else->AppText.get(R.string.ui_125)}),style=MaterialTheme.typography.bodySmall)
+    TextButton(onClick={onTime(hour.instant)}){Text(AppText.get(R.string.ui_127))}
     WeatherHourCard(hour,level,site,utc)
-    FileExport("Download conditions chart · PNG","MarsEvents-conditions-$date.png","image/png"){
+    FileExport(AppText.get(R.string.ui_128),"MarsEvents-conditions-$date.png","image/png"){
         val bitmap=Bitmap.createBitmap(1500,1035,Bitmap.Config.ARGB_8888);val c=AndroidCanvas(bitmap);c.scale(1.5f,1.5f);drawWeatherCharts(c,hours,level,zone,red,index)
         val p=Paint(Paint.ANTI_ALIAS_FLAG).apply{color=if(red)AndroidColor.RED else AndroidColor.WHITE;textSize=16f}
         c.drawText("MarsEvents · $date · ${zone.id} · Open-Meteo · CC BY 4.0",15f,664f,p)
@@ -61,10 +61,10 @@ internal fun drawWeatherCharts(c:AndroidCanvas,hours:List<WeatherHour>,level:Int
     if(hours.isEmpty())return
     val p=Paint(Paint.ANTI_ALIAS_FLAG).apply{textSize=17f};val ink=if(red)AndroidColor.RED else AndroidColor.rgb(220,225,237)
     data class Panel(val title:String,val fields:List<Pair<String,String>>,val floor:Double?,val ceiling:Double?)
-    val panels=listOf(Panel("Clouds · %",listOf("cloud_cover_low" to "Low","cloud_cover_mid" to "Mid","cloud_cover_high" to "High","cloud_cover" to "Total"),0.0,100.0),
-        Panel("Temperature · °C",listOf("temperature_2m" to "Air","dew_point_2m" to "Dew point"),null,null),
-        Panel("Surface wind · m/s",listOf("wind_speed_10m" to "10 m wind","wind_gusts_10m" to "Gusts"),0.0,null),
-        Panel("$level hPa wind · m/s",listOf("wind_speed_${level}hPa" to "Wind speed"),0.0,null))
+    val panels=listOf(Panel(AppText.get(R.string.ui_131),listOf("cloud_cover_low" to AppText.get(R.string.ui_133),"cloud_cover_mid" to AppText.get(R.string.ui_135),"cloud_cover_high" to AppText.get(R.string.ui_137),"cloud_cover" to AppText.get(R.string.ui_139)),0.0,100.0),
+        Panel(AppText.get(R.string.ui_140),listOf("temperature_2m" to AppText.get(R.string.ui_141),"dew_point_2m" to AppText.get(R.string.ui_142)),null,null),
+        Panel(AppText.get(R.string.ui_143),listOf("wind_speed_10m" to AppText.get(R.string.ui_145),"wind_gusts_10m" to AppText.get(R.string.ui_147)),0.0,null),
+        Panel(AppText.get(R.string.ui_148, level),listOf("wind_speed_${level}hPa" to AppText.get(R.string.ui_150)),0.0,null))
     val colors=listOf(AndroidColor.rgb(103,201,220),AndroidColor.rgb(255,185,116),AndroidColor.rgb(179,142,234),AndroidColor.rgb(224,231,236))
     fun x(i:Int)=95f+880f*i/max(1,hours.lastIndex)
     panels.forEachIndexed{row,panel->
@@ -79,7 +79,7 @@ internal fun drawWeatherCharts(c:AndroidCanvas,hours:List<WeatherHour>,level:Int
             p.style=Paint.Style.FILL;p.textSize=16f;c.drawText(label,380f+i*145,top-11,p)
         }
         p.color=ink;p.alpha=130;c.drawLine(x(selected.coerceIn(hours.indices)),top,x(selected.coerceIn(hours.indices)),bottom,p);p.alpha=255
-        if(values.isEmpty()){p.textSize=18f;c.drawText("Unavailable from this model",330f,top+55,p)}
+        if(values.isEmpty()){p.textSize=18f;c.drawText(AppText.get(R.string.ui_151),330f,top+55,p)}
     }
     val fmt=DateTimeFormatter.ofPattern("HH:mm").withZone(zone);p.color=ink;p.textSize=16f
     for(i in 0..4){val index=hours.lastIndex*i/4;c.drawText(fmt.format(hours[index].instant),x(index)-24,633f,p)}

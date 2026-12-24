@@ -37,14 +37,14 @@ object Exports {
         }
     }
     data class CalendarEntry(val id:String,val title:String,val start:Instant,val end:Instant?=null)
-    fun entriesCalendar(entries:List<CalendarEntry>,created:Instant):String {
+    fun entriesCalendar(entries:List<CalendarEntry>,created:Instant,description:String="Experimental independently calculated MarsEvents prediction."):String {
         val lines=mutableListOf("BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//MarsEvents//Mars events//EN","CALSCALE:GREGORIAN")
         entries.forEach {e->
             require(e.end==null||e.end>e.start)
             val id=UUID.nameUUIDFromBytes(e.id.toByteArray(Charsets.UTF_8))
             lines+=listOf("BEGIN:VEVENT","UID:$id@marsevents.local","DTSTAMP:${utc.format(created)}","DTSTART:${utc.format(e.start)}")
             e.end?.let {lines+="DTEND:${utc.format(it)}"}
-            lines+=listOf("SUMMARY:${icsEscape(e.title)}","DESCRIPTION:Experimental independently calculated MarsEvents prediction.","END:VEVENT")
+            lines+=listOf("SUMMARY:${icsEscape(e.title)}","DESCRIPTION:${icsEscape(description)}","END:VEVENT")
         }
         lines+="END:VCALENDAR";return lines.joinToString("\r\n",postfix="\r\n",transform=::fold)
     }
@@ -55,12 +55,12 @@ object Exports {
             if(bytes+n>75){out.append("\r\n ");bytes=1};out.append(text);bytes+=n}
         return out.toString()
     }
-    fun calendar(events:List<Crossing>,siteId:String,created:Instant):String {
+    fun calendar(events:List<Crossing>,siteId:String,created:Instant,title:(Crossing.Kind)->String={it.name.replace('_',' ')},description:String="Experimental computed crossing. ${AstronomyEngine.source}. Location redacted."):String {
         val lines=mutableListOf("BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//MarsEvents//Observing calendar//EN","CALSCALE:GREGORIAN")
         events.forEach {e->
             val id=UUID.nameUUIDFromBytes("$siteId|${e.kind}|${e.instant}".toByteArray(Charsets.UTF_8))
             lines+=listOf("BEGIN:VEVENT","UID:$id@marsevents.local","DTSTAMP:${utc.format(created)}","DTSTART:${utc.format(e.instant)}",
-                "SUMMARY:${icsEscape(e.kind.name.replace('_',' '))}","DESCRIPTION:${icsEscape("Experimental computed crossing. ${AstronomyEngine.source}. Location redacted.")}","END:VEVENT")
+                "SUMMARY:${icsEscape(title(e.kind))}","DESCRIPTION:${icsEscape(description)}","END:VEVENT")
         }
         lines+="END:VCALENDAR";return lines.joinToString("\r\n",postfix="\r\n",transform=::fold)
     }

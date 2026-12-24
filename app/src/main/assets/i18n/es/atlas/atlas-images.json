@@ -1,0 +1,89 @@
+{
+  "images": [
+    {
+      "id": "hubble",
+      "group": "polar",
+      "title": "El casquete norte a través de las estaciones",
+      "credit": "NASA, Phil James (Univ. Toledo), Todd Clancy (Space Science Inst., Boulder, CO), Steve Lee (Univ. Colorado)",
+      "date": "Hubble WFPC2 · octubre de 1996–marzo de 1997 · publicado el 20 de mayo de 1997",
+      "caption": "Serie histórica del retroceso del casquete norte. Las imágenes tienen distintas geometrías de observación; compare estación y escala antes de interpretar el tamaño aparente. No es un pronóstico actual.",
+      "source": "https://science.nasa.gov/asset/hubble/seasonal-changes-in-mars-north-polar-ice-cap/",
+      "file": "hubble.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/1997/05/STScI-01EVTAGAY3RM9RYSGJVKVT9184.jpg/jcr:content/renditions/3000x2250.jpg",
+      "sha256": "b2a485d94060acfd19d84b9223a36825cf20def462cbbca50f7020d0a247feb4"
+    },
+    {
+      "id": "north-image",
+      "group": "polar",
+      "title": "Relieve del polo norte",
+      "credit": "NASA/JPL/GSFC · PIA02053",
+      "date": "Publicado el 23 de junio de 1999",
+      "caption": "Topografía MOLA de la región polar norte. Visualización del relieve, no fotografía de luz visible ni mapa de hielo actual.",
+      "source": "https://science.nasa.gov/photojournal/north-polar-topography-mola/",
+      "file": "north-image.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02053/PIA02053.jpg",
+      "sha256": "435c253cfbd2c0859d00128230492b373dadb945200d8772137b14221988a683"
+    },
+    {
+      "id": "south-image",
+      "group": "polar",
+      "title": "Depósitos estratificados del polo sur",
+      "credit": "NASA/JPL/ASI/ESA/Univ. of Rome/MOLA Science Team/USGS · PIA09226",
+      "date": "Publicado el 15 de marzo de 2007; datos MOLA 1997–2001",
+      "caption": "El color indica elevación. El límite negro delimita depósitos estratificados cartografiados. El círculo polar oscuro marca el límite de cobertura MARSIS, no un lago abierto.",
+      "source": "https://science.nasa.gov/photojournal/upper-surface-of-icy-layers-covering-mars-south-polar-region/",
+      "file": "south-image.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia09/pia09226/PIA09226.jpg",
+      "sha256": "7f33a3bf0d59b87911d42aecc0bb78afcf779f769aed91ed0ba2599c3ce750ce"
+    },
+    {
+      "id": "spiders",
+      "group": "polar",
+      "title": "Abanicos de polvo de la primavera austral",
+      "credit": "NASA/JPL/Univ. of Arizona · PIA09660",
+      "date": "Captado el 4 de abril de 2007 · Ls 210.8°",
+      "caption": "Observación HiRISE de abanicos sobre hielo estacional de CO₂. Las estructuras pequeñas requieren imágenes orbitales; es un ejemplo histórico.",
+      "source": "https://science.nasa.gov/photojournal/dust-fans-on-the-seasonal-carbon-dioxide-polar-cap/",
+      "file": "spiders.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia09/pia09660/PIA09660.jpg",
+      "sha256": "34619466f09772489d8dfcddf1e20a9548fdc74b9322cd14810f9595cde06097"
+    },
+    {
+      "id": "phobos",
+      "group": "moons",
+      "title": "Fobos y Stickney",
+      "credit": "NASA/JPL-Caltech/University of Arizona · PIA10368",
+      "date": "Captado el 23 de marzo de 2008 · MRO HiRISE · PSP_007769_9010",
+      "caption": "El color combina canales azul-verde, rojo e infrarrojo cercano, resaltando diferencias superficiales. Stickney domina abajo a la derecha. Estos detalles de escala espacial no se resuelven en imágenes terrestres de aficionados.",
+      "source": "https://science.nasa.gov/photojournal/phobos-from-6800-kilometers-color/",
+      "file": "phobos.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia10/pia10368/PIA10368.jpg",
+      "sha256": "5c27054d5b498afdaa0022dacfc0c7255f0fb5d9f64c8fb650b31d03c053b9c9"
+    },
+    {
+      "id": "deimos",
+      "group": "moons",
+      "title": "Deimos en color realzado",
+      "credit": "NASA/JPL-Caltech/University of Arizona",
+      "date": "Captado el 21 de febrero de 2009 · MRO HiRISE",
+      "caption": "El color realzado destaca diferencias sutiles de la superficie. Es una imagen espacial, no color natural a simple vista ni una vista en directo.",
+      "source": "https://science.nasa.gov/mars/moons/deimos/",
+      "file": "deimos.jpg",
+      "download": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/Deimos732X520.jpg?fit=clip&h=520&w=732",
+      "sha256": "037af47c42dd3309ca2537c1c181005883c917a3445bb2f787a5565d31123c80"
+    },
+    {
+      "id": "south-pits",
+      "group": "polar",
+      "title": "Fosas en el casquete residual sur",
+      "credit": "NASA/JPL/University of Arizona · PIA22870",
+      "date": "Captado el 20 de agosto de 2018 · MRO HiRISE",
+      "caption": "El hielo residual de CO₂ se erosiona formando fosas llamadas terreno de «queso suizo». Su crecimiento no demuestra por sí solo un cambio climático global. Detalle de escala espacial.",
+      "source": "https://science.nasa.gov/photojournal/the-changing-ice-cap-of-mars/",
+      "file": "south-pits.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22870/PIA22870.jpg",
+      "sha256": "3b0593a5b591ac9366ba5400c0d7aa2c552d7e88b197618b7696ae10f98f0876"
+    }
+  ],
+  "language": "es"
+}

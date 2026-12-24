@@ -1,0 +1,95 @@
+MarsEvents illustrated science guides
+Historical NASA scientific imagery, with original credits and source links retained. Images are unmodified; Jezero uses NASA’s published preview. No NASA endorsement is implied. Source-page annotations, colors and image processing remain as published.
+
+landform-olympus.jpg
+Credit: NASA/MOLA Science Team
+Source: https://science.nasa.gov/photojournal/major-martian-volcanoes-from-mola-olympus-mons/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02805/PIA02805.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02805/PIA02805.jpg
+SHA-256: 1676380819eb0e88fa931040112bbf27ab633d1d43ca3eba62cf6f3428f22c75
+
+landform-tharsis.jpg
+Credit: NASA/JPL/MSSS
+Source: https://science.nasa.gov/photojournal/regional-view-of-the-tharsis-volcanoes/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02049/PIA02049.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02049/PIA02049.jpg
+SHA-256: ce46e6bb83dda4ae68600927a4804d377feb6acbdad2f698b2aadd1be284977e
+
+landform-elysium.jpg
+Credit: NASA/JPL/USGS
+Source: https://science.nasa.gov/photojournal/elysium/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00412/PIA00412.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00412/PIA00412.jpg
+SHA-256: ae4fc0eb5e49df6efc04cbbfb485a1e4477ec613baaaf10f181b06479bcfdfe0
+
+landform-valles.jpg
+Credit: NASA/JPL/USGS
+Source: https://science.nasa.gov/photojournal/valles-marineris-hemisphere/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00003/PIA00003.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00003/PIA00003.jpg
+SHA-256: 143dacd6a48baad4e9a7ad88dd9ec40d600c436ab0f484fbea2c3fd7bb0d6b4e
+
+landform-hellas.jpg
+Credit: NASA/JPL-Caltech/Univ. of Arizona
+Source: https://science.nasa.gov/photojournal/to-great-depths/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia21/pia21570/PIA21570.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia21/pia21570/PIA21570.jpg
+SHA-256: 1efbacada98995e2dc32ebfbfc77c136572bb28a814e380be69e13e621c4364c
+
+landform-gale.jpg
+Credit: NASA/JPL-Caltech/ESA/DLR/FU Berlin/MSSS
+Source: https://science.nasa.gov/photojournal/mount-sharp-inside-gale-crater-mars/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia15/pia15292/PIA15292.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia15/pia15292/PIA15292.jpg
+SHA-256: acb4bfa3ab613f275e090913db531d5f454bc414a6fd66bee55f71f99492a58a
+
+landform-syrtis.jpg
+Credit: Steve Lee (University of Colorado), Jim Bell (Cornell University), Mike Wolff (Space Science Institute), and NASA
+Source: https://science.nasa.gov/photojournal/a-closer-hubble-encounter-with-mars-syrtis-major/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia01/pia01592/PIA01592.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia01/pia01592/PIA01592.jpg
+SHA-256: 5e6bce1a4de639146a4b31908a8f1274affef965470e4d47ee396f2365f518c2
+
+landform-jezero.jpg
+Credit: NASA/JPL-Caltech/ASU/MSSS
+Source: https://science.nasa.gov/photojournal/detailed-panorama-of-mars-jezero-crater-delta/
+Bundled asset: https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia24/pia24921/PIA24921.jpg?w=1280&h=359&fit=clip
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24921/PIA24921.jpg
+SHA-256: 166e6f7d9a00231ddd0135e1ca03350269adae3ae4997fb647dd1d49ec1571a6
+
+landform-soil.jpg
+Credit: NASA/JPL-Caltech/MSSS
+Source: https://science.nasa.gov/photojournal/wind-blown-martian-sand/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia16/pia16174/PIA16174.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia16/pia16174/PIA16174.jpg
+SHA-256: 85e4078accd1b88255531705ce572bf95c414a8f3523281e6b4b867c7429c6b2
+
+landform-storms.jpg
+Credit: NASA/JPL-Caltech/MSSS
+Source: https://science.nasa.gov/photojournal/mars-before-and-after-dust-storm/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22487/PIA22487.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22487/PIA22487.jpg
+SHA-256: 432670669985f22c254839064d1538fcbc14a2e696bafa8714b33c4a3ac3c4e2
+
+landform-devils.jpg
+Credit: NASA/JPL-Caltech/MSSS
+Source: https://science.nasa.gov/photojournal/dust-devil-photobombs-perseverances-selfie/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26574/PIA26574.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26574/PIA26574.jpg
+SHA-256: 36484bc7acaffc2c65327c51c9628f93bfb088f7a46e7792bc4f06e1a10a41ae
+
+landform-magnetic.jpg
+Credit: NASA, Jack Connerney, Mario Acuna, Carol Ladd
+Source: https://science.nasa.gov/photojournal/magnetic-strips-preserve-record-of-ancient-mars/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02008/PIA02008.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02008/PIA02008.jpg
+SHA-256: 5d6542c9f85a07d0f69606b2088bade43b5d7c767af54ade3834cbc8ec920c56
+
+landform-atmosphere.jpg
+Credit: NASA/JPL-Caltech/MSSS/SSI
+Source: https://science.nasa.gov/photojournal/curiosity-views-twilight-clouds/
+Bundled asset: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26519/PIA26519.jpg
+Original download: https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26519/PIA26519.jpg
+SHA-256: 539eb74bcb5e6bd09d8d7f3d4ddd54b3e3e0e077a316ba2415d072f407a365be
+
+ROI coordinates: USGS/IAU Gazetteer, planetocentric, east-positive. Control networks are recorded per feature. Points indicate named-feature centres; they are not image footprints.

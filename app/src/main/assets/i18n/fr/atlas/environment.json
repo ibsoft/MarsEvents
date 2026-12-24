@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "language": "fr",
+  "reviewed": "2026-12-24",
+  "regions": [
+    {
+      "id": "soil",
+      "file": "landform-soil.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia16/pia16174/PIA16174.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia16/pia16174/PIA16174.jpg",
+      "source": "https://science.nasa.gov/photojournal/wind-blown-martian-sand/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2012-10-30",
+      "sha256": "85e4078accd1b88255531705ce572bf95c414a8f3523281e6b4b867c7429c6b2",
+      "pixels": [
+        2316,
+        1152
+      ],
+      "bytes": 530146,
+      "title": "Sol, sable et régolithe",
+      "summary": "Les matériaux meubles enregistrent la géologie et l’action du vent.",
+      "body": "Le régolithe comprend fragments de roche, sable et poussière fine. Des minéraux basaltiques sont présents dans les sables analysés ; le fer oxydé contribue à la couleur rouge. Le sol martien n’est pas une terre fertile ordinaire, et un échantillon local ne représente pas toute la planète.\n\nROI : Rocknest, dans Gale, montre des matériaux triés par le vent. Comparez gros grains, poussière fine et dépôts abrités. Ces textures ne sont pas résolues depuis la Terre.",
+      "caption": "Mastcam de Curiosity à Rocknest : couleurs originales à gauche, balance des blancs terrestre à droite.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/wind-blown-martian-sand/",
+        "https://science.nasa.gov/mars/facts/",
+        "https://mars.nasa.gov/files/msl/2014-MSL-extended-mission-plan.pdf"
+      ]
+    },
+    {
+      "id": "storms",
+      "file": "landform-storms.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22487/PIA22487.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22487/PIA22487.jpg",
+      "source": "https://science.nasa.gov/photojournal/mars-before-and-after-dust-storm/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2018-07-19",
+      "sha256": "432670669985f22c254839064d1538fcbc14a2e696bafa8714b33c4a3ac3c4e2",
+      "pixels": [
+        1816,
+        1024
+      ],
+      "bytes": 48309,
+      "title": "Tempêtes de poussière et sable mobile",
+      "summary": "Des tempêtes locales peuvent devenir régionales ou presque planétaires.",
+      "body": "La poussière fine en suspension atténue le Soleil et modifie le chauffage atmosphérique. Le sable se déplace plus près du sol ; une brume planétaire n’est pas un mur de sable. Les grands épisodes sont favorisés au printemps/été austral, mais pas chaque année martienne.\n\nROI : comparez Hellas, Syrtis Major et leurs alentours à différentes dates. Cherchez une poussière brillante en expansion et une baisse du contraste, en contrôlant turbulence terrestre et traitement. Ce guide n’est pas une prévision en direct.",
+      "caption": "Comparaison MRO MARCI avant et pendant l’épisode de 2018 ; image historique fixe.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/mars-before-and-after-dust-storm/",
+        "https://www.jpl.nasa.gov/news/storm-chasers-on-mars-searching-for-dusty-secrets/",
+        "https://www.nasa.gov/missions/martian-dust-could-help-explain-water-loss-plus-other-learnings-from-global-storm/"
+      ]
+    },
+    {
+      "id": "devils",
+      "file": "landform-devils.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26574/PIA26574.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26574/PIA26574.jpg",
+      "source": "https://science.nasa.gov/photojournal/dust-devil-photobombs-perseverances-selfie/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2025-05-21",
+      "sha256": "36484bc7acaffc2c65327c51c9628f93bfb088f7a46e7792bc4f06e1a10a41ae",
+      "pixels": [
+        12033,
+        7168
+      ],
+      "bytes": 8381083,
+      "title": "Tourbillons de poussière",
+      "summary": "Des vortex convectifs qui soulèvent la poussière du sol.",
+      "body": "Le sol chauffé par le Soleil réchauffe l’air. L’air ascendant peut former un vortex visible lorsqu’il transporte de la poussière. Ces tourbillons apparaissent aussi par ciel clair et peuvent laisser des traces sombres en retirant la poussière claire. Ils diffèrent des tempêtes régionales.\n\nROI : examinez traces et colonnes étroites sur les images orbitales ou des rovers. Les télescopes terrestres ordinaires ne résolvent pas les tourbillons individuels.",
+      "caption": "Selfie de Perseverance, 10 mai 2025 : tourbillon à environ 5 km, à gauche du rover ; couleurs renforcées.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/dust-devil-photobombs-perseverances-selfie/",
+        "https://science.nasa.gov/photojournal/dust-devils-in-gusev-crater-sol-463/"
+      ]
+    },
+    {
+      "id": "magnetic",
+      "file": "landform-magnetic.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02008/PIA02008.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02008/PIA02008.jpg",
+      "source": "https://science.nasa.gov/photojournal/magnetic-strips-preserve-record-of-ancient-mars/",
+      "credit": "NASA, Jack Connerney, Mario Acuna, Carol Ladd",
+      "date": "1999-05-03",
+      "sha256": "5d6542c9f85a07d0f69606b2088bade43b5d7c767af54ade3834cbc8ec920c56",
+      "pixels": [
+        1152,
+        879
+      ],
+      "bytes": 147884,
+      "title": "Champs magnétiques et vent solaire",
+      "summary": "Un magnétisme ancien dans la croûte sans champ global terrestre.",
+      "body": "Mars ne possède aujourd’hui aucun champ global produit par une dynamo active. La croûte aimantée, surtout dans les anciens terrains du sud, conserve des champs passés. Le vent solaire interagit avec l’ionosphère et crée un environnement magnétique induit. L’échappement atmosphérique implique plusieurs processus.\n\nROI : étudiez la carte magnétique Terra Cimmeria–Terra Sirenum. Ses bandes ne sont pas des rayures visibles du sol et ne prouvent pas seules une tectonique des plaques.",
+      "caption": "Carte magnétique MGS : faux rouge et bleu indiquant des directions opposées du champ, pas les couleurs du sol.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/magnetic-strips-preserve-record-of-ancient-mars/",
+        "https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/"
+      ]
+    },
+    {
+      "id": "atmosphere",
+      "file": "landform-atmosphere.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26519/PIA26519.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26519/PIA26519.jpg",
+      "source": "https://science.nasa.gov/photojournal/curiosity-views-twilight-clouds/",
+      "credit": "NASA/JPL-Caltech/MSSS/SSI",
+      "date": "2025-02-11",
+      "sha256": "539eb74bcb5e6bd09d8d7f3d4ddd54b3e3e0e077a316ba2415d072f407a365be",
+      "pixels": [
+        572,
+        1001
+      ],
+      "bytes": 43142,
+      "title": "Atmosphère, nuages et pression",
+      "summary": "Une atmosphère ténue dominée par le dioxyde de carbone.",
+      "body": "Plus de 95% de l’atmosphère est du CO₂, avec moins d’azote et d’argon. La pression au sol est généralement inférieure à 1% de celle au niveau marin terrestre et varie avec altitude et saison. Les nuages contiennent de la glace d’eau ou, plus haut et plus froid, du CO₂ gelé.\n\nROI : comparez brume du limbe, nuages polaires et volcaniques. Les images crépusculaires des rovers montrent des détails ; les nuages de CO₂ illustrés furent estimés à 60–80 km au-dessus de Gale.",
+      "caption": "Nuages crépusculaires de Curiosity, 17 janvier 2025 ; couleurs renforcées et trois coins masqués par la roue à filtres.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/curiosity-views-twilight-clouds/",
+        "https://science.nasa.gov/mars/facts/",
+        "https://science.nasa.gov/wp-content/uploads/2024/03/44747_MSL-Landing.pdf"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<resources>
+<string name="extra_0">"scheduled"</string>
+<string name="extra_1">"expired"</string>
+<string name="extra_2">"dismissed"</string>
+<string name="extra_3">"permission denied"</string>
+<string name="extra_4">"suppressed"</string>
+<string name="extra_5">"delivered"</string>
+<string name="extra_6">"calm"</string>
+<string name="extra_7">"normal"</string>
+<string name="extra_8">"active"</string>
+<string name="extra_9">"high"</string>
+<string name="extra_10">"Independent numerical search · experimental"</string>
+<string name="extra_11">"Planetary Events · published season key date"</string>
+<string name="extra_12">"Astronomy Engine / NASA Mars24 independent model"</string>
+<string name="extra_13">"JPL DE421 / IAU 2015 · Planetary Events 2-hour season table"</string>
+<string name="extra_14">"Maximum phase: phase angle 37.9°, 89% illuminated, defect 0.72″"</string>
+<string name="extra_15">"Western quadrature (Mars 90° west of the Sun)"</string>
+<string name="extra_16">"Ls 45° — aphelion cloud belt forming"</string>
+<string name="extra_17">"Mars stationary: retrograde motion begins"</string>
+<string name="extra_18">"Opposition of Mars"</string>
+<string name="extra_19">"Closest Earth–Mars approach (0.678 au, 101.4 million km)"</string>
+<string name="extra_20">"Mars at aphelion (Ls ≈ 71°)"</string>
+<string name="extra_21">"Mars stationary: retrograde motion ends"</string>
+<string name="extra_22">"Ls 90° — northern summer solstice on Mars"</string>
+<string name="extra_23">"Eastern quadrature (Mars 90° east of the Sun)"</string>
+<string name="extra_24">"Maximum phase: phase angle 38.4°, 89% illuminated, defect 0.75″"</string>
+<string name="extra_25">"Original provider message"</string>
+<string name="extra_26">"Experimental independently calculated MarsEvents prediction."</string>
+<string name="extra_27">"Experimental computed crossing. Astronomy Engine 2.1.19 (MIT). Location redacted."</string>
+<string name="extra_28">"Original source and licence documents"</string>
+</resources>
