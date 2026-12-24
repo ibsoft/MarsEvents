@@ -60,15 +60,15 @@ internal fun journalReport(rows:List<JournalSession>,store:JournalStore,location
  val pdf=PdfDocument();val paint=Paint(Paint.ANTI_ALIAS_FLAG).apply{color=Color.rgb(35,42,52);textSize=11f}
  var page:PdfDocument.Page?=null;var y=0f;var count=0
  fun newPage(){page?.let{pdf.finishPage(it)};page=pdf.startPage(PdfDocument.PageInfo.Builder(595,842,++count).create());y=48f
-  val c=checkNotNull(page).canvas;paint.textSize=21f;paint.color=Color.rgb(137,62,34);c.drawText("MarsEvents · Observation report",38f,y,paint);y+=30;paint.textSize=10f;paint.color=Color.DKGRAY;c.drawText("Private observing record · page $count",38f,817f,paint);paint.textSize=11f}
+  val c=checkNotNull(page).canvas;paint.textSize=21f;paint.color=Color.rgb(137,62,34);c.drawText(AppText.get(R.string.ui_14),38f,y,paint);y+=30;paint.textSize=10f;paint.color=Color.DKGRAY;c.drawText(AppText.get(R.string.ui_15, count),38f,817f,paint);paint.textSize=11f}
  fun line(text:String,bold:Boolean=false){paint.typeface=if(bold)Typeface.create(Typeface.SANS_SERIF,Typeface.BOLD)else Typeface.create(Typeface.SANS_SERIF,Typeface.NORMAL)
   text.split('\n').forEach{raw->var remaining=raw.ifEmpty{" "};while(remaining.isNotEmpty()){if(page==null||y>770)newPage();val n=paint.breakText(remaining,true,519f,null).coerceAtLeast(1);checkNotNull(page).canvas.drawText(remaining.take(n),38f,y,paint);y+=16;remaining=remaining.drop(n)}}}
  try {
   rows.forEachIndexed{i,s->if(i>0)newPage()
-   line(s.title,true);line("UTC: ${s.instant}");line("Local: ${s.instant.atZone(java.time.ZoneId.of(s.zone))}")
-   line(if(location)"Site: ${s.siteName} · ${s.latitude ?: ""}, ${s.longitude ?: ""}"else"Site: withheld")
-   line("Rating: ${s.rating}/5 · Tags: ${s.tags}");line("Equipment",true);line(s.equipment.ifBlank{"Not recorded"});line("Conditions",true);line(s.conditions.ifBlank{"Not recorded"});line("Notes",true);line(s.notes.ifBlank{"No notes"});line("Scientific snapshot and sources",true);line(s.science.ifBlank{"No calculation snapshot"})
-   if(photos)s.photos.forEach{id->val bitmap=BitmapFactory.decodeFile(store.photo(id).path) ?: error("Missing journal photo");try{newPage();line(s.title+" · photo",true);val scale=minOf(519f/bitmap.width,650f/bitmap.height);val w=bitmap.width*scale;val h=bitmap.height*scale;checkNotNull(page).canvas.drawBitmap(bitmap,null,RectF(38f,y,38f+w,y+h),paint);y+=h+18;line("Re-encoded photo; original embedded metadata removed.")}finally{bitmap.recycle()}}
+   line(s.title,true);line(AppText.get(R.string.ui_16, s.instant));line(AppText.get(R.string.ui_17, s.instant.atZone(java.time.ZoneId.of(s.zone))))
+   line(if(location)AppText.get(R.string.ui_18, s.siteName, s.latitude ?: "", s.longitude ?: "")else AppText.get(R.string.ui_19))
+   line(AppText.get(R.string.ui_20, s.rating, s.tags));line(AppText.get(R.string.ui_21),true);line(s.equipment.ifBlank{AppText.get(R.string.ui_22)});line(AppText.get(R.string.ui_23),true);line(s.conditions.ifBlank{AppText.get(R.string.ui_22)});line(AppText.get(R.string.ui_24),true);line(s.notes.ifBlank{AppText.get(R.string.ui_25)});line(AppText.get(R.string.ui_26),true);line(s.science.ifBlank{AppText.get(R.string.ui_27)})
+   if(photos)s.photos.forEach{id->val bitmap=BitmapFactory.decodeFile(store.photo(id).path) ?: error(AppText.get(R.string.ui_28));try{newPage();line(s.title+AppText.get(R.string.ui_29),true);val scale=minOf(519f/bitmap.width,650f/bitmap.height);val w=bitmap.width*scale;val h=bitmap.height*scale;checkNotNull(page).canvas.drawBitmap(bitmap,null,RectF(38f,y,38f+w,y+h),paint);y+=h+18;line(AppText.get(R.string.ui_30))}finally{bitmap.recycle()}}
   }
   page?.let{pdf.finishPage(it)};page=null
   return ByteArrayOutputStream().use{pdf.writeTo(it);it.toByteArray()}

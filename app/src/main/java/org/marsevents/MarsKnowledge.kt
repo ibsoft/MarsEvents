@@ -42,18 +42,20 @@ internal fun readChapters(text:String):List<ScienceChapter> {val root=JSONObject
 }
 @Composable internal fun MarsNowCard() {
  val now=marsNow();val cal=remember(now){MarsCalendar.at(now)};val msd=remember(now){MarsCalendar.solDate(now)};val year=remember(now){MarsCalendar.yearDate(now)};var open by rememberSaveable{mutableStateOf(false)}
+ val diameter by produceState<Double?>(null,now){value=withContext(Dispatchers.Default){(MarsScience().geometry(now) as? Calculation.Available)?.value?.diameterArcsec}}
  Card(Modifier.fillMaxWidth().testTag("mars-now"),colors=CardDefaults.cardColors(containerColor=MaterialTheme.colorScheme.primaryContainer)){
   Column(Modifier.padding(18.dp),verticalArrangement=Arrangement.spacedBy(7.dp)){
-   Row(verticalAlignment=Alignment.CenterVertically){Icon(painterResource(R.drawable.nav_mars),null,Modifier.size(24.dp));Spacer(Modifier.width(10.dp));Text("Mars now",style=MaterialTheme.typography.titleLarge)}
-   Text(year?.let{"Sol ${it.solOfYear} · Mars Year ${it.year}"} ?: "Mars calendar date unavailable",style=MaterialTheme.typography.headlineMedium)
-   Text("Continuous Mars Sol Date (MSD) ${number(msd,3)} · MTC ${"%02d:%02d".format(Locale.ROOT,cal.airyMeanHours.toInt(),((cal.airyMeanHours%1)*60).toInt())}",style=MaterialTheme.typography.bodyMedium)
-   Text("North · ${MarsCalendar.hemisphereSeason(cal.solarLongitude,true)}\nSouth · ${MarsCalendar.hemisphereSeason(cal.solarLongitude,false)}",style=MaterialTheme.typography.titleMedium)
-   Text("Ls ${number(cal.solarLongitude,2)}° · current clock, independent of the selected observing time",style=MaterialTheme.typography.bodySmall)
-   Text("A Martian year is about 668.6 sols. Here, Sol 1 starts at northern spring equinox. MSD counts continuously across years; rover mission sols start at landing.",style=MaterialTheme.typography.bodySmall)
-   TextButton(onClick={open=true}){Text("Seasons & what to expect")}
+   Row(verticalAlignment=Alignment.CenterVertically){Icon(painterResource(R.drawable.nav_mars),null,Modifier.size(24.dp));Spacer(Modifier.width(10.dp));Text(AppText.get(R.string.ui_256),style=MaterialTheme.typography.titleLarge)}
+   Text(year?.let{AppText.get(R.string.ui_257, it.solOfYear, it.year)} ?: AppText.get(R.string.ui_258),style=MaterialTheme.typography.headlineMedium)
+   Text(AppText.get(R.string.ui_259, number(msd,3), "%02d:%02d".format(Locale.ROOT,cal.airyMeanHours.toInt(),((cal.airyMeanHours%1)*60).toInt())),style=MaterialTheme.typography.bodyMedium)
+   Text(AppText.get(R.string.ui_260, AppText.season(MarsCalendar.hemisphereSeason(cal.solarLongitude,true)), AppText.season(MarsCalendar.hemisphereSeason(cal.solarLongitude,false))),style=MaterialTheme.typography.titleMedium)
+   Text(stringResource(R.string.mars_now_diameter,diameter?.let{number(it,2)} ?: "—"),style=MaterialTheme.typography.titleMedium,modifier=Modifier.testTag("mars-now-diameter"))
+   Text(AppText.get(R.string.ui_261, number(cal.solarLongitude,2)),style=MaterialTheme.typography.bodySmall)
+   Text(AppText.get(R.string.ui_262),style=MaterialTheme.typography.bodySmall)
+   TextButton(onClick={open=true}){Text(AppText.get(R.string.ui_263))}
   }
  }
- if(open)ScienceDialog("Mars seasons",{open=false}){SeasonGuide()}
+ if(open)ScienceDialog(AppText.get(R.string.ui_264),{open=false}){SeasonGuide()}
 }
 @Composable internal fun ScienceDialog(title:String,onClose:()->Unit,content:@Composable ()->Unit){
  Dialog(onDismissRequest=onClose,properties=DialogProperties(usePlatformDefaultWidth=false)){
@@ -67,9 +69,9 @@ internal fun readChapters(text:String):List<ScienceChapter> {val root=JSONObject
  var section by rememberSaveable{mutableIntStateOf(0)}
  Column(Modifier.fillMaxSize()){
   Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal=16.dp),horizontalArrangement=Arrangement.spacedBy(8.dp)){
-   listOf(R.string.science_library_tab,R.string.science_seasons_tab,R.string.science_polar_tab,R.string.science_moons_tab,R.string.science_landings_tab,R.string.science_about_tab).forEachIndexed{i,t->FilterChip(section==i,{section=i},label={Text(stringResource(t))})}
+   listOf(R.string.science_library_tab,R.string.science_seasons_tab,R.string.science_polar_tab,R.string.science_moons_tab,R.string.science_landings_tab,R.string.landforms_title,R.string.science_environment,R.string.science_about_tab).forEachIndexed{i,t->FilterChip(section==i,{section=i},label={Text(stringResource(t))})}
   }
-  Box(Modifier.weight(1f)){when(section){0->ScienceLibrary();1->SeasonGuide();2->ScienceAtlas(true,red);3->ScienceAtlas(false,red);4->LandingExplorer(red);else->AboutMarsEvents(red)}}
+  Box(Modifier.weight(1f)){when(section){0->ScienceLibrary();1->SeasonGuide();2->ScienceAtlas(true,red);3->ScienceAtlas(false,red);4->LandingExplorer(red);5->LandformsScreen(red);6->LandformsScreen(red,true);else->AboutMarsEvents(red)}}
  }
 }
 @Composable internal fun ExploreEntry(red:Boolean) {
@@ -84,7 +86,7 @@ internal fun readChapters(text:String):List<ScienceChapter> {val root=JSONObject
  val shown=remember(chapters,query){chapters.filter{scienceMatches(it,query)}}
  LazyColumn(Modifier.testTag("science-library"),contentPadding=PaddingValues(20.dp),verticalArrangement=Arrangement.spacedBy(14.dp)){
   item{Text(stringResource(R.string.science_library_title),style=MaterialTheme.typography.headlineMedium);Text(stringResource(R.string.science_intro),style=MaterialTheme.typography.bodySmall)}
-  item{OutlinedTextField(query,{query=it.take(200)},label={Text(stringResource(R.string.science_search))},modifier=Modifier.fillMaxWidth(),singleLine=true,trailingIcon={if(query.isNotBlank())TextButton(onClick={query=""}){Text(stringResource(R.string.science_clear))}})}
+  item{ValidatedTextField(query,{query=it},maxLength=200,label={Text(stringResource(R.string.science_search))},modifier=Modifier.fillMaxWidth(),singleLine=true,trailingIcon={if(query.isNotBlank())TextButton(onClick={query=""}){Text(stringResource(R.string.science_clear))}})}
   item{Text(stringResource(R.string.science_count,shown.size),style=MaterialTheme.typography.labelLarge)}
   if(failed)item{Text(stringResource(R.string.science_failed),color=MaterialTheme.colorScheme.error)}
   if(chapters.isEmpty()&&!failed)item{LinearProgressIndicator(Modifier.fillMaxWidth())}
@@ -105,36 +107,36 @@ internal fun readChapters(text:String):List<ScienceChapter> {val root=JSONObject
  }
 }
 internal data class SeasonNote(val north:String,val south:String,val range:String,val sols:Int,val expect:String,val observe:String)
-internal val marsSeasonNotes=listOf(
- SeasonNote("Spring","Autumn","0° ≤ Ls < 90°",194,"The north polar seasonal cap retreats as sunlight returns. The south moves toward colder, darker conditions. The aphelion cloud belt develops across low latitudes during the first half of the Mars year.","Follow the north cap edge, morning/evening limb haze and bright orographic clouds near volcanoes. Viewing geometry may hide the pole; do not infer cap change from a single image."),
- SeasonNote("Summer","Winter","90° ≤ Ls < 180°",178,"The north polar cap approaches its seasonal minimum. Southern polar night supports frost accumulation and a polar hood. Water-ice clouds can remain conspicuous during the cooler aphelion part of the orbit.","Compare repeat images at similar central meridians. Look for low-latitude clouds and polar haze, allowing for the changing tilt toward Earth. A bright hood can conceal the underlying cap."),
- SeasonNote("Autumn","Spring","180° ≤ Ls < 270°",142,"The south polar seasonal cap recedes. Mars approaches perihelion near Ls 251°, receiving more sunlight. Regional dust activity is generally more vigorous; some years produce planet-encircling storms.","Monitor yellowish dust clouds, changing albedo contrast and the south cap. Treat storm growth as something to observe, not a calendar prediction. Keep exposure and processing comparable."),
- SeasonNote("Winter","Summer","270° ≤ Ls < 360°",154,"The north experiences polar winter and seasonal frost accumulation; the southern cap is near its minimum. The dusty perihelion season can continue into this quadrant before activity wanes toward the next equinox.","Watch the northern polar hood, southern high-latitude detail and lingering dust. A larger apparent Mars disk does not guarantee visibility through dust or poor terrestrial seeing.")
+internal val marsSeasonNotes get()=listOf(
+ SeasonNote(AppText.get(R.string.ui_267),AppText.get(R.string.ui_268),"0° ≤ Ls < 90°",194,AppText.get(R.string.ui_270),AppText.get(R.string.ui_271)),
+ SeasonNote(AppText.get(R.string.ui_272),AppText.get(R.string.ui_273),"90° ≤ Ls < 180°",178,AppText.get(R.string.ui_275),AppText.get(R.string.ui_276)),
+ SeasonNote(AppText.get(R.string.ui_268),AppText.get(R.string.ui_267),"180° ≤ Ls < 270°",142,AppText.get(R.string.ui_278),AppText.get(R.string.ui_279)),
+ SeasonNote(AppText.get(R.string.ui_273),AppText.get(R.string.ui_272),"270° ≤ Ls < 360°",154,AppText.get(R.string.ui_281),AppText.get(R.string.ui_282))
 )
 @Composable internal fun SeasonGuide(){val now=marsNow();val c=MarsCalendar.at(now);val active=MarsCalendar.seasonIndex(c.solarLongitude);val links=LocalUriHandler.current
  LazyColumn(Modifier.testTag("season-guide"),contentPadding=PaddingValues(20.dp),verticalArrangement=Arrangement.spacedBy(16.dp)){
-  item{Text("One planet · opposite seasons",style=MaterialTheme.typography.headlineMedium);Text("Now: Ls ${number(c.solarLongitude,2)}° · north ${marsSeasonNotes[active].north.lowercase()} / south ${marsSeasonNotes[active].south.lowercase()}",color=MaterialTheme.colorScheme.primary)}
-  item{Text("These are seasonal tendencies, not daily forecasts. Mars' eccentric orbit makes the seasons unequal. Durations below are rounded mean sols; local weather, altitude and illumination vary.")}
+  item{Text(AppText.get(R.string.ui_284),style=MaterialTheme.typography.headlineMedium);Text(AppText.get(R.string.ui_285, number(c.solarLongitude,2), marsSeasonNotes[active].north.lowercase(), marsSeasonNotes[active].south.lowercase()),color=MaterialTheme.colorScheme.primary)}
+  item{Text(AppText.get(R.string.ui_286))}
   items(marsSeasonNotes){s->val current=s==marsSeasonNotes[active];Card(colors=CardDefaults.cardColors(containerColor=if(current)MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceContainerLow)){Column(Modifier.padding(18.dp),verticalArrangement=Arrangement.spacedBy(10.dp)){
-   Text((if(current)"NOW · " else "")+"North ${s.north} / South ${s.south}",style=MaterialTheme.typography.titleLarge);Text("${s.range} · about ${s.sols} sols",style=MaterialTheme.typography.labelLarge);Text(s.expect);Text("What to look for",style=MaterialTheme.typography.titleMedium);Text(s.observe)
+   Text((if(current)AppText.get(R.string.ui_287) else "")+AppText.get(R.string.ui_288, s.north, s.south),style=MaterialTheme.typography.titleLarge);Text(AppText.get(R.string.ui_289, s.range, s.sols),style=MaterialTheme.typography.labelLarge);Text(s.expect);Text(AppText.get(R.string.ui_290),style=MaterialTheme.typography.titleMedium);Text(s.observe)
   }}}
-  item{Text("Ls is an orbital angle, not a date on Earth's calendar. Northern spring begins at Ls 0°; seasons do not remain in the same Earth months from one year to the next.",style=MaterialTheme.typography.bodySmall)}
-  item{TextButton(onClick={links.openUri("https://doi.org/10.1007/s11214-024-01092-z")}){Text("Scientific review · Dust and Clouds on Mars")}}
-  item{FileExport("Download all seasons · text","MarsEvents-seasons.txt","text/plain"){marsSeasonNotes.joinToString("\n\n"){"North ${it.north} / South ${it.south}\n${it.range}; approximately ${it.sols} sols\n${it.expect}\nObserving: ${it.observe}"}.toByteArray()}}
+  item{Text(AppText.get(R.string.ui_291),style=MaterialTheme.typography.bodySmall)}
+  item{TextButton(onClick={links.openUri("https://doi.org/10.1007/s11214-024-01092-z")}){Text(AppText.get(R.string.ui_292))}}
+  item{FileExport(AppText.get(R.string.ui_293),"MarsEvents-seasons.txt","text/plain"){marsSeasonNotes.joinToString("\n\n"){AppText.get(R.string.ui_294, it.north, it.south, it.range, it.sols, it.expect, it.observe)}.toByteArray()}}
  }
 }
 @Composable internal fun AboutMarsEvents(red:Boolean=false){val links=LocalUriHandler.current
  LazyColumn(contentPadding=PaddingValues(24.dp),verticalArrangement=Arrangement.spacedBy(18.dp)){
-  item{Image(painterResource(R.drawable.mars_brand),"MarsEvents Mars icon",Modifier.size(140.dp),colorFilter=if(red)androidx.compose.ui.graphics.ColorFilter.tint(androidx.compose.ui.graphics.Color.Red,androidx.compose.ui.graphics.BlendMode.Modulate)else null);Text("MarsEvents",style=MaterialTheme.typography.headlineLarge);Text("IBSoft",style=MaterialTheme.typography.titleLarge);Text("Ioannis A. Bouhras",style=MaterialTheme.typography.titleMedium)}
+  item{Image(painterResource(R.drawable.mars_brand),AppText.get(R.string.ui_295),Modifier.size(140.dp),colorFilter=if(red)androidx.compose.ui.graphics.ColorFilter.tint(androidx.compose.ui.graphics.Color.Red,androidx.compose.ui.graphics.BlendMode.Modulate)else null);Text("MarsEvents",style=MaterialTheme.typography.headlineLarge);Text("IBSoft",style=MaterialTheme.typography.titleLarge);Text("Ioannis A. Bouhras",style=MaterialTheme.typography.titleMedium)}
   item{TextButton(onClick={links.openUri("mailto:ioannis.bouhras@gmail.com")}){Text("ioannis.bouhras@gmail.com")}}
   item{Card{Column(Modifier.padding(20.dp),verticalArrangement=Arrangement.spacedBy(14.dp)){
-   Text("If you find my software useful, consider buying me a coffee! Your support helps me maintain and improve my open-source projects.")
-   MoreAction("Buy me a coffee · €4",R.drawable.ic_coffee,onClick={links.openUri("https://www.paypal.com/paypalme/insbhrs/4EUR")})
-   Text("Opens PayPal in your browser. Payment is optional and completed there.",style=MaterialTheme.typography.bodySmall)
+   Text(AppText.get(R.string.ui_299))
+   MoreAction(AppText.get(R.string.ui_300),R.drawable.ic_coffee,onClick={links.openUri("https://www.paypal.com/paypalme/insbhrs/4EUR")})
+   Text(AppText.get(R.string.ui_301),style=MaterialTheme.typography.bodySmall)
   }}}
-  item{Text("An independent Mars observing companion. Not affiliated with NASA, ESA, JPL, or Planetary Events. Scientific datasets, map assets and libraries retain their own attribution and licences.",style=MaterialTheme.typography.bodyMedium)}
+  item{Text(AppText.get(R.string.ui_302),style=MaterialTheme.typography.bodyMedium)}
   item{SourceNotices()}
  }
 }
 
-@Composable internal fun AboutEntry(red:Boolean){var open by rememberSaveable{mutableStateOf(false)};MoreAction("About MarsEvents · IBSoft",R.drawable.ic_info,onClick={open=true},highlight=true,red=red);if(open)ScienceDialog("About MarsEvents",{open=false}){AboutMarsEvents(red)}}
+@Composable internal fun AboutEntry(red:Boolean){var open by rememberSaveable{mutableStateOf(false)};MoreAction(AppText.get(R.string.ui_303),R.drawable.ic_info,onClick={open=true},highlight=true,red=red);if(open)ScienceDialog(AppText.get(R.string.ui_304),{open=false}){AboutMarsEvents(red)}}

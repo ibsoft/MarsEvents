@@ -55,7 +55,7 @@ private data class MoonViewData(val positions:List<MoonPosition>?,val peaks:List
             positions.forEach {p->
                 Text("${names[p.moon]} · ${number(p.separationArcsec,3)}″",style=MaterialTheme.typography.titleMedium)
                 Text(stringResource(R.string.moon_offsets,number(p.westArcsec,3),number(p.northArcsec,3)))
-                if(p.inShadow)Text("Approximate cylindrical shadow",color=MaterialTheme.colorScheme.primary)
+                if(p.inShadow)Text(AppText.get(R.string.ui_725),color=MaterialTheme.colorScheme.primary)
                 if(p.behindDisk)Text(stringResource(R.string.moon_behind),color=MaterialTheme.colorScheme.primary)
             }
             FileExport(stringResource(R.string.save_csv),"MarsEvents-moons-${instant.toString().replace(':','-')}.csv","text/csv"){
@@ -68,7 +68,7 @@ private data class MoonViewData(val positions:List<MoonPosition>?,val peaks:List
         if(peaks==null)Text(stringResource(R.string.moons_coverage)) else {
             val entries=peaks.map{it.peak.position}
             FileExport(stringResource(R.string.save_ics),"MarsEvents-elongations-${night?.start.toString().replace(':','-')}.ics","text/calendar",entries.isNotEmpty()){
-                Exports.entriesCalendar(entries.map{Exports.CalendarEntry("moon|${it.moon}|${it.instant}","${names[it.moon]} — maximum elongation",it.instant)},Instant.now()).toByteArray()
+                localizedCalendar(entries.map{Exports.CalendarEntry("moon|${it.moon}|${it.instant}",AppText.get(R.string.ui_731, names[it.moon]),it.instant)},Instant.now()).toByteArray()
             }
             FileExport(stringResource(R.string.save_csv),"MarsEvents-elongations-${night?.start.toString().replace(':','-')}.csv","text/csv",entries.isNotEmpty()){
                 ("moon,utc,separation_arcsec,mars_altitude_deg,sun_altitude_deg,status\r\n"+peaks.joinToString("\r\n",postfix="\r\n"){val p=it.peak.position;"${p.moon},${p.instant},${p.separationArcsec},${it.altitude ?: ""},${it.sun ?: ""},experimental"}).toByteArray()

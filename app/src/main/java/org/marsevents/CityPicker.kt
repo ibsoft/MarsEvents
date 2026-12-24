@@ -27,8 +27,8 @@ internal object CityData {
     val index by produceState<CityIndex?>(null){value=withContext(Dispatchers.IO){CityData.load(context)}}
     val results by produceState<List<City>>(emptyList(),query,index){delay(150);value=withContext(Dispatchers.Default){index?.search(query) ?: emptyList()}}
     AlertDialog(onDismissRequest=onClose,title={Text(stringResource(R.string.city_search))},text={Column(Modifier.verticalScroll(rememberScrollState()),verticalArrangement=Arrangement.spacedBy(12.dp)) {
-        OutlinedTextField(query,{query=it.take(100)},label={Text(stringResource(R.string.city_query))},singleLine=true)
-        Row(horizontalArrangement=Arrangement.spacedBy(8.dp)){FilterChip(!online,{online=false},label={Text("Offline")});FilterChip(online,{online=true},label={Text("Online")})}
+        ValidatedTextField(query,{query=it},maxLength=100,label={Text(stringResource(R.string.city_query))},singleLine=true)
+        Row(horizontalArrangement=Arrangement.spacedBy(8.dp)){FilterChip(!online,{online=false},label={Text(AppText.get(R.string.ui_232))});FilterChip(online,{online=true},label={Text(AppText.get(R.string.ui_233))})}
         if(online)OnlineCitySearch(query,onSelect) else {
         Text(stringResource(R.string.city_source),style=MaterialTheme.typography.bodySmall)
         if(index==null)LinearProgressIndicator(Modifier.fillMaxWidth())

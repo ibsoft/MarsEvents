@@ -79,7 +79,7 @@ internal suspend fun createAnimation(context:Context,start:Instant,duration:Int,
             try {
                 for(i in 0 until 72) {
                     ensureActive();val time=start.plusMillis(duration*3_600_000L*i/71)
-                    val g=(science.geometry(time) as? Calculation.Available)?.value ?: error("Outside geometry coverage")
+                    val g=(science.geometry(time) as? Calculation.Available)?.value ?: error(AppText.get(R.string.ui_314))
                     val frame=animationFrame(g,map,red,schematic,rotation,mirror,zoom,features,panX,panY,guides=guides,exaggeration=exaggeration,moons=moons)
                     try {
                         if(video!=null)video.frame(frame,i) else {
@@ -128,8 +128,8 @@ internal fun animationFrame(g:MarsGeometry,map:MarsSurface?,red:Boolean,schemati
     satellites?.let{drawMoonInset(canvas,it,g,RectF(6f,6f,146f,106f),red)}
     val paint=Paint(Paint.ANTI_ALIAS_FLAG).apply{color=if(red)Color.RED else Color.WHITE;textSize=14f}
     canvas.drawText("MarsEvents · ${g.instant}",8f,405f,paint);paint.textSize=10f
-    canvas.drawText(if(guides)"Illustrative heights 90/140/160 km · ${exaggeration}x" else if(g.source.contains("Planetary Events"))"Reference season ephemeris · illustrative disk" else "Astronomy Engine / IAU · illustrative disk",8f,422f,paint)
-    if(map?.magnetic==true)canvas.drawText("Map: NASA MGS MAG/ER · Connerney et al. 2005",8f,438f,paint)
-    else if(!schematic)canvas.drawText("Map: Solar System Scope / INOVE · CC BY 4.0",8f,438f,paint)
+    canvas.drawText(if(guides)AppText.get(R.string.ui_315, exaggeration) else if(g.source.contains("Planetary Events"))AppText.get(R.string.ui_317) else AppText.get(R.string.ui_318),8f,422f,paint)
+    if(map?.magnetic==true)canvas.drawText(AppText.get(R.string.ui_319),8f,438f,paint)
+    else if(!schematic)canvas.drawText(AppText.get(R.string.ui_320),8f,438f,paint)
     return frame
 }

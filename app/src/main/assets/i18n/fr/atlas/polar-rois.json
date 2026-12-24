@@ -1,0 +1,56 @@
+{
+  "coordinates": "Latitude planétocentrique, longitude est positive 0–360 degrés ; les centres des reliefs nommés utilisent le contrôle USGS MOLA. Les marqueurs ne sont pas les limites des reliefs ou de la glace.",
+  "rois": [
+    {
+      "id": "boreale",
+      "name": "Chasma Boreale",
+      "latitude": 82.54,
+      "longitudeEast": 312.36,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/1161",
+      "note": "Grand sillon du plateau polaire nord. Explorez relief et structure exposée dans les données orbitales ; n’identifiez pas une fine paroi de canyon sur des images télescopiques.",
+      "kind": "Centre d’un relief nommé par l’USGS · détail orbital",
+      "season": "Comparez le recul printanier du givre aux affleurements estivaux ; l’éclairage et la date exacte comptent."
+    },
+    {
+      "id": "olympia",
+      "name": "Olympia Undae",
+      "latitude": 81.16,
+      "longitudeEast": 178.48,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/4451",
+      "note": "Vaste champ de dunes du nord. Comparez les observations orbitales avec et sans givre. Ses limites ne sont pas celles du vestige brillant historique de la calotte Olympia.",
+      "kind": "Centre d’un relief nommé par l’USGS · détail orbital",
+      "season": "Comparez le recul printanier du givre aux affleurements estivaux ; l’éclairage et la date exacte comptent."
+    },
+    {
+      "id": "australe",
+      "name": "Chasma Australe",
+      "latitude": -82.35,
+      "longitudeEast": 95.03,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/1160",
+      "note": "Canyon polaire sud. Utilisez topographie et images orbitales pour explorer son lien avec les dépôts stratifiés ; le givre saisonnier peut modifier le contraste visible.",
+      "kind": "Centre d’un relief nommé par l’USGS · détail orbital",
+      "season": "Comparez le recul printanier du givre aux affleurements estivaux ; l’éclairage et la date exacte comptent."
+    },
+    {
+      "id": "promethei",
+      "name": "Promethei Lingula",
+      "latitude": -82.8,
+      "longitudeEast": 119.89,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/4831",
+      "note": "Lobe du terrain stratifié polaire sud. Cherchez la structure régionale sur les cartes et les couches exposées sur les images spatiales à haute résolution.",
+      "kind": "Centre d’un relief nommé par l’USGS · détail orbital",
+      "season": "Comparez le recul printanier du givre aux affleurements estivaux ; l’éclairage et la date exacte comptent."
+    },
+    {
+      "id": "fans",
+      "name": "Éventails de poussière printaniers HiRISE",
+      "latitude": -85.4,
+      "longitudeEast": 104.1,
+      "source": "https://science.nasa.gov/photojournal/dust-fans-on-the-seasonal-carbon-dioxide-polar-cap/",
+      "note": "Centre de PSP_003180_0945, 4 avril 2007, Ls 210.8°. Les éventails sombres sur le CO₂ saisonnier témoignent d’activité de surface et de vent. Observation historique, pas suivi en direct.",
+      "kind": "Centre d’observation spatiale · détail orbital",
+      "season": "Printemps austral, Ls 180–270° : recherchez une couverture orbitale répétée du développement des éventails."
+    }
+  ],
+  "language": "fr"
+}

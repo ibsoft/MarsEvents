@@ -292,14 +292,14 @@ internal fun number(v:Double,decimals:Int=1):String=String.format(Locale.getDefa
     AlertDialog(onDismissRequest=onClose,title={Text(stringResource(if(site==null)R.string.add_site else R.string.edit))},text={
         Column(Modifier.verticalScroll(rememberScrollState()),verticalArrangement=Arrangement.spacedBy(8.dp)) {
             OutlinedButton(onClick={searching=true}){Icon(painterResource(R.drawable.ic_location),null,Modifier.size(18.dp));Spacer(Modifier.width(8.dp));Text(stringResource(R.string.city_search))}
-            OutlinedTextField(name,{name=it.take(100)},label={Text(stringResource(R.string.site_name))},singleLine=true)
+            ValidatedTextField(name,{name=it},label={Text(stringResource(R.string.site_name))},singleLine=true,showErrors=error,validation={FormInput.text(it.trim(),100,true)})
             DeviceLocation{latitude,longitude->lat=latitude.toString();lon=longitude.toString();error=false}
-            NumberField(lat,{lat=it},R.string.latitude);NumberField(lon,{lon=it},R.string.longitude)
-            NumberField(elevation,{elevation=it},R.string.elevation)
-            OutlinedTextField(zone,{zone=it},label={Text(stringResource(R.string.timezone))},singleLine=true)
+            NumberField(lat,{lat=it},R.string.latitude,error,-90.0,90.0);NumberField(lon,{lon=it},R.string.longitude,error,-180.0,180.0)
+            NumberField(elevation,{elevation=it},R.string.elevation,error,-500.0,10000.0)
+            ValidatedTextField(zone,{zone=it},label={Text(stringResource(R.string.timezone))},singleLine=true,showErrors=error,validation=FormInput::zone)
             Text(stringResource(R.string.zone_help),style=MaterialTheme.typography.bodySmall)
-            NumberField(horizon,{horizon=it},R.string.horizon)
-            if(error) Text(stringResource(R.string.invalid_site),color=MaterialTheme.colorScheme.error)
+            NumberField(horizon,{horizon=it},R.string.horizon,error,0.0,60.0)
+            
         }
     },confirmButton={TextButton(onClick={
         try { fun parse(s:String)=s.trim().replace(',','.').toDouble()
@@ -308,8 +308,8 @@ internal fun number(v:Double,decimals:Int=1):String=String.format(Locale.getDefa
     }){Text(stringResource(R.string.save))}},dismissButton={TextButton(onClick=onClose){Text(stringResource(R.string.cancel))}})
     if(searching)CityPicker(onClose={searching=false}){city->name=city.name.take(100);lat=city.latitude.toString();lon=city.longitude.toString();elevation=city.elevation.toString();zone=city.zoneId;error=false;searching=false}
 }
-@Composable private fun NumberField(value:String,change:(String)->Unit,label:Int) {
-    OutlinedTextField(value,change,label={Text(stringResource(label))},singleLine=true,keyboardOptions=KeyboardOptions(keyboardType=KeyboardType.Decimal))
+@Composable private fun NumberField(value:String,change:(String)->Unit,label:Int,showErrors:Boolean,min:Double,max:Double) {
+    ValidatedTextField(value,change,label={Text(stringResource(label))},singleLine=true,keyboardOptions=KeyboardOptions(keyboardType=KeyboardType.Decimal),showErrors=showErrors,validation={FormInput.decimal(it,min,max)})
 }
 @Composable private fun MoreScreen(prefs:Preferences,onRed:(Boolean)->Unit,onUtc:(Boolean)->Unit,onThresholds:(Double,Double)->Unit,data:ScreenData?,onImport:(List<Site>)->Unit) {
     LazyColumn(contentPadding=PaddingValues(20.dp),verticalArrangement=Arrangement.spacedBy(16.dp)) {
@@ -326,9 +326,12 @@ internal fun number(v:Double,decimals:Int=1):String=String.format(Locale.getDefa
         }}}
         item { LanguageControl() }
         item { ExploreEntry(prefs.red) }
+        item { LandformsEntry(prefs.red) }
+        item { LandformsEntry(prefs.red,true) }
         item { CommunityEntry(prefs.red) }
         item { EquipmentEntry((data?.geometry as? Calculation.Available)?.value,prefs.red) }
         item { JournalEntry(prefs.site,(data?.geometry as? Calculation.Available)?.value) }
+        item { MarsEventAlertsEntry(prefs.site,prefs.utc) }
         item { RemindersEntry(prefs.site) }
         item { Column(verticalArrangement=Arrangement.spacedBy(12.dp)){Downloads(data,prefs,onImport)} }
         item { Text(stringResource(R.string.source_heading),style=MaterialTheme.typography.titleLarge) }
@@ -343,12 +346,12 @@ internal fun number(v:Double,decimals:Int=1):String=String.format(Locale.getDefa
 @Composable private fun Toggle(label:String,checked:Boolean,onChange:(Boolean)->Unit) {
     Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically) { Text(label,Modifier.weight(1f));Switch(checked,onChange) }
 }
-@Composable private fun targetName(t:Target)=stringResource(when(t){
+private fun targetName(t:Target)=AppText.get(when(t){
     Target.SUN->R.string.sun;Target.MOON->R.string.moon;Target.MARS->R.string.mars
 })
-@Composable internal fun crossingName(k:Crossing.Kind,t:Target):String = when(k) {
-    Crossing.Kind.TARGET_RISE->stringResource(R.string.target_rise,targetName(t));Crossing.Kind.TARGET_SET->stringResource(R.string.target_set,targetName(t))
-    else->stringResource(when(k) {
+internal fun crossingName(k:Crossing.Kind,t:Target):String = when(k) {
+    Crossing.Kind.TARGET_RISE->AppText.get(R.string.target_rise,targetName(t));Crossing.Kind.TARGET_SET->AppText.get(R.string.target_set,targetName(t))
+    else->AppText.get(when(k) {
         Crossing.Kind.SUNRISE->R.string.sunrise;Crossing.Kind.SUNSET->R.string.sunset;
         Crossing.Kind.CIVIL_DAWN->R.string.civil_dawn;Crossing.Kind.CIVIL_DUSK->R.string.civil_dusk;
         Crossing.Kind.NAUTICAL_DAWN->R.string.nautical_dawn;Crossing.Kind.NAUTICAL_DUSK->R.string.nautical_dusk;

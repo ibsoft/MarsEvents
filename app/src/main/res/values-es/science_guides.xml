@@ -1,0 +1,17 @@
+<resources>
+<string name="landforms_title">"Montañas y regiones"</string>
+<string name="landforms_intro">"Explore volcanes, cañones y cuencas. Las imágenes son observaciones históricas, no vistas en directo. Los marcadores ROI sitúan áreas de estudio, no huellas de imágenes ni límites medidos."</string>
+<string name="landforms_download">"Descargar guía e imágenes · ZIP"</string>
+<string name="landforms_released">"Imagen publicada %1$s"</string>
+<string name="science_environment">"Entorno de Marte"</string>
+<string name="environment_intro">"Suelo, arena, tormentas, remolinos, magnetismo y atmósfera. Las imágenes y áreas de estudio explican los procesos; no indican las condiciones actuales."</string>
+<string name="landforms_map">"ROI científicos · mapa"</string>
+<string name="landforms_map_note">"Latitud planetocéntrica; longitud este de 0–360°. Son centros de accidentes del Gazetteer, no polígonos. Fondo: textura ilustrativa Solar System Scope / INOVE, CC BY 4.0. El tamaño del marcador no representa relieve ni detalle."</string>
+<string name="landforms_coordinates">"Latitud %1$s° · longitud %2$s° E · %3$s"</string>
+<string name="landforms_map_png">"Descargar mapa ROI · PNG"</string>
+<string name="landforms_roi_csv">"Descargar coordenadas ROI · CSV"</string>
+<string name="mars_alerts_title">"Alertas de oposición y eventos"</string>
+<string name="mars_alerts_intro">"Próximos eventos de Marte durante tres años terrestres. Elija un evento o programe los visibles y ajuste la antelación y las horas de silencio opcionales. Android puede retrasar la entrega para ahorrar batería."</string>
+<string name="mars_alerts_all">"Todos los eventos"</string>
+<string name="mars_alerts_manage">"Gestionar alertas guardadas"</string>
+</resources>

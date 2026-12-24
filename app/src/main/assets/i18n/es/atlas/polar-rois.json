@@ -1,0 +1,56 @@
+{
+  "coordinates": "Latitud planetocéntrica, longitud este positiva 0–360 grados; los centros de accidentes nombrados usan control USGS MOLA. Los marcadores no son límites de accidentes ni de hielo.",
+  "rois": [
+    {
+      "id": "boreale",
+      "name": "Chasma Boreale",
+      "latitude": 82.54,
+      "longitudeEast": 312.36,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/1161",
+      "note": "Gran surco del altiplano polar norte. Explore el relieve y la estructura expuesta en datos orbitales; no identifique una pared fina del cañón en imágenes telescópicas.",
+      "kind": "Centro de accidente nombrado por USGS · detalle orbital",
+      "season": "Compare el retroceso primaveral de escarcha con las exposiciones estivales; importan la iluminación y la fecha exacta."
+    },
+    {
+      "id": "olympia",
+      "name": "Olympia Undae",
+      "latitude": 81.16,
+      "longitudeEast": 178.48,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/4451",
+      "note": "Amplio campo de dunas del norte. Compare observaciones orbitales con y sin escarcha. El campo nombrado no tiene el mismo límite que el resto brillante histórico del casquete Olympia.",
+      "kind": "Centro de accidente nombrado por USGS · detalle orbital",
+      "season": "Compare el retroceso primaveral de escarcha con las exposiciones estivales; importan la iluminación y la fecha exacta."
+    },
+    {
+      "id": "australe",
+      "name": "Chasma Australe",
+      "latitude": -82.35,
+      "longitudeEast": 95.03,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/1160",
+      "note": "Cañón polar sur. Use topografía y fotos orbitales para explorar su relación con depósitos estratificados; la escarcha estacional puede cambiar el contraste visible.",
+      "kind": "Centro de accidente nombrado por USGS · detalle orbital",
+      "season": "Compare el retroceso primaveral de escarcha con las exposiciones estivales; importan la iluminación y la fecha exacta."
+    },
+    {
+      "id": "promethei",
+      "name": "Promethei Lingula",
+      "latitude": -82.8,
+      "longitudeEast": 119.89,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/4831",
+      "note": "Lóbulo del terreno estratificado polar sur. Busque estructura regional en mapas y capas expuestas en imágenes espaciales de alta resolución.",
+      "kind": "Centro de accidente nombrado por USGS · detalle orbital",
+      "season": "Compare el retroceso primaveral de escarcha con las exposiciones estivales; importan la iluminación y la fecha exacta."
+    },
+    {
+      "id": "fans",
+      "name": "Abanicos primaverales de polvo HiRISE",
+      "latitude": -85.4,
+      "longitudeEast": 104.1,
+      "source": "https://science.nasa.gov/photojournal/dust-fans-on-the-seasonal-carbon-dioxide-polar-cap/",
+      "note": "Centro de PSP_003180_0945, 4 de abril de 2007, Ls 210.8°. Los abanicos oscuros sobre hielo estacional de CO₂ registran actividad superficial y viento. Observación histórica, no seguimiento en directo.",
+      "kind": "Centro de observación espacial · detalle orbital",
+      "season": "Primavera austral, Ls 180–270°: busque cobertura orbital repetida del desarrollo de abanicos."
+    }
+  ],
+  "language": "es"
+}

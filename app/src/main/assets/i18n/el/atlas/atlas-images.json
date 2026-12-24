@@ -1,0 +1,89 @@
+{
+  "images": [
+    {
+      "id": "hubble",
+      "group": "polar",
+      "title": "Ο βόρειος πάγος στις εποχές",
+      "credit": "NASA, Phil James (Univ. Toledo), Todd Clancy (Space Science Inst., Boulder, CO), Steve Lee (Univ. Colorado)",
+      "date": "Hubble WFPC2 · Οκτώβριος 1996–Μάρτιος 1997 · δημοσίευση 20 Μαΐου 1997",
+      "caption": "Ιστορική χρονοσειρά υποχώρησης βόρειου πάγου. Οι εικόνες έχουν διαφορετική γεωμετρία παρατήρησης· συγκρίνετε εποχή και κλίμακα πριν ερμηνεύσετε το φαινόμενο μέγεθος. Δεν είναι τρέχουσα πρόγνωση.",
+      "source": "https://science.nasa.gov/asset/hubble/seasonal-changes-in-mars-north-polar-ice-cap/",
+      "file": "hubble.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/1997/05/STScI-01EVTAGAY3RM9RYSGJVKVT9184.jpg/jcr:content/renditions/3000x2250.jpg",
+      "sha256": "b2a485d94060acfd19d84b9223a36825cf20def462cbbca50f7020d0a247feb4"
+    },
+    {
+      "id": "north-image",
+      "group": "polar",
+      "title": "Ανάγλυφο βόρειου πόλου",
+      "credit": "NASA/JPL/GSFC · PIA02053",
+      "date": "Δημοσίευση 23 Ιουνίου 1999",
+      "caption": "Τοπογραφία MOLA της βόρειας πολικής περιοχής. Απεικόνιση αναγλύφου, όχι φωτογραφία ορατού φωτός ή χάρτης τρέχουσας παγοκάλυψης.",
+      "source": "https://science.nasa.gov/photojournal/north-polar-topography-mola/",
+      "file": "north-image.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02053/PIA02053.jpg",
+      "sha256": "435c253cfbd2c0859d00128230492b373dadb945200d8772137b14221988a683"
+    },
+    {
+      "id": "south-image",
+      "group": "polar",
+      "title": "Στρωματώδεις αποθέσεις νότιου πόλου",
+      "credit": "NASA/JPL/ASI/ESA/Univ. of Rome/MOLA Science Team/USGS · PIA09226",
+      "date": "Δημοσίευση 15 Μαρτίου 2007· δεδομένα MOLA 1997–2001",
+      "caption": "Το χρώμα δείχνει υψόμετρο. Το μαύρο όριο περιγράφει χαρτογραφημένες στρωματώδεις αποθέσεις. Ο σκοτεινός πολικός κύκλος δείχνει το όριο κάλυψης MARSIS, όχι ανοικτή λίμνη.",
+      "source": "https://science.nasa.gov/photojournal/upper-surface-of-icy-layers-covering-mars-south-polar-region/",
+      "file": "south-image.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia09/pia09226/PIA09226.jpg",
+      "sha256": "7f33a3bf0d59b87911d42aecc0bb78afcf779f769aed91ed0ba2599c3ce750ce"
+    },
+    {
+      "id": "spiders",
+      "group": "polar",
+      "title": "Dust fans στη νότια άνοιξη",
+      "credit": "NASA/JPL/Univ. of Arizona · PIA09660",
+      "date": "Λήψη 4 Απριλίου 2007 · Ls 210.8°",
+      "caption": "Παρατήρηση σχηματισμών dust fans από το HiRISE σε εποχικό πάγο CO₂. Οι δομές μικρής κλίμακας απαιτούν τροχιακή απεικόνιση· αυτό είναι ιστορικό παράδειγμα.",
+      "source": "https://science.nasa.gov/photojournal/dust-fans-on-the-seasonal-carbon-dioxide-polar-cap/",
+      "file": "spiders.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia09/pia09660/PIA09660.jpg",
+      "sha256": "34619466f09772489d8dfcddf1e20a9548fdc74b9322cd14810f9595cde06097"
+    },
+    {
+      "id": "phobos",
+      "group": "moons",
+      "title": "Φόβος και Stickney",
+      "credit": "NASA/JPL-Caltech/University of Arizona · PIA10368",
+      "date": "Λήψη 23 Μαρτίου 2008 · MRO HiRISE · PSP_007769_9010",
+      "caption": "Το χρώμα συνδυάζει κυανό-πράσινο, ερυθρό και εγγύς υπέρυθρο κανάλι, τονίζοντας επιφανειακές διαφορές. Ο Stickney κυριαρχεί κάτω δεξιά. Αυτές οι λεπτομέρειες διαστημικής κλίμακας δεν διακρίνονται σε ερασιτεχνικές γήινες εικόνες.",
+      "source": "https://science.nasa.gov/photojournal/phobos-from-6800-kilometers-color/",
+      "file": "phobos.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia10/pia10368/PIA10368.jpg",
+      "sha256": "5c27054d5b498afdaa0022dacfc0c7255f0fb5d9f64c8fb650b31d03c053b9c9"
+    },
+    {
+      "id": "deimos",
+      "group": "moons",
+      "title": "Δείμος με ενισχυμένα χρώματα",
+      "credit": "NASA/JPL-Caltech/University of Arizona",
+      "date": "Λήψη 21 Φεβρουαρίου 2009 · MRO HiRISE",
+      "caption": "Τα ενισχυμένα χρώματα τονίζουν λεπτές επιφανειακές διαφορές. Είναι εικόνα διαστημοπλοίου, όχι φυσικό χρώμα γυμνού οφθαλμού ή ζωντανή εικόνα.",
+      "source": "https://science.nasa.gov/mars/moons/deimos/",
+      "file": "deimos.jpg",
+      "download": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/Deimos732X520.jpg?fit=clip&h=520&w=732",
+      "sha256": "037af47c42dd3309ca2537c1c181005883c917a3445bb2f787a5565d31123c80"
+    },
+    {
+      "id": "south-pits",
+      "group": "polar",
+      "title": "Κοιλώματα στον νότιο υπολειμματικό πάγο",
+      "credit": "NASA/JPL/University of Arizona · PIA22870",
+      "date": "Λήψη 20 Αυγούστου 2018 · MRO HiRISE",
+      "caption": "Ο υπολειμματικός πάγος διοξειδίου του άνθρακα διαβρώνεται σε κοιλώματα που συχνά ονομάζονται έδαφος «ελβετικού τυριού». Η ανάπτυξή τους δεν αποδεικνύει από μόνη της παγκόσμια κλιματική αλλαγή. Λεπτομέρεια διαστημικής κλίμακας.",
+      "source": "https://science.nasa.gov/photojournal/the-changing-ice-cap-of-mars/",
+      "file": "south-pits.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22870/PIA22870.jpg",
+      "sha256": "3b0593a5b591ac9366ba5400c0d7aa2c552d7e88b197618b7696ae10f98f0876"
+    }
+  ],
+  "language": "el"
+}

@@ -1,0 +1,20 @@
+<resources>
+<string name="validation_required">"Συμπληρώστε αυτό το πεδίο."</string>
+<string name="validation_number">"Δώστε έναν έγκυρο πεπερασμένο αριθμό, π.χ. 12,5."</string>
+<string name="validation_integer">"Δώστε ακέραιο αριθμό."</string>
+<string name="validation_range">"Δώστε τιμή από %1$s έως %2$s."</string>
+<string name="validation_length">"Επιτρέπονται έως %1$s χαρακτήρες (δώσατε %2$s)."</string>
+<string name="validation_zone">"Δώστε ζώνη ώρας όπως Europe/Athens ή UTC."</string>
+<string name="validation_date">"Δώστε έγκυρη ημερομηνία ως YYYY-MM-DD, π.χ. 2026-12-24."</string>
+<string name="validation_years">"Επιλέξτε ημερομηνία μεταξύ %1$s και %2$s."</string>
+<string name="validation_utc_time">"Δώστε έγκυρη ώρα UTC, π.χ. 2026-12-24T20:00:00Z."</string>
+<string name="validation_local_time">"Δώστε έγκυρη τοπική ημερομηνία και ώρα, π.χ. 2026-12-24T20:00:00."</string>
+<string name="validation_coverage">"Η ώρα είναι εκτός των υποστηριζόμενων ετών %1$s–%2$s."</string>
+<string name="validation_future">"Επιλέξτε μελλοντική ώρα."</string>
+<string name="validation_dst_gap">"Αυτή η τοπική ώρα δεν υπάρχει λόγω αλλαγής σε θερινή ώρα. Επιλέξτε άλλη ώρα."</string>
+<string name="validation_dst_overlap">"Αυτή η τοπική ώρα εμφανίζεται δύο φορές. Επιλέξτε μία από τις διαφορές ώρας UTC παρακάτω."</string>
+<string name="validation_order">"Η τελική ημερομηνία πρέπει να είναι ίδια ή μεταγενέστερη της αρχικής."</string>
+<string name="validation_span">"Το διάστημα ημερομηνιών δεν πρέπει να ξεπερνά τις %1$s ημέρες."</string>
+<string name="validation_reminder_past">"Η υπενθύμιση θα ήταν στο παρελθόν. Μειώστε τα λεπτά πριν από το συμβάν ή επιλέξτε μεταγενέστερο συμβάν."</string>
+<string name="validation_summary">"Διορθώστε τα επισημασμένα πεδία."</string>
+</resources>

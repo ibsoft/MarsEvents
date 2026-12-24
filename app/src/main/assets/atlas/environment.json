@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "language": "en",
+  "reviewed": "2026-12-24",
+  "regions": [
+    {
+      "id": "soil",
+      "file": "landform-soil.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia16/pia16174/PIA16174.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia16/pia16174/PIA16174.jpg",
+      "source": "https://science.nasa.gov/photojournal/wind-blown-martian-sand/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2012-10-30",
+      "sha256": "85e4078accd1b88255531705ce572bf95c414a8f3523281e6b4b867c7429c6b2",
+      "pixels": [
+        2316,
+        1152
+      ],
+      "bytes": 530146,
+      "title": "Soil, sand & regolith",
+      "summary": "Loose surface material records geology and ongoing wind activity.",
+      "body": "Regolith includes broken rock, sand and fine dust. Basaltic minerals occur in sampled sands, while oxidized iron contributes to Mars’s red appearance. Martian soil is not ordinary fertile garden soil, and a sample from one place does not describe the whole planet.\n\nROI: Rocknest in Gale illustrates wind-sorted material. Compare coarse grains, fine dust and sheltered deposits. Rover-scale grain textures cannot be resolved from Earth.",
+      "caption": "Curiosity Mastcam at Rocknest: original colors on the left, Earth-like white balance on the right.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/wind-blown-martian-sand/",
+        "https://science.nasa.gov/mars/facts/",
+        "https://mars.nasa.gov/files/msl/2014-MSL-extended-mission-plan.pdf"
+      ]
+    },
+    {
+      "id": "storms",
+      "file": "landform-storms.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22487/PIA22487.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22487/PIA22487.jpg",
+      "source": "https://science.nasa.gov/photojournal/mars-before-and-after-dust-storm/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2018-07-19",
+      "sha256": "432670669985f22c254839064d1538fcbc14a2e696bafa8714b33c4a3ac3c4e2",
+      "pixels": [
+        1816,
+        1024
+      ],
+      "bytes": 48309,
+      "title": "Dust storms & moving sand",
+      "summary": "Local storms can expand into regional or planet-encircling dust events.",
+      "body": "Suspended fine dust dims sunlight and alters atmospheric heating. Sand moves closer to the surface; a planet-wide haze is not a wall of airborne sand. Large events favor the dusty southern spring/summer season but do not occur every Mars year.\n\nROI: compare Hellas, Syrtis Major and surrounding regions across dates. Look for expanding bright dust and reduced surface contrast, while checking seeing and image processing. This guide is not a live storm forecast.",
+      "caption": "MRO MARCI comparison before and during the 2018 dust event; historical still image.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/mars-before-and-after-dust-storm/",
+        "https://www.jpl.nasa.gov/news/storm-chasers-on-mars-searching-for-dusty-secrets/",
+        "https://www.nasa.gov/missions/martian-dust-could-help-explain-water-loss-plus-other-learnings-from-global-storm/"
+      ]
+    },
+    {
+      "id": "devils",
+      "file": "landform-devils.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26574/PIA26574.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26574/PIA26574.jpg",
+      "source": "https://science.nasa.gov/photojournal/dust-devil-photobombs-perseverances-selfie/",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "date": "2025-05-21",
+      "sha256": "36484bc7acaffc2c65327c51c9628f93bfb088f7a46e7792bc4f06e1a10a41ae",
+      "pixels": [
+        12033,
+        7168
+      ],
+      "bytes": 8381083,
+      "title": "Dust devils",
+      "summary": "Rotating convective vortices that lift surface dust.",
+      "body": "Sun-warmed ground heats the air above it. Rising air can organize into a rotating vortex that becomes visible when it carries dust. Dust devils can occur in otherwise clear conditions and may leave dark tracks by removing brighter surface dust. They are distinct from regional dust storms.\n\nROI: inspect tracks and narrow plumes in rover or orbital images. Individual dust devils are not resolved by ordinary Earth-based telescopes.",
+      "caption": "Perseverance selfie, 10 May 2025: a dust devil about 5 km away is left of the rover; enhanced-color mosaic.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/dust-devil-photobombs-perseverances-selfie/",
+        "https://science.nasa.gov/photojournal/dust-devils-in-gusev-crater-sol-463/"
+      ]
+    },
+    {
+      "id": "magnetic",
+      "file": "landform-magnetic.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02008/PIA02008.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02008/PIA02008.jpg",
+      "source": "https://science.nasa.gov/photojournal/magnetic-strips-preserve-record-of-ancient-mars/",
+      "credit": "NASA, Jack Connerney, Mario Acuna, Carol Ladd",
+      "date": "1999-05-03",
+      "sha256": "5d6542c9f85a07d0f69606b2088bade43b5d7c767af54ade3834cbc8ec920c56",
+      "pixels": [
+        1152,
+        879
+      ],
+      "bytes": 147884,
+      "title": "Magnetic fields & the solar wind",
+      "summary": "Ancient crustal magnetism survives without an Earth-like global field.",
+      "body": "Mars has no present global magnetic field generated by an active dynamo. Magnetized crust, especially in ancient southern terrains, preserves evidence of earlier fields. The solar wind interacts with the ionosphere and forms an induced magnetic environment. Atmospheric escape involves several processes, not simply the absence of a magnetic shield.\n\nROI: study the Terra Cimmeria–Terra Sirenum magnetic map. Its bands are not visible surface stripes and do not alone prove plate tectonics.",
+      "caption": "MGS magnetic-field map: false red and blue indicate opposite field directions, not surface colors.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/magnetic-strips-preserve-record-of-ancient-mars/",
+        "https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/"
+      ]
+    },
+    {
+      "id": "atmosphere",
+      "file": "landform-atmosphere.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26519/PIA26519.jpg",
+      "asset_url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26519/PIA26519.jpg",
+      "source": "https://science.nasa.gov/photojournal/curiosity-views-twilight-clouds/",
+      "credit": "NASA/JPL-Caltech/MSSS/SSI",
+      "date": "2025-02-11",
+      "sha256": "539eb74bcb5e6bd09d8d7f3d4ddd54b3e3e0e077a316ba2415d072f407a365be",
+      "pixels": [
+        572,
+        1001
+      ],
+      "bytes": 43142,
+      "title": "Atmosphere, clouds & pressure",
+      "summary": "A thin atmosphere dominated by carbon dioxide.",
+      "body": "More than 95% of the atmosphere is CO₂, with smaller amounts of nitrogen and argon. Surface pressure is typically below 1% of Earth’s sea-level pressure and varies with elevation and season. Clouds can contain water ice or, at colder high altitudes, CO₂ ice.\n\nROI: compare limb haze, polar hoods and volcanic clouds; rover twilight images reveal finer structures. The pictured high CO₂ clouds were estimated at 60–80 km above Gale.",
+      "caption": "Curiosity twilight-cloud image, 17 January 2025; enhanced colors and three corners obscured by the filter wheel.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/curiosity-views-twilight-clouds/",
+        "https://science.nasa.gov/mars/facts/",
+        "https://science.nasa.gov/wp-content/uploads/2024/03/44747_MSL-Landing.pdf"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<resources>
+<string name="validation_required">"This field is required."</string>
+<string name="validation_number">"Enter a valid finite number, for example 12.5."</string>
+<string name="validation_integer">"Enter a whole number."</string>
+<string name="validation_range">"Enter a value from %1$s to %2$s."</string>
+<string name="validation_length">"Use at most %1$s characters (%2$s entered)."</string>
+<string name="validation_zone">"Use a time zone such as Europe/Athens or UTC."</string>
+<string name="validation_date">"Enter a valid date as YYYY-MM-DD, for example 2026-12-24."</string>
+<string name="validation_years">"Choose a date in %1$s–%2$s."</string>
+<string name="validation_utc_time">"Enter a valid UTC time, for example 2026-12-24T20:00:00Z."</string>
+<string name="validation_local_time">"Enter a valid local date and time, for example 2026-12-24T20:00:00."</string>
+<string name="validation_coverage">"This time is outside the supported years %1$s–%2$s."</string>
+<string name="validation_future">"Choose a time in the future."</string>
+<string name="validation_dst_gap">"This local time does not exist because the clocks move forward. Choose another time."</string>
+<string name="validation_dst_overlap">"This local time occurs twice. Select one of the UTC offsets below."</string>
+<string name="validation_order">"The end date must be on or after the start date."</string>
+<string name="validation_span">"Keep the date range within %1$s days."</string>
+<string name="validation_reminder_past">"The reminder would be in the past. Reduce the lead time or choose a later event."</string>
+<string name="validation_summary">"Correct the highlighted fields."</string>
+</resources>

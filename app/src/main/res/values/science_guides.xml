@@ -1,0 +1,17 @@
+<resources>
+<string name="landforms_title">"Mountains &amp; regions"</string>
+<string name="landforms_intro">"Explore volcanic mountains, canyons and basins. Images are historical scientific observations, not live views. ROI markers locate study areas; they are not image footprints or measured boundaries."</string>
+<string name="landforms_download">"Download guide &amp; images · ZIP"</string>
+<string name="landforms_released">"Image released %1$s"</string>
+<string name="science_environment">"Mars environment"</string>
+<string name="environment_intro">"Soil, sand, dust storms, dust devils, magnetism and atmosphere. Scientific images and study targets explain the processes; they do not indicate current conditions."</string>
+<string name="landforms_map">"Scientific ROIs · map"</string>
+<string name="landforms_map_note">"Planetocentric latitude; east-positive longitude, 0–360°. Points are Gazetteer feature centres, not polygons. Background: illustrative Solar System Scope / INOVE texture, CC BY 4.0. Relief and image detail cannot be inferred from marker size."</string>
+<string name="landforms_coordinates">"Latitude %1$s° · longitude %2$s° E · %3$s"</string>
+<string name="landforms_map_png">"Download ROI map · PNG"</string>
+<string name="landforms_roi_csv">"Download ROI coordinates · CSV"</string>
+<string name="mars_alerts_title">"Opposition &amp; event alerts"</string>
+<string name="mars_alerts_intro">"Upcoming Mars events over the next three Earth years. Choose an event or schedule the visible selection, then set the lead time and optional quiet hours. Android may delay delivery to save battery."</string>
+<string name="mars_alerts_all">"All events"</string>
+<string name="mars_alerts_manage">"Manage saved alerts"</string>
+</resources>

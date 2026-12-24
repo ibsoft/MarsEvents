@@ -1,0 +1,31 @@
+<resources>
+<string name="extra_0">"programado"</string>
+<string name="extra_1">"caducado"</string>
+<string name="extra_2">"descartado"</string>
+<string name="extra_3">"permiso denegado"</string>
+<string name="extra_4">"suprimido"</string>
+<string name="extra_5">"entregado"</string>
+<string name="extra_6">"tranquilo"</string>
+<string name="extra_7">"normal"</string>
+<string name="extra_8">"activo"</string>
+<string name="extra_9">"alto"</string>
+<string name="extra_10">"Búsqueda numérica independiente · experimental"</string>
+<string name="extra_11">"Planetary Events · fecha clave publicada de la temporada"</string>
+<string name="extra_12">"Modelo independiente Astronomy Engine / NASA Mars24"</string>
+<string name="extra_13">"JPL DE421 / IAU 2015 · tabla estacional cada 2 horas de Planetary Events"</string>
+<string name="extra_14">"Fase máxima: ángulo de fase 37.9°, 89% iluminado, defecto 0.72″"</string>
+<string name="extra_15">"Cuadratura occidental (Marte 90° al oeste del Sol)"</string>
+<string name="extra_16">"Ls 45° — formación del cinturón nuboso del afelio"</string>
+<string name="extra_17">"Marte estacionario: comienza el movimiento retrógrado"</string>
+<string name="extra_18">"Oposición de Marte"</string>
+<string name="extra_19">"Máxima aproximación Tierra–Marte (0.678 au, 101.4 millones de km)"</string>
+<string name="extra_20">"Marte en el afelio (Ls ≈ 71°)"</string>
+<string name="extra_21">"Marte estacionario: termina el movimiento retrógrado"</string>
+<string name="extra_22">"Ls 90° — solsticio de verano boreal en Marte"</string>
+<string name="extra_23">"Cuadratura oriental (Marte 90° al este del Sol)"</string>
+<string name="extra_24">"Fase máxima: ángulo de fase 38.4°, 89% iluminado, defecto 0.75″"</string>
+<string name="extra_25">"Mensaje original del proveedor"</string>
+<string name="extra_26">"Predicción experimental calculada de forma independiente por MarsEvents."</string>
+<string name="extra_27">"Cruce calculado experimental. Astronomy Engine 2.1.19 (MIT). Ubicación omitida."</string>
+<string name="extra_28">"Documentos originales de fuentes y licencias"</string>
+</resources>

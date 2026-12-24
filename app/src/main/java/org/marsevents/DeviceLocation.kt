@@ -28,7 +28,7 @@ import kotlin.coroutines.resumeWithException
 internal suspend fun locateOnce(context:Context):Location=withTimeout(20000) {
     val fine=ContextCompat.checkSelfPermission(context,Manifest.permission.ACCESS_FINE_LOCATION)==PackageManager.PERMISSION_GRANTED
     val coarse=ContextCompat.checkSelfPermission(context,Manifest.permission.ACCESS_COARSE_LOCATION)==PackageManager.PERMISSION_GRANTED
-    if(!fine&&!coarse)throw SecurityException("Location not granted")
+    if(!fine&&!coarse)throw SecurityException(AppText.get(R.string.ui_700))
     val manager=context.getSystemService(Context.LOCATION_SERVICE) as LocationManager
     suspendCancellableCoroutine {continuation->
         val listener=object:LocationListener {
@@ -48,7 +48,7 @@ internal suspend fun locateOnce(context:Context):Location=withTimeout(20000) {
             if(!continuation.isActive)break
             try{manager.requestLocationUpdates(provider,0L,0f,listener,Looper.getMainLooper());registered++}catch(_:Exception){}
         }
-        if(registered==0&&continuation.isActive)continuation.resumeWithException(IllegalStateException("No enabled location provider"))
+        if(registered==0&&continuation.isActive)continuation.resumeWithException(IllegalStateException(AppText.get(R.string.ui_702)))
     }
 }
 @Composable internal fun DeviceLocation(onLocation:(Double,Double)->Unit) {

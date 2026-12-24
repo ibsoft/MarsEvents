@@ -26,6 +26,7 @@ import kotlinx.coroutines.withContext
         Surface(Modifier.fillMaxSize(),color=MaterialTheme.colorScheme.background) {
             Column(Modifier.fillMaxSize().padding(20.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
                 Text(stringResource(R.string.notices_title),style=MaterialTheme.typography.headlineSmall)
+                Text(stringResource(R.string.extra_28),style=MaterialTheme.typography.bodySmall)
                 TextButton(onClick={open=false}) { Text(stringResource(R.string.close)) }
                 LazyColumn(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(12.dp)) {
                     items(notices.orEmpty().split("\n\n")) { paragraph ->

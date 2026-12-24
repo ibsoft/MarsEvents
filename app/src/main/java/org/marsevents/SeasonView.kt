@@ -56,7 +56,7 @@ import java.time.*
                 FilterChip(enabled(kind),{categories=categories xor (1 shl kind.ordinal)},label={Text(if(kind==SeasonEvent.Kind.SOLAR_LONGITUDE)stringResource(R.string.solar_milestones) else seasonEventName(SeasonEvent(instant,kind)))})
             }
         }}
-        item {FileExport("Download published season key dates · JSON","MarsEvents-reference-key-dates.json","application/json"){ReferenceSeasonEvents.raw.toByteArray()}}
+        item {FileExport(AppText.get(R.string.ui_736),"MarsEvents-reference-key-dates.json","application/json"){org.json.JSONArray(ReferenceSeasonEvents.raw).apply{for(i in 0 until length()){val o=getJSONObject(i);o.put("description",AppText.known(o.getString("description")))}}.toString(2).toByteArray()}}
         item {Text(stringResource(R.string.season_event_note),style=MaterialTheme.typography.bodySmall)}
         when(val result=events) {
             null->item {LinearProgressIndicator(Modifier.fillMaxWidth())}
@@ -69,10 +69,10 @@ import java.time.*
                         TextButton(onClick={excluded=ArrayList(excluded.filterNot {id->filtered.any {key(it)==id}})}){Text(stringResource(R.string.select_visible))}
                         TextButton(onClick={excluded=ArrayList((excluded+filtered.map(::key)).distinct())}){Text(stringResource(R.string.clear_visible))}
                     }
-                    ReminderAction(selected.map{it.kind.name.replace('_',' ') to it.instant},site,"Remind selected events")
-                    FileExport(stringResource(R.string.save_csv),"MarsEvents-season-$year.csv","text/csv",selected.isNotEmpty()){Exports.seasonCsv(selected).toByteArray()}
+                    ReminderAction(selected.map{seasonEventName(it) to it.instant},site,AppText.get(R.string.ui_737))
+                    FileExport(stringResource(R.string.save_csv),"MarsEvents-season-$year.csv","text/csv",selected.isNotEmpty()){Exports.seasonCsv(selected.map{it.copy(source=AppText.known(it.source),description=it.description?.let(AppText::known))}).toByteArray()}
                     FileExport(stringResource(R.string.save_ics),"MarsEvents-season-$year.ics","text/calendar",selected.isNotEmpty()){
-                        Exports.entriesCalendar(selected.map {Exports.CalendarEntry("season|${it.kind}|${it.instant}",it.kind.name.replace('_',' ')+(it.solarLongitude?.let{ls->" $ls degrees"} ?: ""),it.instant)},Instant.now()).toByteArray()
+                        localizedCalendar(selected.map {Exports.CalendarEntry("season|${it.kind}|${it.instant}",seasonEventName(it)+(it.solarLongitude?.let{ls->AppText.get(R.string.ui_741, ls)} ?: ""),it.instant)},Instant.now()).toByteArray()
                     }
                 }}
                 if(filtered.isEmpty())item {Text(stringResource(R.string.no_season_events))}
@@ -83,12 +83,12 @@ import java.time.*
                         Text(seasonEventName(e),style=MaterialTheme.typography.titleMedium)
                     }
                     Text(displayTime(e.instant,site,utc),color=MaterialTheme.colorScheme.primary)
-                    e.description?.let{Text(it,style=MaterialTheme.typography.bodySmall)}
-                    Text(e.source,style=MaterialTheme.typography.labelSmall)
+                    e.description?.let{Text(AppText.known(it),style=MaterialTheme.typography.bodySmall)}
+                    Text(AppText.known(e.source),style=MaterialTheme.typography.labelSmall)
                     ReminderAction(listOf(seasonEventName(e) to e.instant),site)
                     TextButton(onClick={onTime(e.instant)}){Text(stringResource(R.string.set_time))}
                     FileExport(stringResource(R.string.save_ics),"MarsEvents-${e.kind}-${e.instant.toString().replace(':','-')}.ics","text/calendar",uniform=false){
-                        Exports.entriesCalendar(listOf(Exports.CalendarEntry("season|${e.kind}|${e.instant}",e.kind.name.replace('_',' ')+(e.solarLongitude?.let{" $it degrees"} ?: ""),e.instant)),Instant.now()).toByteArray()
+                        localizedCalendar(listOf(Exports.CalendarEntry("season|${e.kind}|${e.instant}",seasonEventName(e)+(e.solarLongitude?.let{AppText.get(R.string.ui_741, it)} ?: ""),e.instant)),Instant.now()).toByteArray()
                     }
                 }}}
             }
@@ -96,14 +96,14 @@ import java.time.*
         }
     }
 }
-@Composable internal fun seasonEventName(e:SeasonEvent):String=when(e.kind) {
-    SeasonEvent.Kind.OPPOSITION->stringResource(R.string.opposition)
-    SeasonEvent.Kind.EAST_QUADRATURE->stringResource(R.string.east_quadrature)
-    SeasonEvent.Kind.WEST_QUADRATURE->stringResource(R.string.west_quadrature)
-    SeasonEvent.Kind.RETROGRADE_START->stringResource(R.string.retrograde_start)
-    SeasonEvent.Kind.RETROGRADE_END->stringResource(R.string.retrograde_end)
-    SeasonEvent.Kind.CLOSEST_APPROACH->stringResource(R.string.closest_approach)
-    SeasonEvent.Kind.APHELION->stringResource(R.string.aphelion)
-    SeasonEvent.Kind.MAX_PHASE->stringResource(R.string.max_phase)
+internal fun seasonEventName(e:SeasonEvent):String=when(e.kind) {
+    SeasonEvent.Kind.OPPOSITION->AppText.get(R.string.opposition)
+    SeasonEvent.Kind.EAST_QUADRATURE->AppText.get(R.string.east_quadrature)
+    SeasonEvent.Kind.WEST_QUADRATURE->AppText.get(R.string.west_quadrature)
+    SeasonEvent.Kind.RETROGRADE_START->AppText.get(R.string.retrograde_start)
+    SeasonEvent.Kind.RETROGRADE_END->AppText.get(R.string.retrograde_end)
+    SeasonEvent.Kind.CLOSEST_APPROACH->AppText.get(R.string.closest_approach)
+    SeasonEvent.Kind.APHELION->AppText.get(R.string.aphelion)
+    SeasonEvent.Kind.MAX_PHASE->AppText.get(R.string.max_phase)
     SeasonEvent.Kind.SOLAR_LONGITUDE->"Ls ${number(e.solarLongitude ?: 0.0,0)}°"
 }
