@@ -1,0 +1,146 @@
+{
+  "updated": "2026-12-24",
+  "chapters": [
+    {
+      "id": "planet",
+      "title": "01 · Mars at a glance",
+      "summary": "Size, gravity, orbit and the meaning of the Red Planet.",
+      "body": "Mars is a rocky planet with a mean radius of about 3,390 km, surface gravity about 3.71 m/s² and an average solar distance of 1.52 au. Its thin atmosphere, cold conditions and exposed mineral surfaces make it very different from Earth despite familiar-looking landforms. Iron-bearing dust contributes to its reddish appearance.\n\nA year lasts about 687 Earth days, or 668.6 mean solar days on Mars. The axial tilt is roughly 25°, producing opposite seasons in the two hemispheres. Distance from Earth changes continuously; no single Earth–Mars distance is suitable for planning. Use the app's calculated geometry for the selected date.\n\nNumbers describing a whole planet are averages. Elevation, season, time of day, dust and local terrain can produce very different conditions at a particular location.",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/"
+      ]
+    },
+    {
+      "id": "time",
+      "title": "02 · Sols, clocks and seasons",
+      "summary": "Mars Sol Date, MTC, local solar time and mission sol counts.",
+      "body": "A mean sol is 88,775.244 seconds, about 24 h 39 min 35 s. A sidereal rotation is shorter because Mars also advances along its orbit. Mars Sol Date (MSD) is a continuous count of mean solar days; its fractional part gives Coordinated Mars Time (MTC), also called Airy Mean Time in Mars24. The home card shows this planet-wide count, not a rover mission age.\n\nMTC = 24 × fractional(MSD). Local mean solar time adds east longitude / 15 hours. Local true solar time also includes the equation of time. A mission's Sol 0 or Sol 1 is a separate convention tied to landing and its operational clock. Therefore Perseverance's sol and Curiosity's sol are not interchangeable.\n\nSolar longitude Ls measures orbital season: 0° is northern spring, 90° northern summer, 180° northern autumn and 270° northern winter. Southern seasons are opposite. The time calculation uses TT and the bundled leap-second history; dates beyond that table's expiry retain its last known offset and are approximate.\n\nThe home-screen year/sol display uses the scientific Mars Year numbering: Mars Year 1 began at northern spring equinox in 1955. Mars Year 39 began on 30 September 2026 at 08:16:26 UTC in the NASA PDS ODE table. This app labels the first elapsed sol after that equinox Sol 1. The year lasts about 668.6 sols, so the final numbered sol is partial. Continuous Mars Sol Date does not reset at a new year and is displayed separately. Rover mission sols use their own landing epochs.",
+      "sources": [
+        "https://www.giss.nasa.gov/tools/mars24/help/algorithm.html",
+        "https://ode.rsl.wustl.edu/mars/pagehelp/Content/Web_Interface/Data_Products_Search_Tab/Search_Page.htm"
+      ]
+    },
+    {
+      "id": "geology",
+      "title": "03 · Landscapes and geological history",
+      "summary": "Volcanoes, canyons, impact basins, sediment and relative ages.",
+      "body": "Mars preserves overlapping records of impacts, volcanism, erosion and deposition. The southern highlands are generally older and more heavily cratered than the northern lowlands. Tharsis contains enormous volcanic edifices; Olympus Mons is a shield volcano. Valles Marineris is a vast tectonic canyon system, subsequently modified by landslides and other processes.\n\nGeologists compare crater populations, layering and cross-cutting relations to reconstruct relative ages. The broad Noachian, Hesperian and Amazonian periods are useful frameworks, but numerical boundary ages depend on chronology models. A cratered surface is not necessarily uniform in age: lava, sediment or erosion can reset parts of the visible record.\n\nLayered deposits, deltas and valley networks preserve evidence of transport and ancient environments. A telescope's dark albedo marking is not a map of vegetation or a directly measured elevation. Apparent contrast can change with airborne dust, surface dust movement and illumination.",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/",
+        "https://science.nasa.gov/mission/msl-curiosity/science/"
+      ]
+    },
+    {
+      "id": "water",
+      "title": "04 · Water, ice and past environments",
+      "summary": "Evidence of rivers and lakes; present ice and uncertainties.",
+      "body": "Ancient channels, deltas, lake sediments and water-altered minerals show that water affected Mars extensively. Different places record different durations, chemistry and episodes of wet conditions; these are not evidence that the whole planet was continuously warm and ocean-covered.\n\nWater ice exists in the polar deposits and beneath parts of the surface. Seasonal bright caps also contain carbon-dioxide frost, so a shrinking seasonal cap does not directly measure the loss of the permanent water reservoir. Radar, neutron measurements, exposed ice and lander observations provide complementary evidence.\n\nAt modern low pressure and temperature, long-lived exposed liquid water is difficult to sustain. Salts can lower freezing temperatures, but dark streaks or unusual radar echoes alone do not prove present liquid water. Interpretations must be tested against dry flows, mineral properties and measurement geometry. Habitability means conditions could support life; it is not evidence that life existed.",
+      "sources": [
+        "https://science.nasa.gov/mission/mars-phoenix/",
+        "https://science.nasa.gov/mission/msl-curiosity/science/"
+      ]
+    },
+    {
+      "id": "atmosphere",
+      "title": "05 · Atmosphere and weather",
+      "summary": "Carbon dioxide, pressure, clouds, winds and dust.",
+      "body": "The atmosphere is dominated by carbon dioxide, with nitrogen and argon as important minor constituents. Mean surface pressure is only a small fraction of Earth's and changes with elevation and the seasonal exchange of carbon dioxide with the polar caps. Mars has a weather system despite its low atmospheric mass.\n\nWater-ice clouds, carbon-dioxide ice clouds, fog, dust devils and local or regional dust storms occur. Dust absorbs and scatters sunlight and alters atmospheric heating, visibility and surface energy supply. Some regional storms grow into planet-encircling events, but this does not happen every Mars year.\n\nWeather displayed beside your Earth observing site in MarsEvents is an Earth forecast, not weather on Mars. It helps judge clouds and wind between your telescope and the sky. The seasonal Mars guide describes climatological tendencies, never a forecast of a particular dust storm or aurora.",
+      "sources": [
+        "https://doi.org/10.1007/s11214-024-01092-z"
+      ]
+    },
+    {
+      "id": "seasons",
+      "title": "06 · What each season brings",
+      "summary": "Polar caps, aphelion clouds and the dusty perihelion season.",
+      "body": "Mars' eccentric orbit makes its four Ls quadrants unequal in duration. Northern spring/southern autumn lasts approximately 194 sols; northern summer/southern winter 178; northern autumn/southern spring 142; northern winter/southern summer 154. These rounded values do not sum exactly to a Mars year.\n\nNorthern spring and summer include the cooler aphelion part of the orbit. A broad low-latitude water-ice cloud belt is often prominent. In southern spring and summer, Mars passes through the warmer perihelion part of the orbit, and regional dust activity is generally more vigorous. Global dust storms remain irregular.\n\nPolar frost retreats during the illuminated spring and summer and accumulates through autumn and winter. Polar-night clouds can hide the surface. Apparent cap size depends on illumination, dust, telescope resolution and which hemisphere is tilted toward Earth. Open the Seasons page for paired-hemisphere cards, current Ls and observing expectations.",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/",
+        "https://doi.org/10.1007/s11214-024-01092-z"
+      ]
+    },
+    {
+      "id": "interior",
+      "title": "07 · Interior, marsquakes and evolution",
+      "summary": "Crust, mantle, core and evidence that continues to evolve.",
+      "body": "Seismic waves and precise tracking of a lander constrain structures that cannot be seen directly. InSight recorded marsquakes and impacts, revealing a layered crust, mantle and metallic core. Seismic arrival times, amplitudes and wave paths must be interpreted using physical models; they are not direct photographs of the interior.\n\nA 2023 radio-tracking study supported a liquid core and disfavoured a solid inner core in its model. A 2025 seismic analysis reported evidence for an inner solid region about 600 km in radius. This illustrates why a single definitive interior diagram can be misleading: model assumptions and additional observations can change the interpretation.\n\nMars does not display Earth's present global plate-tectonic system, but faults, impacts, thermal contraction and regional stresses can still produce seismic activity. The loss of the ancient dynamo and the planet's thermal evolution remain active research topics.",
+      "sources": [
+        "https://www.nature.com/articles/s41586-023-06150-0",
+        "https://www.nature.com/articles/s41586-025-09361-9",
+        "https://science.nasa.gov/mission/insight/science/"
+      ]
+    },
+    {
+      "id": "magnetism",
+      "title": "08 · Magnetism and auroras",
+      "summary": "Remanent crustal fields, solar-wind interaction and search geometry.",
+      "body": "Mars has no present Earth-like global dipole magnetic field. Portions of the ancient crust retain strong magnetization. The solar wind interacts with the atmosphere and ionosphere, and local crustal fields modify that interaction. MAVEN has observed several auroral phenomena, including ultraviolet emissions and proton auroras.\n\nThe app's magnetic map is a historical NASA Mars Global Surveyor product: a filtered radial-field gradient at nominal orbital altitude, not a measurement of current surface field strength. The authorized 522-cell reference region identifies an auroral-search area. Facing and night-side percentages describe geometry only.\n\nThe orange 90 km and green 140–160 km guides show illustrative altitude bands along the night limb. Increasing display exaggeration makes the bands easier to see; it does not change the physical altitude. Neither a visible region, a solar-wind bulletin nor a drawn band guarantees a detectable emission in an amateur telescope.",
+      "sources": [
+        "https://science.nasa.gov/resource/ten-years-at-mars-with-nasas-maven-mission/",
+        "https://doi.org/10.1073/pnas.0507469102"
+      ]
+    },
+    {
+      "id": "escape",
+      "title": "09 · Atmospheric escape and climate history",
+      "summary": "How sunlight, particles and chemistry remove an atmosphere.",
+      "body": "Mars' upper atmosphere is affected by solar ultraviolet radiation and the solar wind. Ion escape, sputtering and other mechanisms remove atmospheric material. MAVEN measurements connect present escape processes with the long-term evolution of a planet that once supported wetter surface environments.\n\nEscape rates respond to solar conditions and can increase during storms. Today's thin atmosphere does not by itself reveal a unique history: loss to space, storage in minerals, polar reservoirs, volcanic replenishment and changing solar output all matter.\n\nThe app's campaign bulletin is a planning aid. Propagation from a solar observation to Mars requires assumptions about timing, wind speed and heliospheric geometry. A correlation or arrival estimate is not a confirmed event at Mars and must not be used as evidence that an aurora was observed.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasas-maven-reveals-most-of-mars-atmosphere-was-lost-to-space/",
+        "https://science.nasa.gov/svs/is-this-how-mars-lost-its-atmosphere/"
+      ]
+    },
+    {
+      "id": "life",
+      "title": "10 · Habitability and the search for life",
+      "summary": "Organics, possible biosignatures and alternative explanations.",
+      "body": "No confirmed discovery of Martian life has been established. Organic molecules can form through biological or non-biological chemistry and can arrive in meteorites. Finding them is scientifically valuable but does not, by itself, demonstrate biology.\n\nNASA reported a potential biosignature associated with the Cheyava Falls rock studied by Perseverance. The term potential is essential: mineral associations and chemical patterns must be assessed against non-biological explanations, contamination, geological context and the limits of available instruments.\n\nThe methane question also remains unresolved. Some instruments have reported episodic or localized detections, while the ExoMars Trace Gas Orbiter has found stringent upper limits in the atmosphere it samples. Different locations, times and sampling methods must be reconciled. A non-detection does not establish that every subsurface environment is sterile, and a detection does not identify a biological source.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-says-mars-rover-discovered-potential-biosignature-last-year/",
+        "https://www.esa.int/media/ten-things-you-did-not-know-about-mars-7-methane"
+      ]
+    },
+    {
+      "id": "moons",
+      "title": "11 · Phobos and Deimos",
+      "summary": "Orbits, glare, elongations, occultations and shadow estimates.",
+      "body": "Phobos orbits much closer to Mars than Deimos and moves rapidly around the planet. Both are irregular, heavily modified small bodies. Their origin remains debated; capture and formation from impact-generated material have different implications that require geological and compositional evidence.\n\nFor telescopic planning, angular separation from bright Mars is often more useful than orbital distance in kilometres. Greatest elongation is a local maximum of projected separation, not a guarantee of visibility. Mars glare, seeing, telescope aperture, exposure and the moon's brightness all matter.\n\nMarsEvents uses bundled JPL mar099 vectors over its stated coverage. The orbit inset uses a fixed observer frame for illustration. Hidden points and a simple cylindrical shadow estimate are not precision contact predictions. Scientific exports preserve UTC, direction and source labels; consult the measured benchmark limits before interpreting timing digits as accuracy.",
+      "sources": [
+        "https://science.nasa.gov/mars/moons/",
+        "https://ssd.jpl.nasa.gov/horizons/"
+      ]
+    },
+    {
+      "id": "observing",
+      "title": "12 · Observing Mars from Earth",
+      "summary": "Opposition, seeing, orientation, filters and safe interpretation.",
+      "body": "Opposition places Mars roughly opposite the Sun in Earth's sky. It generally provides long observing opportunities, but opposition, closest approach and maximum angular diameter need not occur at exactly the same instant. Mars' eccentric orbit makes different apparitions unequal.\n\nObserve when Mars is high enough to reduce Earth's atmospheric path length, but also check local horizon obstructions, darkness and forecast conditions. Atmospheric seeing is not the same as cloud cover. A model's wind at a pressure level is a useful context variable, not a direct measurement of image quality.\n\nTelescope mirror and rotation controls describe the displayed image. North-up maps and west-positive central meridians can otherwise appear reversed relative to an eyepiece. Atmospheric dispersion separates colours toward the zenith; the app's standard-air estimate is not a substitute for calibrating an atmospheric-dispersion corrector. Never point a telescope near the Sun without appropriate specialist procedures and equipment.",
+      "sources": [
+        "https://science.nasa.gov/mars/",
+        "https://doi.org/10.1088/0026-1394/2/2/002"
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "13 · How MarsEvents calculates and validates",
+      "summary": "Reference interpolation, horizons, sampled windows and uncertainty.",
+      "body": "Within the bundled 2026–2027 reference-season coverage, disk geometry uses the authorized JPL DE421/IAU 2015 two-hour table with bounded interpolation. Outside it, the app identifies its independent Astronomy Engine/Mars24 model. Geocentric disk geometry and your site's topocentric altitude are different quantities.\n\nObserving windows are bounded by five-minute samples and altitude/darkness thresholds. Region intervals merge short gaps according to the reference rules. A displayed start or end is therefore not a precisely measured physical contact. UTC approximates UT1 within the stated time-model limit; future leap seconds cannot be known in advance.\n\nSurface planning centres reproduce the reference's approximate markers while retaining USGS/IAU catalogue coordinates separately in exports. A marker is not a surveyed landing position. Scientific source and licence downloads contain the method provenance and validation scope. Unknown, stale and outside-coverage states are retained rather than replaced with invented values.",
+      "sources": [
+        "https://planetary-events.github.io/",
+        "https://github.com/cosinekitty/astronomy",
+        "https://planetarynames.wr.usgs.gov/"
+      ]
+    },
+    {
+      "id": "missions",
+      "title": "14 · Landers, rovers and mission locations",
+      "summary": "Landing points versus traverses and latest reported positions.",
+      "body": "A landing point remains fixed; a rover or helicopter may travel far from it. The Landings page distinguishes initial landing coordinates, final known resting areas and NASA's latest published position records. Coordinates use degrees north and degrees east; a negative east longitude is west of the prime meridian.\n\nA rover waypoint is a reported localization, not a live GPS feed. Its mission sol is the data epoch. The retrieval date only says when the app downloaded the file and must not be mistaken for the time the vehicle occupied the point. Small coordinate differences can arise from updated map registration and reference frames.\n\nStationary retired landers remain at their landing sites unless otherwise documented. For lost missions, the app does not invent an exact location. Use the linked mission sources and high-resolution NASA maps to inspect traverses, terrain and revised positions. No human landing has taken place on Mars.",
+      "sources": [
+        "https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/how-we-land-on-mars/",
+        "https://science.nasa.gov/mission/mars-2020-perseverance/location-map/",
+        "https://science.nasa.gov/mission/msl-curiosity/location-map/"
+      ]
+    }
+  ]
+}

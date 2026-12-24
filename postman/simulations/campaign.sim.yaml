@@ -1,0 +1,7 @@
+simulation: marsevents-campaign
+routing: path
+mocks:
+  - name: campaign-relay
+    routeKey: campaign
+    origin: [snowy-limit-3c3cphemu-obs.xavier-meex.workers.dev, ntfy.comea.space]
+    path: postman/mocks/campaign

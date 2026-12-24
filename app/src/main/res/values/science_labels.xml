@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="science_entry">Mars science, seasons &amp; landings</string>
+  <string name="science_explore_title">Explore Mars</string>
+  <string name="science_library_tab">Science library</string>
+  <string name="science_seasons_tab">Seasons</string>
+  <string name="science_polar_tab">Polar caps</string>
+  <string name="science_moons_tab">Moons</string>
+  <string name="science_landings_tab">Landings</string>
+  <string name="science_about_tab">About</string>
+  <string name="science_library_title">Mars science library</string>
+  <string name="science_intro">A sourced, offline guide to Mars and the science behind your observing tools. Reviewed 24 Dec 2026. Research continues; open the chapter sources for the full evidence.</string>
+  <string name="science_search">Search every chapter</string>
+  <string name="science_clear">Clear</string>
+  <string name="science_count">%1$d chapters</string>
+  <string name="science_failed">The bundled library could not be opened.</string>
+  <string name="science_no_match">No chapters match. Try a topic such as ice, methane, sol, atmosphere or aurora.</string>
+  <string name="science_read_arrow">Read chapter →</string>
+  <string name="science_read">Read chapter</string>
+  <string name="science_collapse">Collapse chapter</string>
+  <string name="science_sources">Scientific sources</string>
+  <string name="science_chapter_title">Science chapter</string>
+  <string name="science_download_guide">Download complete science guide · Markdown</string>
+  <string name="science_download_json">Download science library · JSON</string>
+  <string name="science_download_chapter">Download chapter · Markdown</string>
+  <string name="science_download_short">Download chapter</string>
+  <string name="science_guide_heading">MarsEvents science guide</string>
+  <string name="science_reviewed">Reviewed %1$s</string>
+  <string name="atlas_title">The polar atlas</string>
+  <string name="atlas_polar_subtitle">Ice • climate • places to explore</string>
+  <string name="atlas_moon_subtitle">Two small worlds • one remarkable system</string>
+  <string name="atlas_map_tab">Map &amp; ROIs</string>
+  <string name="atlas_observe_tab">Observe</string>
+  <string name="atlas_science_tab">Science</string>
+  <string name="atlas_images_tab">Images</string>
+  <string name="atlas_downloads_tab">Downloads</string>
+  <string name="atlas_failed">The offline atlas could not be opened.</string>
+  <string name="atlas_search">Search atlas chapters</string>
+  <string name="atlas_count">%1$d chapters · reviewed 24 Dec 2026</string>
+  <string name="atlas_no_match">No matching chapters. Try ice, crater, orbit, cloud or dust.</string>
+  <string name="atlas_take_science">Take the science with you</string>
+  <string name="atlas_download_intro">Save offline chapters, credited images and source metadata. The complete archive includes every bundled image in this section; the polar archive also includes both annotated maps and ROI coordinates.</string>
+  <string name="atlas_download_zip">Download complete atlas · ZIP</string>
+  <string name="atlas_download_guide">Download scientific guide · Markdown</string>
+  <string name="atlas_download_json">Download chapter data · JSON</string>
+</resources>

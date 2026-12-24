@@ -1,0 +1,23 @@
+purpose:
+  stands_in_for: Open-Meteo Forecast API
+  unblocks: Optional Android weather integration and deterministic client failure checks
+assumptions:
+  - id: hourly-units
+    status: supported
+    claim: The tested public Greenwich request returned aligned UTC hourly arrays and requested units.
+    reason: Four saved assertions passed against the live provider on 2026-12-23.
+    verification: Postman CLI URL request with the saved forecast assertion script; HTTP 200 and four passing assertions. This is one public location and response, not universal availability.
+    source: postman/collections/weather/forecast.request.yaml; core/src/test/resources/open-meteo-greenwich.json; docs/WEATHER.md
+    updated_at: '2026-12-23'
+  - id: client-failures
+    status: supported
+    claim: In the seven simulated cases, the caller preserves unavailable values and distinguishes timeout, rate limit, malformed and service-error responses.
+    reason: The real WeatherClient passed all assertions, and the simulation logged seven corresponding GET requests.
+    verification: On 2026-12-23 ran WeatherHttpTest against port 4617 with MARSEVENTS_WEATHER_SIM. Success, null field, wrong units, oversized response, HTTP 429 with Retry-After, HTTP 503 HTML, and 250 ms timeout cases passed. Logs show seven requests. This verifies the caller under injected conditions, not provider failure frequency. Owner mock search required sign-in; the success replay is a recorded public response.
+    source: core/src/test/kotlin/org/marsevents/core/WeatherHttpTest.kt; postman/mocks/weather/default.js
+    updated_at: '2026-12-23'
+fingerprints:
+  - id: local-development
+    date: '2026-12-23'
+    commit: null
+    cli: '1.77.0'

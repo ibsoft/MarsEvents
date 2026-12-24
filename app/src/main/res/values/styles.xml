@@ -1,0 +1,5 @@
+<resources>
+<style name="AppTheme" parent="android:style/Theme.Material.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:windowLightStatusBar">false</item><item name="android:windowBackground">@color/brand_night</item><item name="android:windowActionModeOverlay">true</item></style>
+<style name="MarsStartingTheme" parent="Theme.SplashScreen"><item name="windowSplashScreenBackground">@color/brand_night</item><item name="windowSplashScreenAnimatedIcon">@mipmap/ic_mars_launcher</item><item name="postSplashScreenTheme">@style/AppTheme</item></style>
+<style name="MarsStartingTheme.Red" parent="MarsStartingTheme"><item name="windowSplashScreenBackground">@color/brand_red_night</item><item name="windowSplashScreenAnimatedIcon">@drawable/mars_splash_red</item></style>
+</resources>

@@ -1,0 +1,64 @@
+{
+  "reviewed": "2026-12-24",
+  "chapters": [
+    {
+      "id": "phobos",
+      "title": "Phobos · the inner moon",
+      "summary": "A battered, irregular world dominated by Stickney crater.",
+      "body": "Phobos measures approximately 27 × 22 × 18 km. Stickney, roughly 9 km across, dominates one side. Craters, grooves and loose surface material show a long impact history. Dark appearance alone does not establish a specific composition or prove an asteroid origin.\n\nThere is no substantial atmosphere. Fine surface material heats and cools quickly, producing large day–night temperature differences. Images show boulders and slopes; these are spacecraft-scale features, not Earth telescope targets.\n\nTidal evolution is drawing Phobos inward. NASA describes an inward drift of about 1.8 m per century; eventual disruption into a ring or impact occurs on a tens-of-millions-of-years timescale. These are model-based future outcomes, not a dated collision prediction. Asaph Hall discovered Phobos in 1877; its name refers to fear.",
+      "sources": [
+        "https://science.nasa.gov/mars/moons/phobos/"
+      ]
+    },
+    {
+      "id": "deimos",
+      "title": "Deimos · the outer moon",
+      "summary": "A smaller moon with a comparatively smooth, dusty appearance.",
+      "body": "Deimos is approximately 15 × 12 × 11 km. It is still irregular and cratered, but debris partly fills depressions and softens its appearance compared with Phobos. Low gravity lets impact ejecta leave the surface; some material can remain in Mars orbit and later be redeposited.\n\nThe surface is dark and covered with regolith. Similarities to dark asteroid materials are clues, not a definitive origin test. Its largest craters are only a few kilometres across. Spacecraft images reveal surface texture that terrestrial amateur images cannot resolve.\n\nAsaph Hall discovered Deimos in 1877. Its name is associated with dread. It travels farther from Mars than Phobos and takes a little over an Earth day to complete one orbit.",
+      "sources": [
+        "https://science.nasa.gov/mars/moons/deimos/"
+      ]
+    },
+    {
+      "id": "orbits",
+      "title": "Orbits, rotation and perspective",
+      "summary": "Use descriptive orbital values separately from precise ephemerides.",
+      "body": "Phobos has a mean orbital semimajor axis of about 9,375 km from Mars' centre and a period of about 7.65 hours. Deimos orbits at about 23,457 km with a period of about 30.3 hours. Distances from the centre are not altitudes above the surface. Both follow nearly circular, near-equatorial paths and broadly keep the same face toward Mars.\n\nPhobos moves around Mars faster than the planet rotates, so its apparent motion in the Martian sky differs from Deimos. From Earth, projected separation changes continuously; maximum elongation is useful when seeking a faint moon beside bright Mars.\n\nThe app's existing moon planner uses its documented JPL ephemeris data and supported dates. The rounded numbers in this chapter are educational descriptions and must not be used to calculate precise moon positions or event times.",
+      "sources": [
+        "https://ssd.jpl.nasa.gov/sats/elem/",
+        "https://science.nasa.gov/mars/moons/"
+      ]
+    },
+    {
+      "id": "origin",
+      "title": "Origins and exploration",
+      "summary": "Capture and debris-formation models remain under investigation.",
+      "body": "Two broad ideas are capture of asteroid material and formation from debris generated around Mars, including a large impact. Surface spectra, densities and orbital properties provide different constraints. No single colour photograph settles the question.\n\nJAXA's Martian Moons eXploration programme is designed to investigate Phobos through remote sensing, surface investigation and returned samples, and to observe Deimos. Samples can test composition and formation history in ways images alone cannot. This chapter describes scientific objectives, not a claim that samples have already returned; consult the mission source for current milestones.\n\nMaterial ejected from Mars may also reach its moons. That possibility makes them scientifically relevant to the broader Mars system, while complicating the interpretation of a small surface sample.",
+      "sources": [
+        "https://www.mmx.jaxa.jp/science/",
+        "https://www.isas.jaxa.jp/en/missions/spacecraft/current/mmx.html",
+        "https://planetb.sci.isas.jaxa.jp/aqua/pages/research.html"
+      ]
+    },
+    {
+      "id": "moon-observing",
+      "title": "Observing the moons",
+      "summary": "Expect faint points near a dazzling planet, not resolved landscapes.",
+      "body": "Use the moon planner to choose a supported date and a time with useful projected separation from Mars. Good transparency, steady seeing and suppression of glare matter. A predicted position is not a guarantee of detection; instrument, sky brightness and exposure all affect the result.\n\nUse a series of images and compare candidate points with the predicted motion. Reflections, diffraction and background stars can imitate a moon in one frame. Preserve the capture time, orientation and image scale. Avoid letting saturated Mars or aggressive processing create false detections.\n\nSpacecraft on Mars have recorded the moons crossing the Sun. These observations are from the Martian surface, not solar-transit events visible from Earth. The gallery photographs likewise show spacecraft views; their details should not be expected through an amateur telescope.",
+      "sources": [
+        "https://ssd.jpl.nasa.gov/sats/orbits.html",
+        "https://science.nasa.gov/photojournal/martian-eclipses-deimos-and-phobos/"
+      ]
+    },
+    {
+      "id": "grooves",
+      "title": "Grooves, regolith and interior structure",
+      "summary": "Phobos is a laboratory for small-body geology.",
+      "body": "Long grooves and chains of depressions are conspicuous on Phobos. Proposed explanations include tidal stress and material moving or impacting across the surface. The morphology is observed; the interpretation is not uniquely settled.\n\nTidal-fracture models consider how the interior and a more cohesive outer layer respond to Mars. Other interpretations emphasize impact-related debris. Different groove families may have different histories, so the presence of grooves should not be presented as a precise countdown to disruption.\n\nImages at different phase angles change the visibility of shallow relief. A bright patch can result from illumination or texture as well as composition. Combine surface images with gravity, spectra and thermal observations to constrain interior porosity and regolith properties.",
+      "sources": [
+        "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Mars_Express_tracks_the_phases_of_Phobos",
+        "https://www.nasa.gov/solar-system/mars-moon-phobos-is-slowly-falling-apart/"
+      ]
+    }
+  ]
+}

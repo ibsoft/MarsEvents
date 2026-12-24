@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="science_entry">Επιστήμη, εποχές και προσεδαφίσεις του Άρη</string>
+  <string name="science_explore_title">Εξερεύνηση του Άρη</string>
+  <string name="science_library_tab">Επιστημονική βιβλιοθήκη</string>
+  <string name="science_seasons_tab">Εποχές</string>
+  <string name="science_polar_tab">Πολικά καλύμματα</string>
+  <string name="science_moons_tab">Δορυφόροι</string>
+  <string name="science_landings_tab">Προσεδαφίσεις</string>
+  <string name="science_about_tab">Σχετικά</string>
+  <string name="science_library_title">Επιστημονική βιβλιοθήκη του Άρη</string>
+  <string name="science_intro">Τεκμηριωμένος οδηγός εκτός σύνδεσης για τον Άρη και την επιστήμη των εργαλείων παρατήρησης. Έλεγχος: 24 Δεκ 2026. Η έρευνα συνεχίζεται· ανοίξτε τις πηγές των κεφαλαίων για την πλήρη τεκμηρίωση.</string>
+  <string name="science_search">Αναζήτηση σε όλα τα κεφάλαια</string>
+  <string name="science_clear">Καθαρισμός</string>
+  <string name="science_count">%1$d κεφάλαια</string>
+  <string name="science_failed">Δεν ήταν δυνατό το άνοιγμα της ενσωματωμένης βιβλιοθήκης.</string>
+  <string name="science_no_match">Δεν βρέθηκαν κεφάλαια. Δοκιμάστε πάγος, μεθάνιο, sol, ατμόσφαιρα ή σέλας.</string>
+  <string name="science_read_arrow">Διαβάστε το κεφάλαιο →</string>
+  <string name="science_read">Ανάγνωση κεφαλαίου</string>
+  <string name="science_collapse">Σύμπτυξη κεφαλαίου</string>
+  <string name="science_sources">Επιστημονικές πηγές</string>
+  <string name="science_chapter_title">Επιστημονικό κεφάλαιο</string>
+  <string name="science_download_guide">Λήψη πλήρους επιστημονικού οδηγού · Markdown</string>
+  <string name="science_download_json">Λήψη επιστημονικής βιβλιοθήκης · JSON</string>
+  <string name="science_download_chapter">Λήψη κεφαλαίου · Markdown</string>
+  <string name="science_download_short">Λήψη κεφαλαίου</string>
+  <string name="science_guide_heading">Επιστημονικός οδηγός MarsEvents</string>
+  <string name="science_reviewed">Έλεγχος %1$s</string>
+  <string name="atlas_title">Ο πολικός άτλαντας</string>
+  <string name="atlas_polar_subtitle">Πάγος • κλίμα • τόποι εξερεύνησης</string>
+  <string name="atlas_moon_subtitle">Δύο μικροί κόσμοι • ένα ξεχωριστό σύστημα</string>
+  <string name="atlas_map_tab">Χάρτης και περιοχές</string>
+  <string name="atlas_observe_tab">Παρατήρηση</string>
+  <string name="atlas_science_tab">Επιστήμη</string>
+  <string name="atlas_images_tab">Εικόνες</string>
+  <string name="atlas_downloads_tab">Λήψεις</string>
+  <string name="atlas_failed">Δεν ήταν δυνατό το άνοιγμα του άτλαντα εκτός σύνδεσης.</string>
+  <string name="atlas_search">Αναζήτηση στα κεφάλαια του άτλαντα</string>
+  <string name="atlas_count">%1$d κεφάλαια · έλεγχος 24 Δεκ 2026</string>
+  <string name="atlas_no_match">Δεν βρέθηκαν κεφάλαια. Δοκιμάστε πάγος, κρατήρας, τροχιά, νέφος ή σκόνη.</string>
+  <string name="atlas_take_science">Πάρτε την επιστήμη μαζί σας</string>
+  <string name="atlas_download_intro">Αποθηκεύστε κεφάλαια εκτός σύνδεσης, εικόνες με αναφορά προέλευσης και μεταδεδομένα πηγών. Το πλήρες αρχείο περιλαμβάνει όλες τις εικόνες αυτής της ενότητας· το πολικό αρχείο περιλαμβάνει επίσης τους δύο σχολιασμένους χάρτες και τις συντεταγμένες περιοχών.</string>
+  <string name="atlas_download_zip">Λήψη πλήρους άτλαντα · ZIP</string>
+  <string name="atlas_download_guide">Λήψη επιστημονικού οδηγού · Markdown</string>
+  <string name="atlas_download_json">Λήψη δεδομένων κεφαλαίων · JSON</string>
+</resources>

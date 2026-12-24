@@ -1,0 +1,11 @@
+version: 1
+id: c25b53c1-f561-4660-abf3-abf5b0dc7f99
+name: mars-geocoding
+slug: mars-geocoding
+protocol: http
+port: 4502
+scenarios:
+  - name: default
+    path: ./default.js
+    default: true
+interceptRequests: true

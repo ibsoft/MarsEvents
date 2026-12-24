@@ -1,0 +1,7 @@
+simulation: marsevents-weather
+routing: path
+mocks:
+  - name: open-meteo
+    routeKey: weather
+    origin: [api.open-meteo.com]
+    path: postman/mocks/weather

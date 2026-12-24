@@ -1,0 +1,149 @@
+{
+  "updated": "2026-12-24",
+  "chapters": [
+    {
+      "id": "planet",
+      "title": "01 · Marte de un vistazo",
+      "summary": "Tamaño, gravedad, órbita y significado del planeta rojo.",
+      "body": "Marte es un planeta rocoso con un radio medio de unos 3390 km, una gravedad superficial de unos 3.71 m/s² y una distancia media al Sol de 1.52 ua. Su atmósfera tenue, el frío y las superficies minerales expuestas lo hacen muy diferente de la Tierra, pese a sus relieves familiares. El polvo que contiene hierro contribuye a su aspecto rojizo.\n\nUn año dura unos 687 días terrestres, o 668.6 días solares medios en Marte. La inclinación del eje es de unos 25°, lo que produce estaciones opuestas en ambos hemisferios. La distancia a la Tierra cambia continuamente; una única distancia Tierra–Marte no sirve para planificar. Utilice la geometría calculada por la aplicación para la fecha elegida.\n\nLas cifras que describen un planeta entero son promedios. La elevación, la estación, la hora, el polvo y el terreno local pueden producir condiciones muy distintas en un lugar concreto.",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/"
+      ]
+    },
+    {
+      "id": "time",
+      "title": "02 · Soles, relojes y estaciones",
+      "summary": "Mars Sol Date, MTC, hora solar local y recuentos de soles de las misiones.",
+      "body": "Un sol medio dura 88775.244 segundos, aproximadamente 24 h 39 min 35 s. La rotación sideral es más corta porque Marte también avanza en su órbita. Mars Sol Date (MSD) es un recuento continuo de días solares medios; su parte fraccionaria da el tiempo coordinado de Marte (MTC), también llamado Airy Mean Time en Mars24. La tarjeta de inicio muestra además este recuento planetario, que no es la edad de una misión de rover.\n\nMTC = 24 × parte fraccionaria(MSD). La hora solar media local suma la longitud este / 15 horas. La hora solar verdadera local incluye también la ecuación del tiempo. El Sol 0 o Sol 1 de una misión es una convención independiente ligada al aterrizaje y a su reloj operativo. Por tanto, los soles de Perseverance y Curiosity no son intercambiables.\n\nLa longitud solar Ls mide la estación orbital: 0° es primavera boreal, 90° verano boreal, 180° otoño boreal y 270° invierno boreal. Las estaciones australes son opuestas. El cálculo usa TT y el historial incluido de segundos intercalares; después de caducar esa tabla se conserva su último desfase conocido y las fechas son aproximadas.\n\nEl año/sol de la pantalla inicial usa la numeración científica de años marcianos: el año marciano 1 comenzó en el equinoccio de primavera boreal de 1955. El año marciano 39 comenzó el 30 de septiembre de 2026 a las 08:16:26 UTC según la tabla NASA PDS ODE. La aplicación denomina Sol 1 al primer sol transcurrido desde ese equinoccio. El año dura unos 668.6 soles, de modo que el último sol numerado es parcial. El MSD continuo no se reinicia al cambiar de año y se muestra por separado. Los soles de los rovers parten de sus propias épocas de aterrizaje.",
+      "sources": [
+        "https://www.giss.nasa.gov/tools/mars24/help/algorithm.html",
+        "https://ode.rsl.wustl.edu/mars/pagehelp/Content/Web_Interface/Data_Products_Search_Tab/Search_Page.htm"
+      ]
+    },
+    {
+      "id": "geology",
+      "title": "03 · Paisajes e historia geológica",
+      "summary": "Volcanes, cañones, cuencas de impacto, sedimentos y edades relativas.",
+      "body": "Marte conserva registros superpuestos de impactos, vulcanismo, erosión y sedimentación. Las tierras altas del sur suelen ser más antiguas y estar más craterizadas que las tierras bajas del norte. Tharsis contiene enormes edificios volcánicos; Olympus Mons es un volcán en escudo. Valles Marineris es un vasto sistema de cañones tectónicos modificado después por deslizamientos y otros procesos.\n\nLos geólogos comparan poblaciones de cráteres, estratos y relaciones de corte para reconstruir edades relativas. Los períodos Noeico, Hespérico y Amazónico son marcos útiles, pero las edades numéricas de sus límites dependen de modelos cronológicos. Una superficie craterizada no tiene necesariamente una edad uniforme: lava, sedimentos o erosión pueden renovar partes del registro visible.\n\nLos depósitos estratificados, deltas y redes de valles conservan pruebas de transporte y ambientes antiguos. Una marca oscura de albedo al telescopio no es un mapa de vegetación ni una elevación medida directamente. El contraste aparente cambia con el polvo atmosférico, el movimiento del polvo superficial y la iluminación.",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/",
+        "https://science.nasa.gov/mission/msl-curiosity/science/"
+      ]
+    },
+    {
+      "id": "water",
+      "title": "04 · Agua, hielo y ambientes pasados",
+      "summary": "Pruebas de ríos y lagos; hielos actuales e incertidumbres.",
+      "body": "Canales antiguos, deltas, sedimentos lacustres y minerales alterados por agua muestran su gran influencia en Marte. Cada lugar registra duraciones, química y episodios húmedos distintos; no demuestran que todo el planeta fuera continuamente cálido y estuviera cubierto de océanos.\n\nHay hielo de agua en los depósitos polares y bajo partes de la superficie. Los casquetes estacionales brillantes contienen también escarcha de dióxido de carbono, por lo que su retroceso no mide directamente la pérdida del depósito permanente de agua. Radar, medidas de neutrones, hielo expuesto y observaciones de aterrizadores aportan pruebas complementarias.\n\nCon las bajas presión y temperatura actuales, el agua líquida expuesta es difícil de mantener mucho tiempo. Las sales reducen la temperatura de congelación, pero las rayas oscuras o ecos de radar inusuales no prueban por sí solos la presencia actual de agua líquida. Hay que contrastarlos con flujos secos, propiedades minerales y geometría de medida. Habitabilidad significa que las condiciones podrían sostener vida; no prueba que hubiera vida.",
+      "sources": [
+        "https://science.nasa.gov/mission/mars-phoenix/",
+        "https://science.nasa.gov/mission/msl-curiosity/science/"
+      ]
+    },
+    {
+      "id": "atmosphere",
+      "title": "05 · Atmósfera y meteorología",
+      "summary": "Dióxido de carbono, presión, nubes, vientos y polvo.",
+      "body": "La atmósfera está dominada por dióxido de carbono, con nitrógeno y argón como componentes minoritarios importantes. La presión superficial media es una pequeña fracción de la terrestre y varía con la elevación y el intercambio estacional de dióxido de carbono con los casquetes. Marte tiene meteorología pese a su escasa masa atmosférica.\n\nSe producen nubes de hielo de agua y de dióxido de carbono, niebla, remolinos de polvo y tormentas locales o regionales. El polvo absorbe y dispersa la luz solar y modifica el calentamiento atmosférico, la visibilidad y el suministro de energía al suelo. Algunas tormentas regionales rodean el planeta, pero no ocurre cada año marciano.\n\nLa meteorología que MarsEvents muestra junto a su lugar de observación terrestre es una previsión para la Tierra, no para Marte. Ayuda a evaluar nubes y viento entre el telescopio y el cielo. La guía estacional marciana describe tendencias climatológicas, nunca la previsión de una tormenta de polvo o aurora concreta.",
+      "sources": [
+        "https://doi.org/10.1007/s11214-024-01092-z"
+      ]
+    },
+    {
+      "id": "seasons",
+      "title": "06 · Qué trae cada estación",
+      "summary": "Casquetes polares, nubes del afelio y estación polvorienta del perihelio.",
+      "body": "La órbita excéntrica de Marte hace que los cuatro cuadrantes de Ls tengan distinta duración. La primavera boreal / otoño austral dura unos 194 soles; el verano boreal / invierno austral, 178; el otoño boreal / primavera austral, 142; el invierno boreal / verano austral, 154. Estas cifras redondeadas no suman exactamente un año marciano.\n\nLa primavera y el verano boreales incluyen la parte más fría de la órbita, cerca del afelio. Suele destacar un amplio cinturón de nubes de hielo de agua en latitudes bajas. Durante primavera y verano australes Marte pasa por el perihelio, más cálido, y la actividad regional de polvo suele ser mayor. Las tormentas globales siguen siendo irregulares.\n\nLa escarcha polar retrocede en la primavera y verano iluminados y se acumula en otoño e invierno. Las nubes de la noche polar pueden ocultar el suelo. El tamaño aparente depende de iluminación, polvo, resolución del telescopio y hemisferio inclinado hacia la Tierra. La página Estaciones ofrece tarjetas de ambos hemisferios, el Ls actual y expectativas de observación.",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/",
+        "https://doi.org/10.1007/s11214-024-01092-z"
+      ]
+    },
+    {
+      "id": "interior",
+      "title": "07 · Interior, sismos marcianos y evolución",
+      "summary": "Corteza, manto, núcleo y pruebas que siguen evolucionando.",
+      "body": "Las ondas sísmicas y el seguimiento preciso de un aterrizador restringen estructuras invisibles directamente. InSight registró sismos e impactos, revelando corteza estratificada, manto y núcleo metálico. Los tiempos de llegada, amplitudes y trayectorias se interpretan mediante modelos físicos; no son fotografías directas del interior.\n\nUn estudio de seguimiento por radio de 2023 apoyó un núcleo líquido y desfavoreció un núcleo interno sólido en su modelo. Un análisis sísmico de 2025 informó de indicios de una región interna sólida de unos 600 km de radio. Esto muestra por qué un único esquema definitivo puede ser engañoso: las hipótesis y las observaciones adicionales cambian la interpretación.\n\nMarte no presenta el sistema global actual de tectónica de placas terrestre, pero fallas, impactos, contracción térmica y tensiones regionales pueden generar actividad sísmica. La desaparición de la antigua dinamo y la evolución térmica del planeta siguen siendo temas de investigación.",
+      "sources": [
+        "https://www.nature.com/articles/s41586-023-06150-0",
+        "https://www.nature.com/articles/s41586-025-09361-9",
+        "https://science.nasa.gov/mission/insight/science/"
+      ]
+    },
+    {
+      "id": "magnetism",
+      "title": "08 · Magnetismo y auroras",
+      "summary": "Campos remanentes de la corteza, viento solar y geometría de búsqueda.",
+      "body": "Marte no tiene actualmente un campo magnético dipolar global como el terrestre. Partes de la corteza antigua conservan una fuerte magnetización. El viento solar interactúa con la atmósfera y la ionosfera; los campos locales de la corteza modifican esa interacción. MAVEN ha observado diversos fenómenos aurorales, incluidas emisiones ultravioletas y auroras de protones.\n\nEl mapa magnético es un producto histórico de NASA Mars Global Surveyor: un gradiente filtrado del campo radial a la altitud orbital nominal, no una medida actual del campo superficial. La región autorizada de referencia de 522 celdas identifica un área de búsqueda auroral. Los porcentajes de orientación hacia la Tierra y de lado nocturno describen solo geometría.\n\nLas guías naranja de 90 km y verde de 140–160 km ilustran bandas de altitud a lo largo del limbo nocturno. Aumentar la exageración visual facilita verlas sin cambiar su altura física. Ni una región visible, ni un boletín del viento solar, ni una banda dibujada garantizan una emisión detectable en un telescopio aficionado.",
+      "sources": [
+        "https://science.nasa.gov/resource/ten-years-at-mars-with-nasas-maven-mission/",
+        "https://doi.org/10.1073/pnas.0507469102"
+      ]
+    },
+    {
+      "id": "escape",
+      "title": "09 · Escape atmosférico e historia climática",
+      "summary": "Cómo la luz solar, las partículas y la química eliminan una atmósfera.",
+      "body": "La radiación ultravioleta solar y el viento solar afectan a la alta atmósfera marciana. El escape iónico, la pulverización y otros mecanismos eliminan material atmosférico. Las mediciones de MAVEN relacionan los procesos actuales con la evolución prolongada de un planeta que tuvo ambientes superficiales más húmedos.\n\nLas tasas de escape responden a las condiciones solares y pueden aumentar durante tormentas. La atmósfera tenue actual no revela por sí sola una historia única: importan la pérdida al espacio, el almacenamiento en minerales, los depósitos polares, la reposición volcánica y los cambios de emisión solar.\n\nEl boletín de campaña ayuda a planificar. Propagar una observación solar hasta Marte exige hipótesis sobre tiempos, velocidad del viento y geometría heliosférica. Una correlación o llegada estimada no es un evento confirmado en Marte y no debe usarse como prueba de una aurora observada.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasas-maven-reveals-most-of-mars-atmosphere-was-lost-to-space/",
+        "https://science.nasa.gov/svs/is-this-how-mars-lost-its-atmosphere/"
+      ]
+    },
+    {
+      "id": "life",
+      "title": "10 · Habitabilidad y búsqueda de vida",
+      "summary": "Compuestos orgánicos, posibles biofirmas y explicaciones alternativas.",
+      "body": "No se ha establecido ningún descubrimiento confirmado de vida marciana. Las moléculas orgánicas pueden surgir de química biológica o no biológica y llegar en meteoritos. Encontrarlas tiene valor científico, pero no demuestra biología por sí solo.\n\nLa NASA informó de una biofirma potencial asociada a la roca Cheyava Falls estudiada por Perseverance. Potencial es esencial: asociaciones minerales y patrones químicos deben evaluarse frente a explicaciones no biológicas, contaminación, contexto geológico y limitaciones instrumentales.\n\nEl metano también sigue sin resolverse. Algunos instrumentos han comunicado detecciones episódicas o locales, mientras ExoMars Trace Gas Orbiter ha establecido límites superiores estrictos en la atmósfera que muestrea. Hay que conciliar lugares, momentos y métodos diferentes. Una no detección no demuestra que todos los ambientes subterráneos sean estériles, y una detección no identifica un origen biológico.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-says-mars-rover-discovered-potential-biosignature-last-year/",
+        "https://www.esa.int/media/ten-things-you-did-not-know-about-mars-7-methane"
+      ]
+    },
+    {
+      "id": "moons",
+      "title": "11 · Fobos y Deimos",
+      "summary": "Órbitas, resplandor, elongaciones, ocultaciones y estimaciones de sombra.",
+      "body": "Fobos orbita mucho más cerca de Marte que Deimos y se mueve rápidamente alrededor del planeta. Ambos son pequeños cuerpos irregulares muy modificados. Su origen sigue debatido; la captura y la formación a partir de material de impactos implican historias distintas que requieren pruebas geológicas y composicionales.\n\nPara planificar al telescopio, la separación angular del brillante Marte suele ser más útil que la distancia orbital en kilómetros. La máxima elongación es un máximo local de separación proyectada, no una garantía de visibilidad. Importan el resplandor de Marte, la turbulencia, la apertura, la exposición y el brillo del satélite.\n\nMarsEvents usa vectores JPL mar099 incluidos dentro de la cobertura indicada. El esquema orbital utiliza un marco fijo del observador con fines ilustrativos. Los puntos ocultos y una sombra cilíndrica simplificada no predicen contactos precisos. Los exports mantienen UTC, direcciones y fuentes; consulte los límites medidos de validación antes de interpretar los dígitos de una hora como exactitud.",
+      "sources": [
+        "https://science.nasa.gov/mars/moons/",
+        "https://ssd.jpl.nasa.gov/horizons/"
+      ]
+    },
+    {
+      "id": "observing",
+      "title": "12 · Observar Marte desde la Tierra",
+      "summary": "Oposición, turbulencia, orientación, filtros e interpretación prudente.",
+      "body": "La oposición sitúa a Marte aproximadamente opuesto al Sol en el cielo terrestre. Suele ofrecer largas oportunidades de observación, pero la oposición, el máximo acercamiento y el máximo diámetro angular no tienen por qué coincidir. La excentricidad orbital hace distintas las apariciones.\n\nObserve Marte suficientemente alto para reducir el trayecto atmosférico terrestre, pero compruebe obstáculos, oscuridad y previsiones. La turbulencia atmosférica no es lo mismo que la nubosidad. El viento modelado en un nivel de presión aporta contexto, no mide directamente la calidad de imagen.\n\nLos controles de espejo y rotación describen la imagen mostrada. Los mapas con norte arriba y meridianos centrales positivos al oeste pueden parecer invertidos respecto al ocular. La dispersión atmosférica separa colores hacia el cenit; la estimación en aire estándar no sustituye calibrar un corrector de dispersión. Nunca apunte un telescopio cerca del Sol sin procedimientos y equipos especializados adecuados.",
+      "sources": [
+        "https://science.nasa.gov/mars/",
+        "https://doi.org/10.1088/0026-1394/2/2/002"
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "13 · Cómo calcula y valida MarsEvents",
+      "summary": "Interpolación de referencias, horizontes, ventanas muestreadas e incertidumbre.",
+      "body": "Dentro de la cobertura de referencia 2026–2027 incluida, la geometría del disco usa la tabla autorizada JPL DE421/UAI 2015 cada dos horas, con interpolación acotada. Fuera de ella se identifica el modelo independiente Astronomy Engine/Mars24. La geometría geocéntrica del disco y la altura topocéntrica del lugar son magnitudes diferentes.\n\nLas ventanas de observación se delimitan con muestras de cinco minutos y umbrales de altura y oscuridad. Los intervalos regionales unen huecos cortos según las reglas de referencia. Un inicio o final mostrado no es un contacto físico medido con precisión. UTC aproxima UT1 dentro del límite temporal indicado; los futuros segundos intercalares no pueden conocerse de antemano.\n\nLos centros de planificación reproducen marcadores aproximados de referencia, conservando aparte las coordenadas del catálogo USGS/UAI en los exports. Un marcador no es una posición de aterrizaje topografiada. Las descargas de fuentes y licencias detallan procedencia y alcance de validación. Los estados desconocidos, antiguos y fuera de cobertura se conservan sin sustituirlos por valores inventados.",
+      "sources": [
+        "https://planetary-events.github.io/",
+        "https://github.com/cosinekitty/astronomy",
+        "https://planetarynames.wr.usgs.gov/"
+      ]
+    },
+    {
+      "id": "missions",
+      "title": "14 · Aterrizadores, rovers y ubicaciones",
+      "summary": "Puntos de aterrizaje, recorridos y últimas posiciones publicadas.",
+      "body": "Un punto de aterrizaje permanece fijo; un rover o helicóptero puede alejarse mucho. La página Aterrizajes distingue coordenadas iniciales, últimas áreas de reposo conocidas y registros de posición más recientes publicados por la NASA. Se usan grados norte y este; una longitud este negativa queda al oeste del meridiano principal.\n\nUn punto de recorrido es una localización comunicada, no un GPS en directo. Su sol de misión es la época de los datos. La fecha de descarga solo indica cuándo obtuvo el archivo la aplicación, no cuándo estaba allí el vehículo. Pequeñas diferencias pueden deberse a nuevos ajustes cartográficos y marcos de referencia.\n\nLos aterrizadores retirados y estacionarios permanecen en sus lugares salvo documentación contraria. La aplicación no inventa posiciones exactas para misiones perdidas. Consulte fuentes y mapas NASA de alta resolución para recorridos, terreno y posiciones revisadas. Ningún ser humano ha aterrizado en Marte.",
+      "sources": [
+        "https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/how-we-land-on-mars/",
+        "https://science.nasa.gov/mission/mars-2020-perseverance/location-map/",
+        "https://science.nasa.gov/mission/msl-curiosity/location-map/"
+      ]
+    }
+  ],
+  "language": "es",
+  "translation_source": "en",
+  "translation_reviewed": "2026-12-24"
+}

@@ -1,0 +1,7 @@
+{
+"type": "FeatureCollection",
+"name": "SELECT",
+"features": [
+{ "type": "Feature", "properties": { "RMC": "127_1740", "site": 127, "drive": 1740, "sol": 5109, "easting": 8143732.567, "northing": -286246.373, "elev_geoid": -3433.981, "lon": 137.3896942, "lat": -4.82914945, "roll": -3.33, "pitch": 12.9, "yaw": 138.99, "yaw_rad": 2.4258, "tilt": 13.31, "dist_m": 5.1, "dist_total_m": 38896.1, "dist_km": 38.58, "dist_mi": 23.97, "drive_type": "final" }, "geometry": { "type": "Point", "coordinates": [ 137.3896942, -4.82914945, -3433.981 ] } }
+]
+}

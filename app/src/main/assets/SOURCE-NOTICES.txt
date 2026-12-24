@@ -1,0 +1,667 @@
+MarsEvents — sources, methods and licences
+
+This application uses independently sourced data and original rendering. It is not affiliated with Planetary Events, NASA, JPL, USGS, GeoNames or Open-Meteo. Matching information categories does not establish identical numerical results.
+
+Astronomy: Astronomy Engine 2.1.19, Don Cross and contributors, MIT. https://github.com/cosinekitty/astronomy
+Mars calendar: independent implementation of NASA GISS Mars24 equations. https://www.giss.nasa.gov/tools/mars24/help/algorithm.html
+Phobos and Deimos: NASA/JPL Horizons mar099, 900-second Mars-centred position/velocity tables with cubic Hermite interpolation, bundled for 2026–2027. https://ssd.jpl.nasa.gov/horizons/
+Magnetic map: NASA MGS MAG/ER, Connerney et al. (2005), DOI 10.1073/pnas.0507469102. Historical filtered radial-field gradient at nominal 400 km, not surface strength or an aurora forecast. The reference’s 522-cell selected region and area weights are reused with user-confirmed permission.
+Surface landmarks: USGS/IAU Gazetteer, approximate feature centres. https://planetarynames.wr.usgs.gov/
+Weather: Open-Meteo, CC BY 4.0 data. https://open-meteo.com/ — free API restricted to non-commercial use; provider terms apply. https://open-meteo.com/en/terms
+Atmospheric dispersion: independent implementation of Edlén (1966), standard dry air; not instrument calibration. DOI 10.1088/0026-1394/2/2/002
+Height guides: reference night-limb 90 km cloud guide and 140–160 km auroral-search band; not observed emissions or occurrence predictions.
+
+Coverage and validation
+The 2000–2050 astronomy input boundary is not a guarantee of accuracy throughout that interval. Selected independent numerical benchmarks are recorded in the source distribution. Satellite tables cover 2026–2027 only. Seasonal event and satellite elongation timing remain experimental. Geometric region visibility is not an aurora forecast. Optical textures are illustrative, not live images. Forecasts are model predictions and may be stale or unavailable. No invented measurements replace missing data.
+
+Asset attribution
+
+
+MARS-MAP-NOTICE.txt
+Mars surface map: Solar System Scope / INOVE
+https://www.solarsystemscope.com/textures/
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Original JPEG unmodified. Application projects and shades the map. Colors are illustrative; not live imagery or a scientific feature catalog.
+
+
+GEONAMES-NOTICE.txt
+GeoNames cities15000, retrieved 2026-12-23. https://www.geonames.org/
+Data: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://download.geonames.org/export/dump/cities15000.zip
+Adaptation: selected columns, population sorting, elevation fallback to DEM/zero. Approximate city centres, not observatory locations. Verify coordinates, elevation and time zone.
+
+
+ASTRONOMY-LICENSE.txt
+MIT License
+
+Copyright (c) 2019-2023 Don Cross <cosinekitty@gmail.com>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Runtime dependencies
+Publisher POM licence metadata, audited 2026-12-23. Detailed POM hashes are included in docs/runtime-dependencies.json in the source distribution.
+
+androidx.activity:activity-compose:1.13.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.activity:activity-ktx:1.13.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.activity:activity:1.13.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.annotation:annotation-experimental:1.4.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.annotation:annotation-jvm:1.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.annotation:annotation:1.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.appcompat:appcompat-resources:1.7.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.appcompat:appcompat:1.7.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.arch.core:core-common:2.2.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.arch.core:core-runtime:2.2.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.autofill:autofill:1.0.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.collection:collection-jvm:1.6.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.collection:collection-ktx:1.6.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.collection:collection:1.6.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.animation:animation-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.animation:animation-core-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.animation:animation-core:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.animation:animation:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.foundation:foundation-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.foundation:foundation-layout-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.foundation:foundation-layout:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.foundation:foundation:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.material3:material3-android:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.material3:material3-ripple-android:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.material3:material3-ripple:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.material3:material3:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.material:material-ripple-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.material:material-ripple:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.runtime:runtime-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.runtime:runtime-annotation-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.runtime:runtime-annotation:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.runtime:runtime-retain-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.runtime:runtime-retain:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.runtime:runtime-saveable-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.runtime:runtime-saveable:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.runtime:runtime:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-geometry-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-geometry:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-graphics-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-graphics:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-test-manifest:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-text-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-text:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-tooling-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-tooling-data-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-tooling-data:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-tooling-preview-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-tooling-preview:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-tooling:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-unit-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-unit:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-util-android:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui-util:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose.ui:ui:1.13.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.compose:compose-bom:2026.12.00 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.concurrent:concurrent-futures:1.1.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.core.locationbutton:locationbutton-compose:1.0.0-alpha01 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.core.locationbutton:locationbutton:1.0.0-alpha01 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.core:core-ktx:1.19.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.core:core-viewtree:1.0.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.core:core:1.19.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.cursoradapter:cursoradapter:1.0.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.customview:customview-poolingcontainer:1.0.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.customview:customview:1.0.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.datastore:datastore-android:1.1.7 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.datastore:datastore-core-android:1.1.7 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.datastore:datastore-core-okio-jvm:1.1.7 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.datastore:datastore-core-okio:1.1.7 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.datastore:datastore-core:1.1.7 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.datastore:datastore-preferences-android:1.1.7 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.datastore:datastore-preferences-core-android:1.1.7 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.datastore:datastore-preferences-core:1.1.7 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.datastore:datastore-preferences-external-protobuf:1.1.7 — BSD-3-Clause (https://opensource.org/licenses/BSD-3-Clause)
+
+androidx.datastore:datastore-preferences-proto:1.1.7 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.datastore:datastore-preferences:1.1.7 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.datastore:datastore:1.1.7 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.drawerlayout:drawerlayout:1.0.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.emoji2:emoji2-views-helper:1.7.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.emoji2:emoji2:1.7.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.fragment:fragment:1.5.4 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.graphics:graphics-path:1.1.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.graphics:graphics-shapes-android:1.0.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.graphics:graphics-shapes:1.0.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.interpolator:interpolator:1.0.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-common-java8:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-common-jvm:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-common:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-livedata-core:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-livedata:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-process:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-runtime-android:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-runtime-compose:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-runtime-ktx:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-runtime:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-viewmodel-android:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-viewmodel-savedstate:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.lifecycle:lifecycle-viewmodel:2.10.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.loader:loader:1.0.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.navigationevent:navigationevent-android:1.1.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.navigationevent:navigationevent-compose-android:1.1.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.navigationevent:navigationevent-compose:1.1.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.navigationevent:navigationevent:1.1.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.profileinstaller:profileinstaller:1.4.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.resourceinspection:resourceinspection-annotation:1.0.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.savedstate:savedstate-android:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.savedstate:savedstate-compose-android:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.savedstate:savedstate-compose:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.savedstate:savedstate-ktx:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.savedstate:savedstate:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.startup:startup-runtime:1.1.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.tracing:tracing:1.2.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.vectordrawable:vectordrawable-animated:1.1.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.vectordrawable:vectordrawable:1.1.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.versionedparcelable:versionedparcelable:1.1.1 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.viewpager:viewpager:1.0.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.window:window-core-android:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.window:window-core:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+androidx.window:window:1.5.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+com.google.code.gson:gson:2.14.0 — Apache-2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+
+com.google.errorprone:error_prone_annotations:2.48.0 — Apache 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+com.google.guava:listenablefuture:1.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+com.squareup.okio:okio-jvm:3.4.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+com.squareup.okio:okio:3.4.0 — The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22 — The Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22 — The Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlin:kotlin-stdlib-common:2.4.0 — Apache-2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0 — The Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.0 — The Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlin:kotlin-stdlib:2.4.0 — Apache-2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0 — Apache-2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.11.0 — Apache-2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.11.0 — Apache-2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0 — Apache-2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlinx:kotlinx-serialization-bom:1.7.3 — The Apache Software License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.7.3 — The Apache Software License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains.kotlinx:kotlinx-serialization-core:1.7.3 — The Apache Software License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jetbrains:annotations:23.0.0 — The Apache Software License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+
+org.jspecify:jspecify:1.0.0 — The Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+
+APACHE-2.0.txt
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+
+PROTOBUF-LICENSE.txt
+Copyright 2008 Google Inc.  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+    * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Code generated by the Protocol Buffer compiler is owned by the owner
+of the input file used when generating it.  This code is not
+standalone and requires a support library to be linked with it.  This
+support library is itself covered by the above license.
+
+
+Reference seasonal table and selected region
+Planetary Events published JPL DE421 / IAU 2015 geometry, key dates, planning centres and NASA MGS-derived selected region, snapshot 2026-12-24. https://planetary-events.github.io/
+Reused with permission confirmed by the user. Source conventions and coverage are labelled. The app retains independent calculations outside the published season table.
+
+COMEA campaign bulletin and alerts
+https://mars.comea.space/ and https://ntfy.comea.space/mars-aurora ; public relay supplied by Planetary Events. Explicit refresh, source update time and cache status. Campaign hypotheses are not detection probabilities.
+
+Made with Natural Earth. Public-domain land and border data, 1:110m. https://www.naturalearthdata.com/about/terms-of-use/
+Simplified outline distributed by Planetary Events, retrieved 2026-12-24 and reused with permission. Original native renderer; not a precise surveying or boundary-authority map.
+SHA-256 0d70ee74b65ddf3d909bfd53dbc056fc40940aadb134d4e95f2bb36496476dc5
+
+
+MarsEvents branding (2026-12-24)
+Original AI-generated Mars globe artwork created with the built-in image_gen tool for this app. Used only in the splash screen, launcher icon and brand header. It is illustrative branding, not a scientific map or an observation. Prompt and integration provenance: docs/BRANDING.md in the source distribution.
+AndroidX core-splashscreen 1.2.0 — Apache License 2.0. Publisher: Android Open Source Project. https://developer.android.com/jetpack/androidx/releases/core
+Licence: https://www.apache.org/licenses/LICENSE-2.0
+
+Online place search
+Open-Meteo Geocoding API backed by GeoNames. https://open-meteo.com/en/docs/geocoding-api
+GeoNames data: CC BY 4.0. https://www.geonames.org/ and https://creativecommons.org/licenses/by/4.0/
+Free API usage is subject to Open-Meteo's non-commercial terms. Search only runs on an explicit button press; cached results are stored privately. Place centres and elevations must be verified for an observing site.
+
+Equipment and journal
+Independent geometry: field-stop / focal-length eyepiece field, sensor field = 2 atan(sensor/(2 focal length)), pixel scale = 206.264806 pixel micrometres / focal millimetres. See docs/EQUIPMENT.md for primary optics references and limitations. These are geometric planning estimates, not measured optical performance. Journal photos are privately stored, normalized and stripped of metadata; exports include location and photos only when explicitly selected.
+
+
+MARS SCIENCE, SEASONS AND SURFACE MISSIONS — reviewed 2026-12-24
+Original explanatory prose with primary NASA, ESA and research links in each chapter.
+Mars Sol Date and solar longitude follow NASA GISS Mars24 (Allison/McEwen).
+A planetary Sol Date is distinct from landing-based rover mission sols.
+NASA Mars location map GeoJSON provides the latest published Perseverance,
+Curiosity and Ingenuity points. Each point retains its mission sol and retrieval time.
+Snapshots are not live tracking; Ingenuity's flight mission ended in January 2024.
+Historic landing locations are approximate; unknown impacts are not invented.
+Source URLs and data epochs are included in app downloads.
+Landing map texture: Solar System Scope / INOVE, CC BY 4.0, as above.
+
+Mars Year and sol-within-year: NASA PDS Geosciences Node ODE published UTC equinox table, MY24–41. One-based elapsed sols from each equinox; separate from continuous MSD and mission sols. Year-date display is unavailable outside the table interval.
+https://ode.rsl.wustl.edu/mars/pagehelp/Content/Web_Interface/Data_Products_Search_Tab/Search_Page.htm
+
+
+POLAR ATLAS AND MARTIAN MOONS — 1.1.0
+MarsEvents polar and moon atlas — reviewed 24 December 2026
+
+Scientific guide prose and cartographic presentation: IBSoft / Ioannis A. Bouhras.
+NASA/JPL imagery: credits, source URLs, dates and checksums are recorded in atlas-images.json. Preserve these credits when sharing. Source products are historical, not live feeds. NASA/JPL media policy: https://www.jpl.nasa.gov/jpl-image-use-policy/ . No affiliation or endorsement implied.
+Hubble credits: NASA, Phil James (Univ. Toledo), Todd Clancy (Space Science Inst., Boulder, CO), Steve Lee (Univ. Colorado).
+MOLA terrain: NASA Mars Global Surveyor / MOLA; ASU distribution, USGS source mapping. Source https://mars.asu.edu/data/mola_color/ . USGS metadata: https://astrogeology.usgs.gov/search/map/mars_mgs_mola_global_color_shaded_relief_463m . Public-domain scientific map data. Derivation, source-tile hashes and coverage are in map-provenance.json.
+ROI centres: USGS Gazetteer of Planetary Nomenclature, modern MOLA planetocentric east-positive coordinates, plus NASA HiRISE observation centre. Point markers are not feature footprints, predicted active areas, or current cap outlines. Mars coordinates must not be interpreted as Earth GPS.
+Maps encode elevation, not visible surface colour or ice abundance. Missing polar coverage above 88 degrees is masked. Image zoom cannot add scientific resolution. Tiny pits, dunes, channels, layers and moon surface features are spacecraft-scale targets.
+Science chapter URLs identify evidence and further reading. Summaries distinguish established observations, models and unresolved interpretations. This curated guide is not an exhaustive research catalogue. Seasonal notes are tendencies, not daily forecasts.
+The ZIP contains full bundled JPEG bytes. Source-image links in atlas-images.json may offer other resolutions. Moons and polar atlases share the image metadata catalogue; each archive includes only its own section's images.
+
+SPLASH SPACECRAFT IMAGERY (bundled originals; display crops only)
+MRO Artist Concept, 25 June 2008. Credit NASA/JPL-Caltech.
+https://science.nasa.gov/resource/mro-artist-concept/
+https://assets.science.nasa.gov/content/dam/science/psd/mars/downloadable_items/3/2/32965_20080625mro_artist_concept.jpg
+MAVEN at Mars, PIA14761, 18 November 2011. Credit NASA.
+https://science.nasa.gov/photojournal/maven-at-mars-artists-concept/
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia14/pia14761/PIA14761.jpg?crop=faces%2Cfocalpoint&fit=clip&h=2550&w=3300
+NASA imagery usage: https://www.nasa.gov/nasa-brand-center/images-and-media/
+Artist concepts, not photographs or live spacecraft positions. No NASA endorsement implied.
+
+Splash perseverance · NASA/JPL-Caltech
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/2/5/25118_PIA23962-16.jpg?w=1024&h=576&fit=clip
+
+Splash ingenuity · NASA/JPL-Caltech
+https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23882/PIA23882.jpg?w=768&h=853&fit=clip
+
+Perseverance portrait (artist concept), PIA23962, 14 July 2020:
+https://science.nasa.gov/resource/portrait-of-perseverance-and-ingenuity-artists-concept/
+Ingenuity flight-model photograph, PIA23882, 29 April 2020:
+https://science.nasa.gov/photojournal/nasas-ingenuity-mars-helicopter/
+Both credit NASA/JPL-Caltech; NASA server-size renditions bundled without pixel editing.

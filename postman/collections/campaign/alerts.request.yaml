@@ -1,0 +1,12 @@
+$kind: http-request
+name: Seven-day finite ntfy poll
+method: GET
+url: "https://ntfy.comea.space/mars-aurora/json?poll=1&since=168h"
+headers:
+  User-Agent: MarsEvents/0.1
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Finite seven-day poll succeeds',()=>pm.response.to.have.status(200));
+      pm.test('NDJSON content type',()=>pm.expect(pm.response.headers.get('Content-Type')).to.include('application/x-ndjson'));
+      pm.test('Every returned message has identity and timestamp',()=>{for(const line of pm.response.text().split('\n').filter(x=>x.trim())){const m=JSON.parse(line);pm.expect(m.event).to.be.a('string');if(m.event==='message'){pm.expect(m.id).to.be.a('string');pm.expect(m.time).to.be.a('number')}}});

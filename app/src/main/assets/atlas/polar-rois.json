@@ -1,0 +1,55 @@
+{
+  "coordinates": "Planetocentric latitude, east-positive longitude 0\u2013360 degrees; named-feature centres use USGS MOLA control. Point markers are not feature or ice boundaries.",
+  "rois": [
+    {
+      "id": "boreale",
+      "name": "Chasma Boreale",
+      "latitude": 82.54,
+      "longitudeEast": 312.36,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/1161",
+      "note": "A major trough through the north polar plateau. Explore relief and exposed structure in orbital data; do not identify a fine canyon wall in telescope images.",
+      "kind": "USGS named-feature centre \u00b7 orbital detail",
+      "season": "Compare local spring frost retreat with summer exposures; illumination and exact observation date matter."
+    },
+    {
+      "id": "olympia",
+      "name": "Olympia Undae",
+      "latitude": 81.16,
+      "longitudeEast": 178.48,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/4451",
+      "note": "A broad northern dune field. Compare frost-covered and frost-free orbital observations. The named dune field is not the same boundary as the historical bright Olympia cap remnant.",
+      "kind": "USGS named-feature centre \u00b7 orbital detail",
+      "season": "Compare local spring frost retreat with summer exposures; illumination and exact observation date matter."
+    },
+    {
+      "id": "australe",
+      "name": "Chasma Australe",
+      "latitude": -82.35,
+      "longitudeEast": 95.03,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/1160",
+      "note": "A southern polar canyon. Use topography and orbital photographs to explore its relationship to layered deposits; seasonal frost can change the visible contrast.",
+      "kind": "USGS named-feature centre \u00b7 orbital detail",
+      "season": "Compare local spring frost retreat with summer exposures; illumination and exact observation date matter."
+    },
+    {
+      "id": "promethei",
+      "name": "Promethei Lingula",
+      "latitude": -82.8,
+      "longitudeEast": 119.89,
+      "source": "https://planetarynames.wr.usgs.gov/Feature/4831",
+      "note": "A lobe of the south polar layered terrain. Look for regional structure in maps and layer exposures in high-resolution spacecraft imagery.",
+      "kind": "USGS named-feature centre \u00b7 orbital detail",
+      "season": "Compare local spring frost retreat with summer exposures; illumination and exact observation date matter."
+    },
+    {
+      "id": "fans",
+      "name": "HiRISE spring dust fans",
+      "latitude": -85.4,
+      "longitudeEast": 104.1,
+      "source": "https://science.nasa.gov/photojournal/dust-fans-on-the-seasonal-carbon-dioxide-polar-cap/",
+      "note": "Centre of PSP_003180_0945, 4 April 2007, Ls 210.8\u00b0. Dark fans on seasonal carbon-dioxide ice record surface activity and wind. Historical observation, not live monitoring.",
+      "kind": "Spacecraft observation centre \u00b7 orbital detail",
+      "season": "Southern spring, Ls 180\u2013270\u00b0: seek repeated orbital coverage of fan development."
+    }
+  ]
+}

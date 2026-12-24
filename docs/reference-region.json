@@ -1,0 +1,10 @@
+{
+  "reference": "https://planetary-events.github.io/",
+  "retrieved": "2026-12-24",
+  "pageSha256": "f28d13a7228bbc4790292e97b974913f187ba63b2a35ae56513d7d5cea43caf7",
+  "assetSha256": "194a529b8031316445095991a42e2bd234020a1c7b643c3a3a9311569630c049",
+  "cellCount": 522,
+  "source": "NASA MGS MAG/ER, Connerney et al. 2005; Planetary Events selected region and area weights",
+  "permission": "User confirmed reuse permission in this conversation on 2026-12-24. No ownership claim inferred.",
+  "scope": "Selected region, 1-degree masks and geometric definition; original NASA scalar map retained independently."
+}

@@ -1,0 +1,11 @@
+version: 1
+id: 1616aebf-e573-420e-b53c-b53244402595
+name: mars-campaign
+slug: mars-campaign
+protocol: http
+port: 4501
+scenarios:
+  - name: default
+    path: ./default.js
+    default: true
+interceptRequests: true

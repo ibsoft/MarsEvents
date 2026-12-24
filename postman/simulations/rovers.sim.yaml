@@ -1,0 +1,7 @@
+simulation: marsevents-rovers
+routing: path
+mocks:
+  - name: rovers
+    routeKey: rovers
+    origin: [mars.nasa.gov]
+    path: postman/mocks/rovers

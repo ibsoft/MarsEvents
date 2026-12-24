@@ -1,0 +1,24 @@
+{
+  "node_id": "TA_kwDOCrruINoAKDAzMDg0ZWU2ODRiZGNjNDkwMjczZmU4NWY5ZGY0ZjFjOGZiNjYxOTk",
+  "sha": "03084ee684bdcc490273fe85f9df4f1c8fb66199",
+  "url": "https://api.github.com/repos/cosinekitty/astronomy/git/tags/03084ee684bdcc490273fe85f9df4f1c8fb66199",
+  "tagger": {
+    "name": "Don Cross",
+    "email": "cosinekitty@gmail.com",
+    "date": "2023-12-14T17:49:58Z"
+  },
+  "object": {
+    "sha": "61dc07020aaa6885d2c7f688a4d82beaf6edb9ef",
+    "type": "commit",
+    "url": "https://api.github.com/repos/cosinekitty/astronomy/git/commits/61dc07020aaa6885d2c7f688a4d82beaf6edb9ef"
+  },
+  "tag": "v2.1.19",
+  "message": "Fix warnings in npm publish.\n",
+  "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+  }
+}

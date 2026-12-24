@@ -1,0 +1,88 @@
+{
+  "reviewed": "2026-12-24",
+  "chapters": [
+    {
+      "id": "observe",
+      "title": "Liste de contrôle au télescope",
+      "summary": "Bords des calottes, vestiges brillants, nuages et poussière : les observations répétées révèlent les changements.",
+      "body": "Commencez par la calotte brillante : notez sa largeur apparente, sa forme et les irrégularités du bord. Comparez des images à méridiens centraux similaires en tenant compte de l’inclinaison variable de Mars. Une calotte inclinée à l’opposé peut sembler plus petite sans recul réel. Une brillante coiffe nuageuse peut masquer la surface.\n\nLors du recul boréal, recherchez le vestige brillant Olympia et la séparation sombre traditionnellement appelée Rima Borealis. Lors du recul austral, surveillez les zones brillantes détachées, dont Novus Mons, les montagnes de Mitchel. Ce sont des cibles difficiles et conditionnelles, pas des détails garantis dans tout télescope. La tache brillante historique d’Olympia n’est pas identique au champ de dunes cartographié Olympia Undae.\n\nSuivez les changements des terrains sombres voisins, des brumes blanches et des poussières jaunâtres. Une série temporelle aide à distinguer le givre persistant des nuages mobiles. Les minuscules chenaux aranéiformes, dunes individuelles, fosses de glace et couches exposées sont accessibles aux sondes, pas résolubles au télescope amateur.",
+      "sources": [
+        "https://britastro.org/section_information_/mars-section-overview/special-features-for-observation",
+        "https://britastro.org/section_information_/mars-section-overview/section-programme"
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Rendre les observations comparables",
+      "summary": "Consignez la géométrie et le traitement, pas seulement une belle image.",
+      "body": "Observez Mars haute dans le ciel et dans un air stable. Vérifiez le diamètre du disque et l’inclinaison du pôle dans les outils d’observation. Une saison favorable ne suffit pas : le pôle peut être orienté à l’opposé, plongé dans l’obscurité ou caché par nuages et poussière.\n\nComparez les canaux couleur ou les filtres. Le bleu peut renforcer le contraste des nuages blancs ; le rouge facilite souvent le suivi des marques sombres à travers la brume. Une tache brillante dans un canal ne prouve pas la présence de glace exposée. Orientation de caméra, accentuation, saturation et surexposition peuvent créer de faux bords de calotte.\n\nPour chaque observation, conservez UTC, site, instrument, filtre ou caméra, turbulence, transparence, diamètre du disque, méridien central, inclinaison polaire et longitude solaire Ls. Gardez les données non accentuées. Répétez sur plusieurs nuits et années martiennes. Ne mesurez la taille que si le bord est bien défini ; notez l’incertitude et classez comme non mesurable une calotte cachée par les nuages.",
+      "sources": [
+        "https://britastro.org/2014/using-a-blue-filter-to-observe-the-white-clouds-on-mars",
+        "https://old.astroleague.org/files/u220/How_to_use_the_ALPO_Form.pdf"
+      ]
+    },
+    {
+      "id": "ices",
+      "title": "Deux glaces, deux calottes différentes",
+      "summary": "Le dioxyde de carbone saisonnier recouvre des réservoirs de glace d’eau plus durables.",
+      "body": "Les deux pôles échangent du dioxyde de carbone avec l’atmosphère au cours de l’année. En hiver, il se solidifie sur le sol froid. Le retour du Soleil au printemps entraîne la sublimation : le solide devient directement gaz, sans former des cours d’eau de fonte ordinaires.\n\nLa calotte résiduelle estivale exposée au nord est surtout constituée de glace d’eau. Au sud, une couverture résiduelle de glace de dioxyde de carbone subsiste au-dessus de dépôts stratifiés bien plus volumineux et riches en glace d’eau. Givre saisonnier, calotte résiduelle estivale et dépôts géologiques sous-jacents sont distincts ; leurs limites ne sont pas interchangeables.\n\nLes coiffes polaires sont des nuages atmosphériques, pas la calotte solide. Givre au sol et nuages peuvent paraître blancs. Les cartes montrent des terrains historiques et des observations sélectionnées, pas une couverture neigeuse en direct.",
+      "sources": [
+        "https://www.esa.int/ESA_Multimedia/Images/2011/08/Mars_northern_polar_regions",
+        "https://science.nasa.gov/resource/seasonal-processes-omega-sublimation/",
+        "https://science.nasa.gov/photojournal/upper-surface-of-icy-layers-covering-mars-south-polar-region/"
+      ]
+    },
+    {
+      "id": "layers",
+      "title": "Dépôts stratifiés et climat",
+      "summary": "La glace et la poussière enregistrent les variations de dépôt et d’érosion.",
+      "body": "Les plateaux polaires contiennent des couches riches en glace, visibles dans les parois des dépressions et des escarpements. Les différences de poussière et de texture aident à reconstruire les climats anciens. Une couche visible ne représente pas automatiquement une année martienne : dépôt, érosion et interruptions compliquent l’enregistrement.\n\nLes dépressions spiralées et les grands chasmata ouvrent des vues sur ce paysage. Les vents interagissant avec les pentes et la glace contribuent à son évolution. Images orbitales et altimétrie laser révèlent des structures inaccessibles depuis la Terre.\n\nMOLA mesure la hauteur du sol. Le sondage radar explore les interfaces souterraines. Une analyse publiée de MARSIS a estimé les dépôts stratifiés australs à plus de 3.7 km d’épaisseur par endroits, et leur volume de glace à l’équivalent d’environ 11 m d’eau répartis sur Mars. Ce sont des estimations régionales, pas l’épaisseur de la calotte brillante partout.",
+      "sources": [
+        "https://pubs.usgs.gov/sim/3177/sim3177_pamphlet.pdf",
+        "https://science.nasa.gov/photojournal/upper-surface-of-icy-layers-covering-mars-south-polar-region/"
+      ]
+    },
+    {
+      "id": "jets",
+      "title": "Jets printaniers, éventails et araignées",
+      "summary": "Lire la surface polaire australe saisonnière dans les images orbitales.",
+      "body": "Le Soleil revenant sur la glace saisonnière de dioxyde de carbone peut produire du gaz sous la glace. Le gaz s’échappant par des ouvertures peut transporter des matériaux sombres sur le sol brillant. Les vents étalent ces dépôts en éventails ; leur orientation changeante traduit celle du vent, pas un déplacement du socle.\n\nLe terrain aranéiforme est un réseau de chenaux ramifiés surnommés araignées. Le nom décrit une forme, pas un organisme. Ces chenaux et les éventails saisonniers sont liés mais ne sont pas le même objet. Recherchez des observations orbitales répétées du même lieu pour étudier leur développement saisonnier.\n\nLe point d’intérêt des éventails marque le centre de l’observation HiRISE PSP_003180_0945, à 85.4°S, 104.1°E. Acquise le 4 avril 2007 à Ls 210.8°, elle illustre un printemps austral historique. Le repère n’est ni une limite mesurée ni une prévision d’activité actuelle.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/dust-fans-on-the-seasonal-carbon-dioxide-polar-cap/",
+        "https://science.nasa.gov/resource/dry-ice-on-mars/"
+      ]
+    },
+    {
+      "id": "cycle",
+      "title": "Atmosphère et cycle saisonnier",
+      "summary": "Les pôles échangent de la matière avec le reste de Mars.",
+      "body": "La solidification et la sublimation du dioxyde de carbone modifient la masse atmosphérique et contribuent au cycle annuel de pression au sol. La pression varie aussi avec l’altitude, la météo locale et les marées thermiques quotidiennes ; elle ne mesure donc pas directement la surface d’une calotte.\n\nLa vapeur d’eau libérée par la glace boréale exposée participe au transport atmosphérique et à la formation des nuages. Les vents saisonniers déplacent la poussière, affectant l’atmosphère, l’éclat et le chauffage des surfaces glacées. Des épisodes régionaux de poussière peuvent masquer la calotte et compliquer les comparaisons.\n\nLs mesure la position orbitale de Mars : 0° commence le printemps boréal, 90° l’été, 180° l’automne et 270° l’hiver. Au sud, la saison est opposée. L’excentricité rend ces intervalles inégaux en durée ; les tendances saisonnières ne sont pas des prévisions quotidiennes.",
+      "sources": [
+        "https://science.nasa.gov/resource/pressure-cycles-on-mars/",
+        "https://doi.org/10.1007/s11214-024-01092-z"
+      ]
+    },
+    {
+      "id": "radar",
+      "title": "Ce qui reste incertain",
+      "summary": "Les fortes réflexions radar ne prouvent pas l’existence de lacs liquides.",
+      "body": "Certaines réflexions brillantes sous les dépôts australs ont été interprétées comme des saumures liquides. D’autres travaux montrent que des argiles ou d’autres matériaux peuvent produire de forts échos dans des conditions froides. La brillance radar seule n’identifie pas une substance unique. L’interprétation reste ouverte ; l’atlas n’indique pas de lacs souterrains confirmés.\n\nPhotographies de surface, topographie, spectres et radar répondent à des questions différentes. Leur empreinte, résolution spatiale, saison et géométrie diffèrent. Comparez les produits scientifiques originaux avant d’en tirer une conclusion commune. Les observations absentes près du pôle restent indiquées comme manquantes, jamais remplacées par un terrain inventé.",
+      "sources": [
+        "https://www.nasa.gov/missions/mars-reconnaissance-orbiter/clays-not-water-are-likely-source-of-mars-lakes/",
+        "https://mars.asu.edu/data/mola_color/"
+      ]
+    },
+    {
+      "id": "pits",
+      "title": "Fosses de la calotte résiduelle australe",
+      "summary": "L’érosion à petite échelle expose des surfaces plus anciennes.",
+      "body": "La calotte résiduelle australe contient de la glace carbonique stratifiée avec poussière et glace d’eau. Des fosses dans la couche supérieure de glace carbonique s’élargissent et exposent des matériaux plus anciens, probablement de la glace d’eau. Cet aspect est souvent appelé terrain en fromage suisse.\n\nComparez des images orbitales répétées à éclairage et échelle similaires pour étudier le recul des parois. Une seule image oblique ou éclairée autrement peut exagérer les changements apparents. L’érosion et le dépôt locaux ne prouvent pas un réchauffement de tout le climat martien.\n\nCes fosses sont hors de portée de la résolution amateur terrestre. Au télescope, suivez la calotte résiduelle globale et le contraste voisin ; utilisez la galerie pour sa structure géologique détaillée.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/the-changing-ice-cap-of-mars/"
+      ]
+    }
+  ],
+  "language": "fr",
+  "translation_source": "en",
+  "translation_reviewed": "2026-12-24"
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "epochMillis": 1794218399984,
+    "kind": "MAX_PHASE",
+    "solarLongitude": null,
+    "description": "Maximum phase: phase angle 37.9°, 89% illuminated, defect 0.72″"
+  },
+  {
+    "epochMillis": 1795107599968,
+    "kind": "WEST_QUADRATURE",
+    "solarLongitude": null,
+    "description": "Western quadrature (Mars 90° west of the Sun)"
+  },
+  {
+    "epochMillis": 1796185136826,
+    "kind": "SOLAR_LONGITUDE",
+    "solarLongitude": 30.0,
+    "description": "Ls 30°"
+  },
+  {
+    "epochMillis": 1799053686470,
+    "kind": "SOLAR_LONGITUDE",
+    "solarLongitude": 45.0,
+    "description": "Ls 45° — aphelion cloud belt forming"
+  },
+  {
+    "epochMillis": 1799585999951,
+    "kind": "RETROGRADE_START",
+    "solarLongitude": null,
+    "description": "Mars stationary: retrograde motion begins"
+  },
+  {
+    "epochMillis": 1801989924308,
+    "kind": "SOLAR_LONGITUDE",
+    "solarLongitude": 60.0,
+    "description": "Ls 60°"
+  },
+  {
+    "epochMillis": 1803049199938,
+    "kind": "OPPOSITION",
+    "solarLongitude": null,
+    "description": "Opposition of Mars"
+  },
+  {
+    "epochMillis": 1803081599938,
+    "kind": "CLOSEST_APPROACH",
+    "solarLongitude": null,
+    "description": "Closest Earth–Mars approach (0.678 au, 101.4 million km)"
+  },
+  {
+    "epochMillis": 1804164713497,
+    "kind": "APHELION",
+    "solarLongitude": null,
+    "description": "Mars at aphelion (Ls ≈ 71°)"
+  },
+  {
+    "epochMillis": 1806587999925,
+    "kind": "RETROGRADE_END",
+    "solarLongitude": null,
+    "description": "Mars stationary: retrograde motion ends"
+  },
+  {
+    "epochMillis": 1807912605389,
+    "kind": "SOLAR_LONGITUDE",
+    "solarLongitude": 90.0,
+    "description": "Ls 90° — northern summer solstice on Mars"
+  },
+  {
+    "epochMillis": 1811285999908,
+    "kind": "EAST_QUADRATURE",
+    "solarLongitude": null,
+    "description": "Eastern quadrature (Mars 90° east of the Sun)"
+  },
+  {
+    "epochMillis": 1811973599984,
+    "kind": "MAX_PHASE",
+    "solarLongitude": null,
+    "description": "Maximum phase: phase angle 38.4°, 89% illuminated, defect 0.75″"
+  },
+  {
+    "epochMillis": 1813640676907,
+    "kind": "SOLAR_LONGITUDE",
+    "solarLongitude": 120.0,
+    "description": "Ls 120°"
+  }
+]

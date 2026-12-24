@@ -1,0 +1,130 @@
+{
+  "source": "NASA Mars Global Surveyor MOLA colour shaded relief, distributed by ASU",
+  "source_page": "https://mars.asu.edu/data/mola_color/",
+  "license": "US government scientific data; attribution retained. USGS source metadata describes public-domain use.",
+  "projection": "Spherical polar stereographic, 60 degree boundary, east-positive longitudes; north 0E down, south 0E up; 90E right for both.",
+  "processing": "Original 7680px tiles averaged to 960px per 30 degrees (32 pixels per degree); nearest-neighbour sampling into 1200px polar views. No invented data above 88 degrees.",
+  "map_role": "Historical terrain elevation context, not a current ice boundary or navigational map.",
+  "tiles": [
+    {
+      "file": "mola_N60_000.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_000.png",
+      "sha256": "acac59ad1c49f632fc3f0e61b3aee92e91449e82250f76bf4b0aa4f688f05168"
+    },
+    {
+      "file": "mola_N60_030.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_030.png",
+      "sha256": "57ffbcdb5b33f0426e0a1336d06165aae0c32c8a4196cb8cf5257ef25ae43239"
+    },
+    {
+      "file": "mola_N60_060.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_060.png",
+      "sha256": "e67ed17f28d4b5bbc2c1fc9f7cd18e8a8a1aa44c9a05985da138c8f0ba4720ad"
+    },
+    {
+      "file": "mola_N60_090.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_090.png",
+      "sha256": "f30ff64e8b1b3817b7b4afdb051e1798b9e6c0d1f4b4c716056446b0b46ee8b4"
+    },
+    {
+      "file": "mola_N60_120.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_120.png",
+      "sha256": "904f3c0318d91bfc539338f1c3fa74498c107479cc28581ab6d6beee50c2f9c4"
+    },
+    {
+      "file": "mola_N60_150.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_150.png",
+      "sha256": "7c9a472bb717e69354cf9d765c6fe578d7c5fbeecf0e679c8bdeee0a17767c10"
+    },
+    {
+      "file": "mola_N60_180.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_180.png",
+      "sha256": "bb733221b3d119d46e0868397c3a784482026a0c5442ea4774b9ff6df9b383c1"
+    },
+    {
+      "file": "mola_N60_210.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_210.png",
+      "sha256": "3d3b1ee78e5eb867cfe40cbcfd8c336dc4678407b9547170555db794fe5105c0"
+    },
+    {
+      "file": "mola_N60_240.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_240.png",
+      "sha256": "ae5700de6411d0830a5cb446c9b5c7a85034d9b9be3bb821114e7218a0d97e26"
+    },
+    {
+      "file": "mola_N60_270.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_270.png",
+      "sha256": "db15b97a0b37a203c5536b22b25f3f2c006307de36e95c57152906cae6c59ba8"
+    },
+    {
+      "file": "mola_N60_300.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_300.png",
+      "sha256": "dc68ac78a2e1e30e190834616eccaf251b321730edf064809d83ed85ef36f7a9"
+    },
+    {
+      "file": "mola_N60_330.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N60_330.png",
+      "sha256": "be91ba5da5152fbef967572bec1cf43f4930c9563f8452c7d680e6648f255b03"
+    },
+    {
+      "file": "mola_N-90_000.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_000.png",
+      "sha256": "c9aec364fbf6d55dbbf0685175191f84770db5e60d78b7cf1c4f6903457ba189"
+    },
+    {
+      "file": "mola_N-90_030.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_030.png",
+      "sha256": "90ef9727d0d3ac8bbea968ff63682a9caaf0aec2d02ba44c7e5e177cc1c5279b"
+    },
+    {
+      "file": "mola_N-90_060.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_060.png",
+      "sha256": "1b473c38324e1a7759be6f44ce80e32b135b11e845eb9647bd1bcc3a50e5b568"
+    },
+    {
+      "file": "mola_N-90_090.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_090.png",
+      "sha256": "eb6ae123a6e087c8d9b1e774e979b2ea1ef0c5ad6818c6d3adf0b329cf989e05"
+    },
+    {
+      "file": "mola_N-90_120.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_120.png",
+      "sha256": "b7d0842be0ffe51f26853627333c189a5e23a4fa7bdf007cb186e1a004d909a7"
+    },
+    {
+      "file": "mola_N-90_150.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_150.png",
+      "sha256": "536e6f74cfa49eca0f7c8566d5e2aac255be0235caf6c02fb9fff545ac4a191b"
+    },
+    {
+      "file": "mola_N-90_180.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_180.png",
+      "sha256": "a1149252ecae87131b4bce14449f0b638045a1db56bbf8e4daa0335b1bb0ee78"
+    },
+    {
+      "file": "mola_N-90_210.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_210.png",
+      "sha256": "7ab65cc830af2e4750d3cd670661418b5ad010e843bcea35d15cc53d1d6830a6"
+    },
+    {
+      "file": "mola_N-90_240.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_240.png",
+      "sha256": "c9193e7d9eacdaecd46b053b0d610aa588d3551056b83798ac71e24ddc6557e4"
+    },
+    {
+      "file": "mola_N-90_270.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_270.png",
+      "sha256": "b18a4b04e99df49c0ac30642a528d08438c99d966da6035a5f566e3bbe09b3f1"
+    },
+    {
+      "file": "mola_N-90_300.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_300.png",
+      "sha256": "bea399a926a02451993ffcbf68ccc9a07b8eaa279ba51628f43cce2662154298"
+    },
+    {
+      "file": "mola_N-90_330.png",
+      "url": "https://mars.asu.edu/data/mola_color/large/mola_color_N-90_330.png",
+      "sha256": "bd7202dbeedb749e9e3957c36c11fbf06c8e617eeb76becee57ce017700588be"
+    }
+  ]
+}

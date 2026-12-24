@@ -1,0 +1,88 @@
+{
+  "reviewed": "2026-12-24",
+  "chapters": [
+    {
+      "id": "observe",
+      "title": "Lista de comprobación al telescopio",
+      "summary": "Bordes de casquetes, restos brillantes, nubes y polvo: repetir revela cambios.",
+      "body": "Empiece por el casquete brillante: registre su anchura aparente, forma e irregularidades del borde. Compare imágenes con meridianos centrales similares y considere la inclinación cambiante de Marte. Un casquete inclinado en sentido opuesto puede parecer menor sin retroceder físicamente. Una cubierta nubosa brillante puede ocultar la superficie.\n\nDurante el retroceso norte, busque el resto brillante Olympia y la separación oscura tradicionalmente llamada Rima Borealis. En el sur, vigile manchas brillantes separadas, entre ellas Novus Mons, las montañas de Mitchel. Son objetivos difíciles y condicionales, no rasgos garantizados en cualquier telescopio. La mancha brillante histórica de Olympia no es idéntica al campo de dunas cartografiado Olympia Undae.\n\nSiga cambios en terrenos oscuros cercanos, brumas blancas y polvo amarillento. Una serie temporal distingue la escarcha persistente de las nubes móviles. Los canales araneiformes diminutos, dunas individuales, fosas de hielo y estratos expuestos son objetivos para imágenes de sondas, no detalles resolubles al telescopio aficionado.",
+      "sources": [
+        "https://britastro.org/section_information_/mars-section-overview/special-features-for-observation",
+        "https://britastro.org/section_information_/mars-section-overview/section-programme"
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Hacer comparables las observaciones",
+      "summary": "Registre geometría y procesado, no solo una imagen bonita.",
+      "body": "Observe Marte alto sobre el horizonte y con aire estable. Compruebe el diámetro del disco y la inclinación del polo en las herramientas. Una estación favorable no basta: el polo puede mirar en sentido opuesto, estar oscuro o quedar oculto por nubes y polvo.\n\nCompare canales de color o filtros. El azul puede reforzar las nubes blancas; el rojo suele facilitar seguir marcas oscuras a través de bruma. Una mancha brillante en un canal no prueba hielo expuesto. Orientación de cámara, enfoque digital, saturación y sobreexposición pueden crear bordes falsos.\n\nGuarde para cada observación UTC, lugar, instrumento, filtro o cámara, turbulencia, transparencia, diámetro, meridiano central, inclinación polar y longitud solar Ls. Conserve datos sin realce de nitidez. Repita entre noches y años marcianos. Mida el casquete solo con un borde bien definido; registre la incertidumbre y considere no medible un casquete oculto por nubes.",
+      "sources": [
+        "https://britastro.org/2014/using-a-blue-filter-to-observe-the-white-clouds-on-mars",
+        "https://old.astroleague.org/files/u220/How_to_use_the_ALPO_Form.pdf"
+      ]
+    },
+    {
+      "id": "ices",
+      "title": "Dos hielos, dos casquetes distintos",
+      "summary": "El dióxido de carbono estacional cubre depósitos más duraderos de hielo de agua.",
+      "body": "Ambos polos intercambian dióxido de carbono con la atmósfera durante el ciclo anual. En invierno se congela sobre el suelo frío. La luz primaveral provoca sublimación: el sólido pasa directamente a gas en vez de formar corrientes normales de agua de deshielo.\n\nEl casquete residual estival expuesto del norte es principalmente hielo de agua. En el sur subsiste una cubierta residual de hielo de dióxido de carbono sobre depósitos estratificados mucho mayores y ricos en hielo de agua. Escarcha estacional, casquete residual y depósitos geológicos subyacentes son distintos; sus límites no son intercambiables.\n\nLas capuchas polares son nubes atmosféricas, no el propio casquete sólido. Escarcha y nubes pueden parecer blancas. Los mapas muestran terreno histórico y observaciones seleccionadas, no cobertura nival en directo.",
+      "sources": [
+        "https://www.esa.int/ESA_Multimedia/Images/2011/08/Mars_northern_polar_regions",
+        "https://science.nasa.gov/resource/seasonal-processes-omega-sublimation/",
+        "https://science.nasa.gov/photojournal/upper-surface-of-icy-layers-covering-mars-south-polar-region/"
+      ]
+    },
+    {
+      "id": "layers",
+      "title": "Depósitos estratificados y clima",
+      "summary": "Hielo y polvo registran cambios de sedimentación y erosión.",
+      "body": "Las mesetas polares contienen capas apiladas ricas en hielo, expuestas en paredes de depresiones y escarpes. Sus diferencias de polvo y textura ayudan a reconstruir climas pasados. Una capa visible no equivale automáticamente a un año marciano: sedimentación, erosión e interrupciones complican el registro.\n\nLas depresiones espirales y grandes chasmata permiten ver este paisaje. El viento, las pendientes y el hielo contribuyen a su evolución. Imágenes orbitales y altimetría láser revelan estructuras irresolubles desde la Tierra.\n\nMOLA mide la altura superficial. El sondeo radar explora interfaces subterráneas. Un análisis publicado de MARSIS halló depósitos estratificados australes de más de 3.7 km de espesor en lugares y un volumen de hielo equivalente a unos 11 m de agua sobre Marte. Son estimaciones regionales, no el espesor del casquete residual brillante en todas partes.",
+      "sources": [
+        "https://pubs.usgs.gov/sim/3177/sim3177_pamphlet.pdf",
+        "https://science.nasa.gov/photojournal/upper-surface-of-icy-layers-covering-mars-south-polar-region/"
+      ]
+    },
+    {
+      "id": "jets",
+      "title": "Chorros primaverales, abanicos y arañas",
+      "summary": "Interpretar la superficie polar austral estacional en imágenes orbitales.",
+      "body": "La luz que vuelve al hielo estacional de dióxido de carbono puede generar gas debajo. Al escapar por aberturas, el gas transporta material oscuro sobre la superficie brillante. El viento extiende depósitos en abanicos; su orientación cambiante registra cambios de viento, no movimiento del sustrato rocoso.\n\nEl terreno araneiforme es una red de canales ramificados apodados arañas. El nombre describe una forma, no un organismo. Los canales y los abanicos estacionales están relacionados científicamente, pero no son el mismo objeto. Busque coberturas orbitales repetidas del mismo lugar para investigar su evolución.\n\nLa región de abanicos marca el centro de la observación HiRISE PSP_003180_0945, a 85.4°S, 104.1°E. Tomada el 4 de abril de 2007 a Ls 210.8°, es un ejemplo histórico de primavera austral. El punto no es un límite medido ni una predicción de actividad actual.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/dust-fans-on-the-seasonal-carbon-dioxide-polar-cap/",
+        "https://science.nasa.gov/resource/dry-ice-on-mars/"
+      ]
+    },
+    {
+      "id": "cycle",
+      "title": "Atmósfera y ciclo estacional",
+      "summary": "Los polos intercambian materia con el resto de Marte.",
+      "body": "La congelación y sublimación del dióxido de carbono alteran la masa atmosférica y contribuyen al ciclo anual de presión superficial. La presión también cambia con elevación, meteorología local y mareas térmicas diarias, así que no mide directamente el área del casquete.\n\nEl vapor liberado por el hielo norte expuesto participa en el transporte atmosférico y la formación de nubes. Los vientos estacionales mueven polvo, afectando a la atmósfera y al brillo y calentamiento del hielo. Los episodios regionales pueden ocultar el casquete y dificultar comparaciones.\n\nLs mide la posición orbital: 0° inicia primavera boreal, 90° verano, 180° otoño y 270° invierno. El sur tiene la estación opuesta. La excentricidad hace desiguales sus duraciones; las tendencias estacionales no son previsiones diarias.",
+      "sources": [
+        "https://science.nasa.gov/resource/pressure-cycles-on-mars/",
+        "https://doi.org/10.1007/s11214-024-01092-z"
+      ]
+    },
+    {
+      "id": "radar",
+      "title": "Qué sigue siendo incierto",
+      "summary": "Los ecos fuertes de radar no demuestran lagos líquidos.",
+      "body": "Algunas reflexiones brillantes bajo los depósitos australes se han interpretado como salmueras líquidas. Otros trabajos muestran que arcillas u otros materiales reproducen ecos intensos en condiciones frías. El brillo radar no identifica una sustancia única. La interpretación sigue abierta; el atlas no marca lagos subterráneos confirmados.\n\nFotografías, topografía, espectros y radar responden a preguntas distintas. Difieren en cobertura, resolución, estación y geometría. Compare productos científicos originales antes de combinarlos en una afirmación única. La ausencia de observaciones cerca del polo se muestra como datos ausentes, nunca como terreno inventado.",
+      "sources": [
+        "https://www.nasa.gov/missions/mars-reconnaissance-orbiter/clays-not-water-are-likely-source-of-mars-lakes/",
+        "https://mars.asu.edu/data/mola_color/"
+      ]
+    },
+    {
+      "id": "pits",
+      "title": "Fosas del casquete residual sur",
+      "summary": "La erosión a pequeña escala expone superficies antiguas.",
+      "body": "El casquete residual sur contiene hielo seco estratificado con polvo y hielo de agua. Las fosas de la capa superior de hielo seco crecen y exponen material más antiguo debajo, probablemente hielo de agua. El aspecto resultante suele llamarse terreno de queso suizo.\n\nCompare imágenes orbitales repetidas con iluminación y escala similares para estudiar el retroceso de paredes. Una imagen oblicua o iluminada de otro modo puede exagerar cambios aparentes. Erosión y depósito locales no prueban que todo el clima marciano se caliente.\n\nEstas fosas están fuera de la resolución de aficionados terrestres. Al telescopio, vigile el casquete residual global y el contraste circundante; use la galería para su estructura geológica detallada.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/the-changing-ice-cap-of-mars/"
+      ]
+    }
+  ],
+  "language": "es",
+  "translation_source": "en",
+  "translation_reviewed": "2026-12-24"
+}

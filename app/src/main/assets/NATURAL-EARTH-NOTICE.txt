@@ -1,0 +1,3 @@
+Made with Natural Earth. Public-domain land and border data, 1:110m. https://www.naturalearthdata.com/about/terms-of-use/
+Simplified outline distributed by Planetary Events, retrieved 2026-12-24 and reused with permission. Original native renderer; not a precise surveying or boundary-authority map.
+SHA-256 0d70ee74b65ddf3d909bfd53dbc056fc40940aadb134d4e95f2bb36496476dc5

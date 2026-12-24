@@ -1,0 +1,30 @@
+{
+  "source": "Planetary Events published JPL DE421 / IAU 2015 derived season table",
+  "origin": "https://planetary-events.github.io/",
+  "retrieved": "2026-12-24",
+  "permission": "User confirmed reuse permission; docs/REUSE-PERMISSION.md",
+  "fields": [
+    "D",
+    "k",
+    "i",
+    "q",
+    "P",
+    "De",
+    "Ds",
+    "CM",
+    "SSL",
+    "mag",
+    "Ls",
+    "LT",
+    "dist",
+    "r",
+    "ra",
+    "dec"
+  ],
+  "firstEpochMillis": 1790812799984,
+  "lastEpochMillis": 1814392799984,
+  "stepMillis": 7200000,
+  "rows": 3276,
+  "sha256": "c9f54441c91110da759c0b21e64390f902e0c075d66e4a543562a3263b989619",
+  "limitation": "Rounded published table and reference interpolation, not a fresh JPL computation. Independent model retained outside coverage."
+}

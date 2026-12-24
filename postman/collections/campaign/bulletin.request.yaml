@@ -1,0 +1,12 @@
+$kind: http-request
+name: COMEA bulletin and polar-map contract
+method: GET
+url: "https://snowy-limit-3c3cphemu-obs.xavier-meex.workers.dev/comea"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Bulletin succeeds',()=>pm.response.to.have.status(200));
+      const b=pm.response.json();
+      pm.test('Dated bulletin with at most 90 days',()=>{pm.expect(b.ok).to.equal(true);pm.expect(b.t).to.be.a('number');pm.expect(Object.keys(b.days).length).within(1,90)});
+      pm.test('Recognized levels and explicit flags',()=>{for(const [date,d] of Object.entries(b.days)){pm.expect(date).to.match(/^\d{4}-\d{2}-\d{2}$/);pm.expect(['calm','normal','active','high']).to.include(d.l);pm.expect([0,1]).to.include(d.p);pm.expect([0,1]).to.include(d.c)}});
+      pm.test('Aligned polar-map bins and planet positions',()=>{const m=b.map;pm.expect(m.n_theta).within(12,720);pm.expect(m.r_max).above(m.r_min);for(const d of Object.values(m.days)){pm.expect(d.cells.length%m.n_theta).to.equal(0);pm.expect(d.cells).to.match(/^[0-3]+$/);pm.expect(d.earth.length).to.equal(2);pm.expect(d.mars.length).to.equal(2)}});

@@ -1,0 +1,4 @@
+<resources>
+    <string name="startup_internet_sign_in">Inicia sesión en Wi-Fi para actualizar los datos en línea.</string>
+    <string name="startup_internet_offline">Sin conexión a Internet. Conéctate para actualizar los datos en línea.</string>
+</resources>

@@ -1,0 +1,149 @@
+{
+  "updated": "2026-12-24",
+  "chapters": [
+    {
+      "id": "planet",
+      "title": "01 · Mars en bref",
+      "summary": "Taille, gravité, orbite et origine du surnom de planète rouge.",
+      "body": "Mars est une planète rocheuse dont le rayon moyen est d’environ 3390 km, la gravité de surface d’environ 3.71 m/s² et la distance moyenne au Soleil de 1.52 ua. Son atmosphère ténue, son froid et ses surfaces minérales exposées la distinguent fortement de la Terre, malgré des reliefs familiers. Les poussières contenant du fer contribuent à sa teinte rougeâtre.\n\nUne année dure environ 687 jours terrestres, soit 668.6 jours solaires moyens sur Mars. L’inclinaison de l’axe est d’environ 25°, ce qui produit des saisons opposées dans les deux hémisphères. La distance à la Terre varie continuellement ; aucune distance Terre–Mars unique ne convient à la planification. Utilisez la géométrie calculée par l’application pour la date choisie.\n\nLes valeurs décrivant toute une planète sont des moyennes. L’altitude, la saison, l’heure, la poussière et le relief local peuvent produire des conditions très différentes en un lieu donné.",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/"
+      ]
+    },
+    {
+      "id": "time",
+      "title": "02 · Sols, horloges et saisons",
+      "summary": "Mars Sol Date, MTC, heure solaire locale et décompte des sols des missions.",
+      "body": "Un sol moyen dure 88775.244 secondes, soit environ 24 h 39 min 35 s. La rotation sidérale est plus courte, car Mars avance aussi sur son orbite. Mars Sol Date (MSD) est un décompte continu de jours solaires moyens ; sa partie fractionnaire donne le temps martien coordonné (MTC), aussi appelé Airy Mean Time dans Mars24. La carte d’accueil indique également ce décompte planétaire, qui n’est pas l’âge d’une mission de rover.\n\nMTC = 24 × partie fractionnaire(MSD). L’heure solaire moyenne locale ajoute la longitude est / 15 heures. L’heure solaire vraie locale inclut aussi l’équation du temps. Le Sol 0 ou Sol 1 d’une mission relève d’une convention distincte liée à son atterrissage et à son horloge opérationnelle. Les sols de Perseverance et de Curiosity ne sont donc pas interchangeables.\n\nLa longitude solaire Ls mesure la saison orbitale : 0° correspond au printemps boréal, 90° à l’été boréal, 180° à l’automne boréal et 270° à l’hiver boréal. Les saisons australes sont opposées. Le calcul temporel utilise TT et l’historique inclus des secondes intercalaires ; au-delà de l’expiration de cette table, il conserve son dernier décalage connu et devient approximatif.\n\nL’affichage année/sol de l’accueil utilise la numérotation scientifique des années martiennes : l’année martienne 1 a commencé à l’équinoxe de printemps boréal de 1955. L’année martienne 39 a commencé le 30 septembre 2026 à 08:16:26 UTC selon la table NASA PDS ODE. L’application appelle Sol 1 le premier sol écoulé depuis cet équinoxe. L’année dure environ 668.6 sols ; le dernier sol numéroté est donc partiel. Le décompte continu MSD ne repart pas à zéro au nouvel an et apparaît séparément. Les sols des rovers utilisent leurs propres dates d’atterrissage comme origine.",
+      "sources": [
+        "https://www.giss.nasa.gov/tools/mars24/help/algorithm.html",
+        "https://ode.rsl.wustl.edu/mars/pagehelp/Content/Web_Interface/Data_Products_Search_Tab/Search_Page.htm"
+      ]
+    },
+    {
+      "id": "geology",
+      "title": "03 · Paysages et histoire géologique",
+      "summary": "Volcans, canyons, bassins d’impact, sédiments et âges relatifs.",
+      "body": "Mars conserve des traces superposées d’impacts, de volcanisme, d’érosion et de dépôts. Les hautes terres australes sont généralement plus anciennes et plus cratérisées que les basses terres boréales. Tharsis abrite d’immenses édifices volcaniques ; Olympus Mons est un volcan bouclier. Valles Marineris est un vaste système de canyons tectoniques, ensuite modifié par des glissements de terrain et d’autres processus.\n\nLes géologues comparent les populations de cratères, la stratification et les relations de recoupement pour établir des âges relatifs. Les grandes périodes noachienne, hespérienne et amazonienne constituent des cadres utiles, mais leurs limites datées dépendent des modèles chronologiques. Une surface cratérisée n’a pas forcément un âge uniforme : lave, sédiments ou érosion peuvent renouveler une partie des traces visibles.\n\nDépôts stratifiés, deltas et réseaux de vallées témoignent du transport de matériaux et des environnements anciens. Une marque d’albédo sombre au télescope n’est ni une carte de végétation ni une mesure directe d’altitude. Son contraste apparent peut varier avec les poussières atmosphériques, leur déplacement au sol et l’éclairage.",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/",
+        "https://science.nasa.gov/mission/msl-curiosity/science/"
+      ]
+    },
+    {
+      "id": "water",
+      "title": "04 · Eau, glace et environnements passés",
+      "summary": "Traces de rivières et de lacs ; glaces actuelles et incertitudes.",
+      "body": "Anciens chenaux, deltas, sédiments lacustres et minéraux altérés par l’eau montrent que celle-ci a largement façonné Mars. Les lieux témoignent de durées, de compositions chimiques et d’épisodes humides différents ; ils ne prouvent pas que toute la planète ait été continuellement chaude et couverte d’océans.\n\nLa glace d’eau existe dans les dépôts polaires et sous certaines parties de la surface. Les calottes saisonnières brillantes contiennent aussi du givre de dioxyde de carbone : leur recul ne mesure donc pas directement la perte du réservoir permanent d’eau. Radar, mesures neutroniques, glace exposée et observations des atterrisseurs fournissent des indices complémentaires.\n\nAux faibles pression et température actuelles, l’eau liquide exposée se maintient difficilement longtemps. Les sels abaissent le point de congélation, mais des traces sombres ou des échos radar inhabituels ne prouvent pas à eux seuls la présence actuelle d’eau liquide. Il faut confronter ces interprétations aux écoulements secs, aux propriétés minérales et à la géométrie des mesures. L’habitabilité signifie que les conditions pourraient permettre la vie ; elle ne prouve pas que la vie ait existé.",
+      "sources": [
+        "https://science.nasa.gov/mission/mars-phoenix/",
+        "https://science.nasa.gov/mission/msl-curiosity/science/"
+      ]
+    },
+    {
+      "id": "atmosphere",
+      "title": "05 · Atmosphère et météo",
+      "summary": "Dioxyde de carbone, pression, nuages, vents et poussière.",
+      "body": "L’atmosphère est dominée par le dioxyde de carbone ; l’azote et l’argon sont des constituants minoritaires importants. La pression moyenne de surface ne représente qu’une petite fraction de celle de la Terre et varie avec l’altitude ainsi qu’avec les échanges saisonniers de dioxyde de carbone entre l’atmosphère et les calottes. Mars possède une météorologie malgré sa faible masse atmosphérique.\n\nOn y trouve des nuages de glace d’eau ou de dioxyde de carbone, du brouillard, des tourbillons de poussière et des tempêtes de poussière locales ou régionales. La poussière absorbe et diffuse la lumière solaire et modifie le chauffage atmosphérique, la visibilité et l’énergie reçue au sol. Certaines tempêtes régionales deviennent planétaires, mais pas chaque année martienne.\n\nLa météo affichée dans MarsEvents à côté de votre site terrestre concerne la Terre, pas Mars. Elle aide à évaluer nuages et vent entre votre télescope et le ciel. Le guide saisonnier martien décrit des tendances climatiques, jamais la prévision d’une tempête de poussière ou d’une aurore particulière.",
+      "sources": [
+        "https://doi.org/10.1007/s11214-024-01092-z"
+      ]
+    },
+    {
+      "id": "seasons",
+      "title": "06 · Ce qu’apporte chaque saison",
+      "summary": "Calottes polaires, nuages d’aphélie et saison poussiéreuse du périhélie.",
+      "body": "L’excentricité de l’orbite rend les quatre quadrants de Ls inégaux en durée. Le printemps boréal / automne austral dure environ 194 sols ; l’été boréal / hiver austral, 178 ; l’automne boréal / printemps austral, 142 ; l’hiver boréal / été austral, 154. Ces valeurs arrondies ne totalisent pas exactement une année martienne.\n\nLe printemps et l’été boréaux incluent la partie plus froide de l’orbite autour de l’aphélie. Une large ceinture de nuages de glace d’eau aux basses latitudes est souvent visible. Au printemps et en été australs, Mars passe près du périhélie, plus chaud, et l’activité régionale de poussière est généralement plus intense. Les tempêtes globales restent irrégulières.\n\nLe givre polaire recule pendant le printemps et l’été éclairés et s’accumule en automne et en hiver. Les nuages de la nuit polaire peuvent masquer le sol. La taille apparente d’une calotte dépend de l’éclairage, de la poussière, de la résolution du télescope et de l’hémisphère incliné vers la Terre. La page Saisons présente les deux hémisphères, le Ls actuel et les attentes d’observation.",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/",
+        "https://doi.org/10.1007/s11214-024-01092-z"
+      ]
+    },
+    {
+      "id": "interior",
+      "title": "07 · Intérieur, séismes martiens et évolution",
+      "summary": "Croûte, manteau, noyau et connaissances en évolution.",
+      "body": "Les ondes sismiques et le suivi précis d’un atterrisseur contraignent des structures invisibles directement. InSight a enregistré des séismes martiens et des impacts, révélant une croûte stratifiée, un manteau et un noyau métallique. Les temps d’arrivée, amplitudes et trajets des ondes doivent être interprétés par des modèles physiques ; ce ne sont pas des photographies de l’intérieur.\n\nUne étude de suivi radio de 2023 soutenait un noyau liquide et défavorisait une graine solide dans son modèle. Une analyse sismique de 2025 a rapporté des indices d’une région interne solide d’environ 600 km de rayon. Cela montre pourquoi un schéma intérieur unique et définitif peut être trompeur : les hypothèses des modèles et les observations supplémentaires peuvent modifier l’interprétation.\n\nMars ne présente pas le système global actuel de tectonique des plaques terrestre, mais failles, impacts, contraction thermique et contraintes régionales peuvent produire une activité sismique. La disparition de l’ancienne dynamo et l’évolution thermique de la planète restent des sujets de recherche actifs.",
+      "sources": [
+        "https://www.nature.com/articles/s41586-023-06150-0",
+        "https://www.nature.com/articles/s41586-025-09361-9",
+        "https://science.nasa.gov/mission/insight/science/"
+      ]
+    },
+    {
+      "id": "magnetism",
+      "title": "08 · Magnétisme et aurores",
+      "summary": "Champs crustaux rémanents, interaction avec le vent solaire et géométrie de recherche.",
+      "body": "Mars ne possède pas actuellement de champ magnétique dipolaire global comparable à celui de la Terre. Certaines parties de sa croûte ancienne conservent une forte aimantation. Le vent solaire interagit avec l’atmosphère et l’ionosphère ; les champs crustaux locaux modifient cette interaction. MAVEN a observé plusieurs phénomènes auroraux, dont des émissions ultraviolettes et des aurores à protons.\n\nLa carte magnétique de l’application est un produit historique NASA Mars Global Surveyor : un gradient filtré du champ radial à l’altitude orbitale nominale, pas une mesure du champ de surface actuel. La région de référence autorisée de 522 cellules définit une zone de recherche aurorale. Les pourcentages face à la Terre et côté nuit décrivent uniquement la géométrie.\n\nLes repères orange à 90 km et verts à 140–160 km illustrent des bandes d’altitude le long du limbe nocturne. Augmenter l’exagération visuelle les rend plus lisibles sans changer leur altitude physique. Ni une région visible, ni un bulletin de vent solaire, ni une bande dessinée ne garantissent une émission détectable au télescope amateur.",
+      "sources": [
+        "https://science.nasa.gov/resource/ten-years-at-mars-with-nasas-maven-mission/",
+        "https://doi.org/10.1073/pnas.0507469102"
+      ]
+    },
+    {
+      "id": "escape",
+      "title": "09 · Échappement atmosphérique et histoire climatique",
+      "summary": "Comment lumière solaire, particules et chimie érodent une atmosphère.",
+      "body": "La haute atmosphère martienne subit le rayonnement ultraviolet solaire et le vent solaire. L’échappement ionique, la pulvérisation et d’autres mécanismes éliminent de la matière atmosphérique. Les mesures de MAVEN relient ces processus actuels à l’évolution à long terme d’une planète dont la surface a connu des environnements plus humides.\n\nLes taux d’échappement répondent aux conditions solaires et peuvent augmenter lors des tempêtes. La mince atmosphère actuelle ne révèle pas à elle seule une histoire unique : perte vers l’espace, stockage dans les minéraux, réservoirs polaires, réapprovisionnement volcanique et évolution du Soleil contribuent tous.\n\nLe bulletin de campagne de l’application aide à planifier. La propagation d’une observation solaire vers Mars exige des hypothèses sur les délais, la vitesse du vent et la géométrie héliosphérique. Une corrélation ou une arrivée estimée n’est pas un événement confirmé sur Mars et ne prouve pas qu’une aurore ait été observée.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasas-maven-reveals-most-of-mars-atmosphere-was-lost-to-space/",
+        "https://science.nasa.gov/svs/is-this-how-mars-lost-its-atmosphere/"
+      ]
+    },
+    {
+      "id": "life",
+      "title": "10 · Habitabilité et recherche de vie",
+      "summary": "Molécules organiques, biosignatures possibles et autres explications.",
+      "body": "Aucune découverte confirmée de vie martienne n’est établie. Les molécules organiques peuvent résulter d’une chimie biologique ou non biologique et être apportées par des météorites. Leur découverte est scientifiquement précieuse, mais ne démontre pas à elle seule une activité biologique.\n\nLa NASA a signalé une biosignature potentielle associée à la roche Cheyava Falls étudiée par Perseverance. Le terme potentielle est essentiel : associations minérales et motifs chimiques doivent être évalués face aux explications non biologiques, à la contamination, au contexte géologique et aux limites des instruments disponibles.\n\nLa question du méthane reste également ouverte. Certains instruments ont rapporté des détections épisodiques ou localisées, tandis qu’ExoMars Trace Gas Orbiter a fixé des limites supérieures strictes dans l’atmosphère qu’il échantillonne. Il faut concilier lieux, moments et méthodes différents. Une non-détection ne prouve pas la stérilité de tous les milieux souterrains ; une détection n’identifie pas une origine biologique.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-says-mars-rover-discovered-potential-biosignature-last-year/",
+        "https://www.esa.int/media/ten-things-you-did-not-know-about-mars-7-methane"
+      ]
+    },
+    {
+      "id": "moons",
+      "title": "11 · Phobos et Déimos",
+      "summary": "Orbites, éblouissement, élongations, occultations et estimations d’ombre.",
+      "body": "Phobos orbite beaucoup plus près de Mars que Déimos et tourne rapidement autour de la planète. Tous deux sont de petits corps irréguliers profondément remaniés. Leur origine reste débattue ; capture et formation à partir de matériaux d’impact ont des implications différentes, à tester par des indices géologiques et de composition.\n\nPour planifier une observation au télescope, la séparation angulaire avec Mars brillante est souvent plus utile que la distance orbitale en kilomètres. L’élongation maximale est un maximum local de séparation projetée, pas une garantie de visibilité. Éclat de Mars, turbulence, ouverture du télescope, exposition et luminosité du satellite comptent tous.\n\nMarsEvents utilise les vecteurs JPL mar099 inclus dans leur période de couverture indiquée. Le schéma orbital emploie un repère observateur fixe à titre illustratif. Les points cachés et l’ombre cylindrique simplifiée ne sont pas des prédictions précises de contacts. Les exports conservent UTC, directions et sources ; consultez les limites mesurées des tests avant d’assimiler les chiffres d’un horaire à sa précision.",
+      "sources": [
+        "https://science.nasa.gov/mars/moons/",
+        "https://ssd.jpl.nasa.gov/horizons/"
+      ]
+    },
+    {
+      "id": "observing",
+      "title": "12 · Observer Mars depuis la Terre",
+      "summary": "Opposition, turbulence, orientation, filtres et interprétation prudente.",
+      "body": "À l’opposition, Mars se trouve à peu près à l’opposé du Soleil dans le ciel terrestre. Cela offre généralement de longues possibilités d’observation, mais l’opposition, la distance minimale et le diamètre angulaire maximal ne coïncident pas nécessairement. L’excentricité de l’orbite rend les apparitions différentes.\n\nObservez Mars suffisamment haute pour réduire le trajet dans l’atmosphère terrestre, tout en vérifiant les obstacles locaux, l’obscurité et la météo prévue. La turbulence atmosphérique n’est pas la nébulosité. Le vent d’un modèle à un niveau de pression apporte du contexte, pas une mesure directe de qualité d’image.\n\nLes commandes de miroir et de rotation concernent l’image affichée. Les cartes orientées nord en haut et les méridiens centraux positifs vers l’ouest peuvent sinon paraître inversés dans l’oculaire. La dispersion atmosphérique sépare les couleurs vers le zénith ; l’estimation en air standard ne remplace pas l’étalonnage d’un correcteur de dispersion. Ne pointez jamais un télescope près du Soleil sans procédures et équipements spécialisés appropriés.",
+      "sources": [
+        "https://science.nasa.gov/mars/",
+        "https://doi.org/10.1088/0026-1394/2/2/002"
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "13 · Calculs et validation dans MarsEvents",
+      "summary": "Interpolation des références, horizons, créneaux échantillonnés et incertitude.",
+      "body": "Dans la couverture de la saison de référence 2026–2027 incluse, la géométrie du disque utilise la table autorisée JPL DE421/UAI 2015 à pas de deux heures, avec interpolation bornée. En dehors, l’application identifie son modèle indépendant Astronomy Engine/Mars24. La géométrie géocentrique du disque et la hauteur topocentrique sur votre site sont des grandeurs différentes.\n\nLes créneaux d’observation sont délimités par des échantillons de cinq minutes et des seuils de hauteur et d’obscurité. Les intervalles régionaux fusionnent les petits écarts suivant les règles de référence. Un début ou une fin affichés ne sont donc pas des contacts physiques mesurés précisément. UTC approche UT1 dans la limite indiquée du modèle temporel ; les secondes intercalaires futures sont inconnues à l’avance.\n\nLes centres de planification de surface reprennent les repères approximatifs de référence, en conservant séparément les coordonnées USGS/UAI dans les exports. Un repère n’est pas une position d’atterrissage relevée. Les téléchargements des sources et licences précisent la provenance des méthodes et la portée de la validation. Les états inconnus, périmés et hors couverture sont conservés sans être remplacés par des valeurs inventées.",
+      "sources": [
+        "https://planetary-events.github.io/",
+        "https://github.com/cosinekitty/astronomy",
+        "https://planetarynames.wr.usgs.gov/"
+      ]
+    },
+    {
+      "id": "missions",
+      "title": "14 · Atterrisseurs, rovers et positions des missions",
+      "summary": "Points d’atterrissage, trajets et dernières positions publiées.",
+      "body": "Un point d’atterrissage reste fixe ; un rover ou un hélicoptère peut s’en éloigner fortement. La page Atterrissages distingue coordonnées initiales, dernières zones de repos connues et derniers relevés publiés par la NASA. Les coordonnées sont en degrés nord et est ; une longitude est négative se situe à l’ouest du méridien origine.\n\nUn point de parcours est une localisation publiée, pas un flux GPS en direct. Son sol de mission indique l’époque des données. La date de récupération indique seulement quand l’application a téléchargé le fichier, pas quand le véhicule occupait ce point. De petites différences peuvent provenir d’un recalage cartographique ou d’un changement de référentiel.\n\nLes atterrisseurs immobiles hors service restent à leur site, sauf indication contraire. Pour les missions perdues, l’application n’invente pas de position exacte. Consultez les sources et cartes NASA à haute résolution pour les trajets, le terrain et les positions révisées. Aucun humain n’a atterri sur Mars.",
+      "sources": [
+        "https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/how-we-land-on-mars/",
+        "https://science.nasa.gov/mission/mars-2020-perseverance/location-map/",
+        "https://science.nasa.gov/mission/msl-curiosity/location-map/"
+      ]
+    }
+  ],
+  "language": "fr",
+  "translation_source": "en",
+  "translation_reviewed": "2026-12-24"
+}

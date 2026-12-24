@@ -1,0 +1,3 @@
+$kind: collection
+name: MarsEvents weather provider checks
+description: Public Greenwich test location; no user coordinates. Open-Meteo provider contract, not an API owned by MarsEvents.

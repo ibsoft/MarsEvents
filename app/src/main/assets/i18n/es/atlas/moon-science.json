@@ -1,0 +1,67 @@
+{
+  "reviewed": "2026-12-24",
+  "chapters": [
+    {
+      "id": "phobos",
+      "title": "Fobos · el satélite interior",
+      "summary": "Un mundo irregular y castigado, dominado por el cráter Stickney.",
+      "body": "Fobos mide aproximadamente 27 × 22 × 18 km. Stickney, de unos 9 km, domina un lado. Cráteres, surcos y material suelto muestran una larga historia de impactos. Su oscuridad no establece por sí sola una composición concreta ni un origen asteroidal.\n\nNo posee atmósfera importante. El material fino se calienta y enfría deprisa, causando grandes diferencias térmicas entre día y noche. Las imágenes muestran rocas y pendientes a escala de sondas, no objetivos para telescopios terrestres.\n\nLa evolución de marea acerca Fobos a Marte. La NASA describe un descenso de unos 1.8 m por siglo; una futura fragmentación en anillo o impacto ocurriría en decenas de millones de años. Son resultados de modelos, no una predicción de colisión fechada. Asaph Hall descubrió Fobos en 1877; su nombre alude al miedo.",
+      "sources": [
+        "https://science.nasa.gov/mars/moons/phobos/"
+      ]
+    },
+    {
+      "id": "deimos",
+      "title": "Deimos · el satélite exterior",
+      "summary": "Un satélite menor, relativamente liso y polvoriento.",
+      "body": "Deimos mide aproximadamente 15 × 12 × 11 km. Sigue siendo irregular y craterizado, pero los escombros rellenan depresiones y suavizan su aspecto frente a Fobos. La baja gravedad permite escapar a los materiales de impacto; algunos pueden permanecer en órbita de Marte y depositarse después.\n\nSu superficie es oscura y cubierta de regolito. Las semejanzas con materiales asteroidales oscuros son pistas, no una prueba definitiva del origen. Sus mayores cráteres solo tienen unos pocos kilómetros. Las sondas muestran una textura que las imágenes terrestres de aficionados no resuelven.\n\nAsaph Hall descubrió Deimos en 1877. Su nombre se asocia al terror. Viaja más lejos de Marte que Fobos y tarda algo más de un día terrestre en completar una órbita.",
+      "sources": [
+        "https://science.nasa.gov/mars/moons/deimos/"
+      ]
+    },
+    {
+      "id": "orbits",
+      "title": "Órbitas, rotación y perspectiva",
+      "summary": "Separe los valores orbitales descriptivos de las efemérides precisas.",
+      "body": "Fobos tiene un semieje mayor orbital medio de unos 9375 km desde el centro de Marte y un período de unas 7.65 horas. Deimos orbita a unos 23457 km con un período de unas 30.3 horas. La distancia al centro no es altura sobre la superficie. Ambos siguen trayectorias casi circulares y ecuatoriales, manteniendo aproximadamente la misma cara hacia Marte.\n\nFobos gira alrededor de Marte más deprisa que la rotación planetaria, por lo que su movimiento aparente en el cielo marciano difiere del de Deimos. Desde la Tierra la separación proyectada cambia continuamente; la máxima elongación ayuda a buscar un satélite débil junto al brillante Marte.\n\nEl planificador usa las efemérides JPL documentadas en las fechas admitidas. Las cifras redondeadas de este capítulo son descriptivas y educativas, no deben utilizarse para calcular posiciones u horas precisas.",
+      "sources": [
+        "https://ssd.jpl.nasa.gov/sats/elem/",
+        "https://science.nasa.gov/mars/moons/"
+      ]
+    },
+    {
+      "id": "origin",
+      "title": "Orígenes y exploración",
+      "summary": "Se investigan modelos de captura y formación a partir de escombros.",
+      "body": "Dos grandes ideas son la captura de material asteroidal y la formación a partir de escombros generados alrededor de Marte, incluso por un gran impacto. Espectros, densidades y propiedades orbitales aportan restricciones diferentes. Una fotografía en color no resuelve la cuestión.\n\nEl programa Martian Moons eXploration de JAXA está diseñado para estudiar Fobos mediante teledetección, investigación superficial y muestras retornadas, y observar Deimos. Las muestras permiten estudiar composición e historia de formación de formas imposibles solo con imágenes. Este capítulo describe objetivos científicos, no afirma que las muestras hayan regresado; consulte la fuente de la misión para conocer sus hitos actuales.\n\nEl material expulsado de Marte también puede alcanzar sus satélites. Esto los hace relevantes para todo el sistema marciano, pero complica interpretar una pequeña muestra de superficie.",
+      "sources": [
+        "https://www.mmx.jaxa.jp/science/",
+        "https://www.isas.jaxa.jp/en/missions/spacecraft/current/mmx.html",
+        "https://planetb.sci.isas.jaxa.jp/aqua/pages/research.html"
+      ]
+    },
+    {
+      "id": "moon-observing",
+      "title": "Observar los satélites",
+      "summary": "Espere puntos débiles junto a un planeta deslumbrante, no paisajes resueltos.",
+      "body": "Use el planificador para elegir una fecha admitida y una hora con separación proyectada útil. Importan la transparencia, la estabilidad atmosférica y controlar el resplandor. Una posición prevista no garantiza detección; instrumento, brillo del cielo y exposición afectan al resultado.\n\nUse series de imágenes y compare los candidatos con el movimiento previsto. Reflejos, difracción y estrellas de fondo pueden imitar un satélite en una sola toma. Conserve hora, orientación y escala. Evite falsas detecciones causadas por Marte saturado o un procesado agresivo.\n\nVehículos en Marte han registrado los satélites cruzando el Sol. Esas observaciones son desde la superficie marciana, no tránsitos solares visibles desde la Tierra. Las fotografías de la galería son también vistas de sondas; no cabe esperar esos detalles en un telescopio aficionado.",
+      "sources": [
+        "https://ssd.jpl.nasa.gov/sats/orbits.html",
+        "https://science.nasa.gov/photojournal/martian-eclipses-deimos-and-phobos/"
+      ]
+    },
+    {
+      "id": "grooves",
+      "title": "Surcos, regolito y estructura interna",
+      "summary": "Fobos es un laboratorio de geología de cuerpos pequeños.",
+      "body": "Fobos muestra largos surcos y cadenas de depresiones. Las explicaciones propuestas incluyen esfuerzos de marea y material que se mueve o impacta sobre la superficie. La morfología se observa; su interpretación no está resuelta de forma única.\n\nLos modelos de fractura de marea estudian la respuesta del interior y una capa externa más cohesiva a Marte. Otras interpretaciones destacan escombros de impactos. Las familias de surcos pueden tener historias distintas; su presencia no debe presentarse como una cuenta atrás precisa hacia la fragmentación.\n\nEl ángulo de fase cambia la visibilidad del relieve suave. Una mancha brillante puede deberse a iluminación o textura, además de composición. Combine imágenes con gravedad, espectros y observaciones térmicas para restringir la porosidad interna y las propiedades del regolito.",
+      "sources": [
+        "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Mars_Express_tracks_the_phases_of_Phobos",
+        "https://www.nasa.gov/solar-system/mars-moon-phobos-is-slowly-falling-apart/"
+      ]
+    }
+  ],
+  "language": "es",
+  "translation_source": "en",
+  "translation_reviewed": "2026-12-24"
+}

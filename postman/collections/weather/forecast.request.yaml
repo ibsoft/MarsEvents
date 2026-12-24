@@ -1,0 +1,22 @@
+$kind: http-request
+name: Public Greenwich forecast contract
+method: GET
+url: "https://api.open-meteo.com/v1/forecast?latitude=51.48&longitude=0.00&hourly=temperature_2m%2Cdew_point_2m%2Ccloud_cover%2Cwind_gusts_10m%2Crelative_humidity_2m%2Cprecipitation_probability%2Cprecipitation%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_speed_250hPa%2Cwind_direction_250hPa%2Cgeopotential_height_250hPa%2Cwind_speed_300hPa%2Cwind_direction_300hPa%2Cgeopotential_height_300hPa%2Cwind_speed_500hPa%2Cwind_direction_500hPa%2Cgeopotential_height_500hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa&timezone=GMT&timeformat=unixtime&wind_speed_unit=ms&forecast_days=16&models=best_match"
+queryParams:
+  latitude: "51.48"
+  longitude: "0.00"
+  hourly: "temperature_2m,dew_point_2m,cloud_cover,wind_gusts_10m,relative_humidity_2m,precipitation_probability,precipitation,cloud_cover_low,cloud_cover_mid,cloud_cover_high,wind_speed_10m,wind_direction_10m,wind_speed_250hPa,wind_direction_250hPa,geopotential_height_250hPa,wind_speed_300hPa,wind_direction_300hPa,geopotential_height_300hPa,wind_speed_500hPa,wind_direction_500hPa,geopotential_height_500hPa,wind_speed_700hPa,wind_direction_700hPa,geopotential_height_700hPa,wind_speed_850hPa,wind_direction_850hPa,geopotential_height_850hPa"
+  timezone: "GMT"
+  timeformat: "unixtime"
+  wind_speed_unit: "ms"
+  forecast_days: "16"
+  models: "best_match"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Forecast succeeds', () => pm.response.to.have.status(200));
+      const j = pm.response.json();
+      pm.test('UTC Unix-hour time axis', () => { pm.expect(j.utc_offset_seconds).to.equal(0); pm.expect(j.hourly_units.time).to.equal('unixtime'); pm.expect(j.hourly.time.length).to.be.at.least(24); });
+      pm.test('Cloud and jet-stream arrays match time axis', () => { for (const key of ['dew_point_2m','cloud_cover','wind_gusts_10m','cloud_cover_low','cloud_cover_mid','cloud_cover_high','wind_speed_250hPa','geopotential_height_250hPa']) pm.expect(j.hourly[key].length).to.equal(j.hourly.time.length); });
+      pm.test('Explicit physical units', () => { pm.expect(j.hourly_units.temperature_2m).to.equal('°C'); pm.expect(j.hourly_units.wind_speed_10m).to.equal('m/s'); pm.expect(j.hourly_units.cloud_cover_low).to.equal('%'); });
+examples: ./.resources/forecast.resources/examples/

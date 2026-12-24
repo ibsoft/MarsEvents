@@ -1,0 +1,4 @@
+<resources>
+    <string name="startup_internet_sign_in">Wi-Fi sign-in needed. Connect to refresh online data.</string>
+    <string name="startup_internet_offline">No internet connection. Connect to refresh online data.</string>
+</resources>

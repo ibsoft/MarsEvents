@@ -1,0 +1,147 @@
+[
+  {
+    "id": "astronomy-engine-2.1.19",
+    "provider": "Don Cross and contributors",
+    "origin": "https://github.com/cosinekitty/astronomy",
+    "version": "2.1.19",
+    "commit": "61dc07020aaa6885d2c7f688a4d82beaf6edb9ef",
+    "sha256": "b698f7564fdbd6db78fa5777778c2538b377c1506470dfaa5669c57399c81c9a",
+    "license": "MIT",
+    "licenseFile": "core/ASTRONOMY-LICENSE.txt",
+    "retrieved": "2026-12-23",
+    "scope": "Offline Mars/Sun/Moon ephemeris and Mars pole/rotation",
+    "inputRange": "2000-01-01 inclusive to 2051-01-01 exclusive (engineering boundary)",
+    "validation": "8 independent topocentric Sun/Mars cases; 4 geocentric Mars disk cases. Experimental elsewhere. UTC\u2248UT1 and model delta-T."
+  },
+  {
+    "id": "horizons-reference",
+    "provider": "NASA/JPL Solar System Dynamics",
+    "origin": "https://ssd.jpl.nasa.gov/horizons/",
+    "scope": "Development-only numerical benchmark outputs",
+    "license": "Attributed numeric scientific results; raw results include provenance and ephemeris settings",
+    "retrieved": "2026-12-23",
+    "validation": "See docs/benchmarks and tests. Not bundled as production seasonal predictions."
+  },
+  {
+    "id": "mars-map-sss-2k",
+    "provider": "Solar System Scope / INOVE",
+    "origin": "https://www.solarsystemscope.com/textures/download/2k_mars.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourcePage": "https://www.solarsystemscope.com/textures/",
+    "retrieved": "2026-12-23",
+    "sha256": "2d187f3e77a98eaa8cea5f4cc722f633c122ef170b9e94ace6b5fb6cbc3f8e01",
+    "scope": "Illustrative equirectangular Mars map; not scientific feature boundaries or live imagery",
+    "limitations": "Publisher adjusts color and warns the texture collection may include filled unmapped gaps. Surface details do not establish predicted cloud/aurora or positional accuracy. Original file unmodified; projected and shaded by app."
+  },
+  {
+    "id": "mars24-equations",
+    "provider": "NASA GISS / Allison and McEwen",
+    "origin": "https://www.giss.nasa.gov/tools/mars24/help/algorithm.html",
+    "retrieved": "2026-12-23",
+    "scope": "Independent implementation of published seasonal equations; two worked examples validated"
+  },
+  {
+    "id": "usgs-feature-centres",
+    "provider": "USGS / IAU Gazetteer",
+    "origin": "https://planetarynames.wr.usgs.gov/",
+    "records": [
+      5795,
+      4453,
+      6288,
+      1779,
+      3663,
+      2429,
+      5947,
+      5624,
+      5568,
+      6259,
+      3688,
+      3669,
+      369
+    ],
+    "retrieved": "2026-12-23",
+    "license": "USGS-produced factual data, US public domain; attribution retained",
+    "licenseUrl": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+    "scope": "Approximate planetocentric feature centres; MDIM 2.1 for topographic features"
+  },
+  {
+    "id": "open-meteo",
+    "provider": "Open-Meteo",
+    "origin": "https://open-meteo.com/en/docs",
+    "retrieved": "2026-12-23",
+    "license": "CC BY 4.0 data; free API non-commercial use only",
+    "terms": "https://open-meteo.com/en/terms",
+    "scope": "User-requested Earth weather, ten model options, optional comparison and three directional cloud layers; no automatic location transmission",
+    "validation": "Best Match and ECMWF: four live contract assertions each; seven local HTTP replay/injection cases; Android live site and directional-layer flow passed"
+  },
+  {
+    "id": "geonames-cities15000",
+    "provider": "GeoNames",
+    "origin": "https://download.geonames.org/export/dump/cities15000.zip",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://download.geonames.org/export/dump/readme.txt",
+    "retrieved": "2026-12-23",
+    "sourceSha256": "bb108d4016cc176d669fc7daa87f3d6fff8a9efd62d4e659b9df08d2a7e1abec",
+    "assetSha256": "f301f244eb36acfddb0700f42ad433e4bc9b91a9150dbdf43c42dcbc1014c8d4",
+    "records": 34306,
+    "scope": "Offline city lookup with approximate centre/elevation/timezone; derived selected-column dataset"
+  },
+  {
+    "name": "Phobos and Deimos numerical ephemerides",
+    "source": "NASA/JPL Horizons mar099",
+    "url": "https://ssd.jpl.nasa.gov/horizons/",
+    "retrieved": "2026-12-23",
+    "license": "Attributed numerical scientific facts; no reference-site code or dataset copied",
+    "coverage": "2026-01-01 <= UTC < 2028-01-01",
+    "method": "900-second geometric ICRF Mars-centred position/velocity tables, cubic Hermite interpolation",
+    "validation": "docs/MOONS.md",
+    "assets": [
+      {
+        "path": "core/src/main/resources/ephemerides/401.bin",
+        "sha256": "7af6a5aa9a9cfdf6d6467a6480d8ec6b4cca4c7dd78099c69d872f780f675a7a"
+      },
+      {
+        "path": "core/src/main/resources/ephemerides/402.bin",
+        "sha256": "23b2ae70cdacc1dbe1d5c99f4666005b6f00dfd324aa523587e4c5e68357caba"
+      }
+    ]
+  },
+  {
+    "name": "Mars Global Surveyor filtered radial magnetic-field map",
+    "source": "NASA MGS MAG/ER; Connerney et al. 2005",
+    "url": "https://mgs-mager.gsfc.nasa.gov/publications/pnas_102_42_connerney/data/pnas_102_42_connerney_data.html",
+    "retrieved": "2026-12-23",
+    "license": "Attributed original NASA numerical scientific data; independent renderer and mask",
+    "asset": "core/src/main/resources/ephemerides/mgs-dbr.bin",
+    "sha256": "1a05c84cf4531b9824a9ea59424cba5eb687454e985c09ce5a580a31ab25dac8",
+    "validation": "docs/MAGNETIC-MAP.md"
+  },
+  {
+    "id": "reference-mars-authorized",
+    "provider": "Planetary Events, derived from JPL DE421/IAU 2015 and NASA MGS",
+    "origin": "https://planetary-events.github.io/",
+    "retrieved": "2026-12-24",
+    "permission": "User confirmed reuse permission; docs/REUSE-PERMISSION.md",
+    "scope": "522-cell selection/masks; seasonal geometry; 14 key dates; approximate planning centres",
+    "provenance": [
+      "docs/reference-region.json",
+      "docs/reference-ephemeris.json"
+    ]
+  },
+  {
+    "id": "comea-campaign",
+    "provider": "COMEA via Planetary Events public relay; ntfy.comea.space",
+    "origin": "https://mars.comea.space/",
+    "scope": "Explicit live bulletin/alerts reads and private cached copy; no location transmission",
+    "contract": "docs/CAMPAIGN-CONTRACT.md",
+    "validation": "Four live bulletin assertions, three corrected ntfy-poll assertions; eight injected HTTP cases passed"
+  },
+  {
+    "id": "natural-earth-outline",
+    "provider": "Natural Earth",
+    "origin": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "license": "Public domain",
+    "scope": "Simplified outline distributed by Planetary Events; original Android map rendering"
+  }
+]

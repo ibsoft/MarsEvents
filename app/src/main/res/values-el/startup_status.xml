@@ -1,0 +1,4 @@
+<resources>
+    <string name="startup_internet_sign_in">Απαιτείται σύνδεση στο Wi-Fi για ενημέρωση των διαδικτυακών δεδομένων.</string>
+    <string name="startup_internet_offline">Δεν υπάρχει σύνδεση στο διαδίκτυο. Συνδεθείτε για ενημέρωση των δεδομένων.</string>
+</resources>

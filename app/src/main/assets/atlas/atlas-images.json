@@ -1,0 +1,88 @@
+{
+  "images": [
+    {
+      "id": "hubble",
+      "group": "polar",
+      "title": "North cap through the seasons",
+      "credit": "NASA, Phil James (Univ. Toledo), Todd Clancy (Space Science Inst., Boulder, CO), Steve Lee (Univ. Colorado)",
+      "date": "Hubble WFPC2 · October 1996–March 1997 · released 20 May 1997",
+      "caption": "Historical time series of northern cap recession. Images have different observing geometry; compare season and scale before interpreting apparent size. Not a current forecast.",
+      "source": "https://science.nasa.gov/asset/hubble/seasonal-changes-in-mars-north-polar-ice-cap/",
+      "file": "hubble.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/1997/05/STScI-01EVTAGAY3RM9RYSGJVKVT9184.jpg/jcr:content/renditions/3000x2250.jpg",
+      "sha256": "b2a485d94060acfd19d84b9223a36825cf20def462cbbca50f7020d0a247feb4"
+    },
+    {
+      "id": "north-image",
+      "group": "polar",
+      "title": "North polar relief",
+      "credit": "NASA/JPL/GSFC · PIA02053",
+      "date": "Released 23 June 1999",
+      "caption": "MOLA topography of the north polar region. Relief visualization, not a visible-light photograph or current ice-coverage map.",
+      "source": "https://science.nasa.gov/photojournal/north-polar-topography-mola/",
+      "file": "north-image.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02053/PIA02053.jpg",
+      "sha256": "435c253cfbd2c0859d00128230492b373dadb945200d8772137b14221988a683"
+    },
+    {
+      "id": "south-image",
+      "group": "polar",
+      "title": "South polar layered deposits",
+      "credit": "NASA/JPL/ASI/ESA/Univ. of Rome/MOLA Science Team/USGS · PIA09226",
+      "date": "Released 15 March 2007; MOLA data 1997–2001",
+      "caption": "Colour indicates elevation. The black boundary outlines mapped layered deposits. The polar dark circle indicates the limit of MARSIS coverage, not an open lake.",
+      "source": "https://science.nasa.gov/photojournal/upper-surface-of-icy-layers-covering-mars-south-polar-region/",
+      "file": "south-image.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia09/pia09226/PIA09226.jpg",
+      "sha256": "7f33a3bf0d59b87911d42aecc0bb78afcf779f769aed91ed0ba2599c3ce750ce"
+    },
+    {
+      "id": "spiders",
+      "group": "polar",
+      "title": "Southern spring dust fans",
+      "credit": "NASA/JPL/Univ. of Arizona · PIA09660",
+      "date": "Acquired 4 April 2007 · Ls 210.8°",
+      "caption": "HiRISE observation of fans on seasonal CO₂ ice. Small-scale structures require orbital imaging; this is a historical example.",
+      "source": "https://science.nasa.gov/photojournal/dust-fans-on-the-seasonal-carbon-dioxide-polar-cap/",
+      "file": "spiders.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia09/pia09660/PIA09660.jpg",
+      "sha256": "34619466f09772489d8dfcddf1e20a9548fdc74b9322cd14810f9595cde06097"
+    },
+    {
+      "id": "phobos",
+      "group": "moons",
+      "title": "Phobos and Stickney",
+      "credit": "NASA/JPL-Caltech/University of Arizona · PIA10368",
+      "date": "Acquired 23 March 2008 · MRO HiRISE · PSP_007769_9010",
+      "caption": "Colour combines blue-green, red and near-infrared channels, emphasizing surface differences. Stickney dominates the lower right. These spacecraft-scale details are not resolved in amateur Earth-based images.",
+      "source": "https://science.nasa.gov/photojournal/phobos-from-6800-kilometers-color/",
+      "file": "phobos.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia10/pia10368/PIA10368.jpg",
+      "sha256": "5c27054d5b498afdaa0022dacfc0c7255f0fb5d9f64c8fb650b31d03c053b9c9"
+    },
+    {
+      "id": "deimos",
+      "group": "moons",
+      "title": "Deimos in enhanced colour",
+      "credit": "NASA/JPL-Caltech/University of Arizona",
+      "date": "Acquired 21 February 2009 · MRO HiRISE",
+      "caption": "Enhanced colour emphasizes subtle surface differences. This is a spacecraft image, not natural naked-eye colour or a live view.",
+      "source": "https://science.nasa.gov/mars/moons/deimos/",
+      "file": "deimos.jpg",
+      "download": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/Deimos732X520.jpg?fit=clip&h=520&w=732",
+      "sha256": "037af47c42dd3309ca2537c1c181005883c917a3445bb2f787a5565d31123c80"
+    },
+    {
+      "id": "south-pits",
+      "group": "polar",
+      "title": "Pits in the southern residual cap",
+      "credit": "NASA/JPL/University of Arizona · PIA22870",
+      "date": "Acquired 20 August 2018 · MRO HiRISE",
+      "caption": "Residual carbon-dioxide ice erodes into pits often called Swiss-cheese terrain. Their growth does not by itself establish global climate change. Spacecraft-scale detail.",
+      "source": "https://science.nasa.gov/photojournal/the-changing-ice-cap-of-mars/",
+      "file": "south-pits.jpg",
+      "download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia22/pia22870/PIA22870.jpg",
+      "sha256": "3b0593a5b591ac9366ba5400c0d7aa2c552d7e88b197618b7696ae10f98f0876"
+    }
+  ]
+}

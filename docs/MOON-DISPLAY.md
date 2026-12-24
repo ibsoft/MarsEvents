@@ -1,0 +1,9 @@
+# Mars moon display and conditions charts — 2026-12-24
+
+The main optical/magnetic/schematic globe, fullscreen view and selected PNG/GIF/silent MP4 share the same Phobos/Deimos overlay. JPL mar099 900-second position/velocity tables remain the position source. A thread-safe shared immutable table cache avoids repeated loads. In-field points use the Mars angular radius and observer sky basis; occulted points are omitted from the main disk and hollow in the north-up/west-right inset. Tracks sample approximately one revolution from the original state tables with a frozen observer basis; they are illustrative trajectories, not fitted osculating orbits.
+
+Grey points use the reference's cylindrical shadow approximation (anti-solar, perpendicular distance <3390 km), with an independently calculated Mars-to-Sun vector. It ignores finite solar angular diameter, penumbra, irregular moon shapes and eclipse-contact precision. It must not be used as a contact-timing prediction. Original six held-out position benchmarks remain, and additional tests cover shadow side/radius and table coverage. No new physical accuracy claim is made.
+
+The schematic adds longitude labels and a highlighted central meridian. The weather explorer exposes every returned day/hour, including 23/25-hour local dates, unavailable model fields, site-zone/UTC axes, confidence-by-lead-time labels, and cloud/temperature/dew/surface-wind/pressure-level plots. Tapping or sliding selects an hour; an explicit button changes observing time. Full CSV remains, plus a shared-renderer PNG conditions chart. No extra network requests are triggered by chart navigation.
+
+Playback now has 1/3/7 local-night ranges and wraps to the chosen start, with 1/60/600/3600/21600× speeds. Export durations include 1/6/24/72/168 h; 72 sampled frames represent the selected interval, not continuous scientific event detection.

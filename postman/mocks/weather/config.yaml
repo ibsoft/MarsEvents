@@ -1,0 +1,11 @@
+version: 1
+id: 9671918b-8d13-43cb-85ba-1142a4d3ffb5
+name: mars-weather
+slug: mars-weather
+protocol: http
+port: 4500
+scenarios:
+  - name: default
+    path: ./default.js
+    default: true
+interceptRequests: true

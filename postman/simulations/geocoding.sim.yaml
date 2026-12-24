@@ -1,0 +1,7 @@
+simulation: marsevents-geocoding
+routing: path
+mocks:
+  - name: geocoding
+    routeKey: geocoding
+    origin: [geocoding-api.open-meteo.com]
+    path: postman/mocks/geocoding

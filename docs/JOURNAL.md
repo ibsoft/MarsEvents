@@ -1,0 +1,11 @@
+# Private observation journal
+
+Local sessions retain UTC time and site time zone, a site snapshot, Mars/event title, notes, tags, rating, immutable equipment text, cached weather or manually entered conditions, scientific snapshot/source and up to 12 photos. Search covers notes/tags/site/equipment; rating 4–5 is a favourites filter. Editing a redacted imported record does not attach the current site's coordinates.
+
+Photos are selected through Android's document picker, never broad storage access. Input is bounded at 20 MiB and 100 megapixels; decoding is sampled to approximately 2048 pixels on the longest side, EXIF orientation is applied, and output is fresh JPEG without original metadata, at most 4 MiB. Visible photo content may still be private. Originals are not modified. Private copies are removed when no saved session references them. Interrupted drafts may leave an orphan copy until the next successful journal save; no photo is shared automatically.
+
+CSV, PDF reports and versioned portable JSON operate on the filtered sessions. Site names/coordinates and photos are excluded by default; separate explicit toggles enable them. Free-text notes and visible photo content are not automatically anonymized. Reports show UTC/local times, equipment, conditions, notes, source snapshots and optional photo pages. Portable backups embed selected photo copies as base64; 32 MiB/1000-session bounds, strict schema/field validation, safe photo IDs, import preview, collision-copy IDs and metadata normalization apply. Existing sessions are never silently overwritten on import.
+
+The private index uses AtomicFile with a versioned schema, following current app storage rather than adding an unreviewed database dependency. This is a documented departure from the original aspirational Room architecture; future migrations must preserve IDs and snapshots. Android app sandbox protection is used; no independent database-encryption claim. OS cloud backup remains disabled.
+
+Verification: core redaction, round trip, CSV formula escaping, collision copies and unsafe-path/schema rejection tests pass. Native photo/EXIF, PDF rendering and portable-image round-trip checks are being run; do not infer completion from compilation alone.

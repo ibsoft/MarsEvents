@@ -1,0 +1,4 @@
+GeoNames cities15000, retrieved 2026-12-23. https://www.geonames.org/
+Data: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Source: https://download.geonames.org/export/dump/cities15000.zip
+Adaptation: selected columns, population sorting, elevation fallback to DEM/zero. Approximate city centres, not observatory locations. Verify coordinates, elevation and time zone.

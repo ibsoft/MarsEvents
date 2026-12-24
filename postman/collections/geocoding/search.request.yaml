@@ -1,0 +1,12 @@
+$kind: http-request
+name: Athens place search contract
+method: GET
+url: "https://geocoding-api.open-meteo.com/v1/search?name=Athens&count=8&language=en&format=json"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('HTTP 200',()=>pm.response.to.have.status(200));
+      const j=pm.response.json();
+      pm.test('Bounded results',()=>pm.expect(j.results.length).to.be.within(1,8));
+      pm.test('Athens fixture with IANA zone',()=>pm.expect(j.results.some(x=>x.country_code==='GR'&&x.timezone==='Europe/Athens'&&x.latitude>37&&x.latitude<39)).to.be.true);
+      pm.test('Finite coordinate and elevation fields',()=>j.results.forEach(x=>{pm.expect(Number.isFinite(x.latitude)&&Number.isFinite(x.longitude)&&Number.isFinite(x.elevation)).to.be.true;}));

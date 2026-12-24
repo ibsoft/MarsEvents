@@ -1,0 +1,18 @@
+purpose:
+  stands_in_for: Public COMEA relay and ntfy poll
+  unblocks: Native campaign client error handling without publishing or subscribing
+assumptions:
+  - id: bulletin-contract
+    status: supported
+    claim: The observed relay returns dated day levels and a consistent polar-map grid.
+    reason: Four live Postman assertions passed on 2026-12-24.
+    verification: Saved bulletin request; live public response. Not a guarantee of future availability.
+    source: postman/collections/campaign/bulletin.request.yaml
+    updated_at: '2026-12-24'
+  - id: owner-mock
+    status: unknown
+    claim: An owner-published mock may exist.
+    reason: CLI is signed out; owner-workspace mock search was skipped.
+    verification: Local replay uses the recorded live bulletin; injected failures and alert text are synthetic.
+    source: docs/CAMPAIGN-CONTRACT.md
+    updated_at: '2026-12-24'

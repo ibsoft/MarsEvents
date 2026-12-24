@@ -1,0 +1,85 @@
+{
+  "reviewed": "2026-12-24",
+  "chapters": [
+    {
+      "id": "observe",
+      "title": "Telescope checklist",
+      "summary": "Cap edges, bright remnants, clouds and dust: repeat observations reveal change.",
+      "body": "Start with the bright polar cap: record its apparent width, shape and any uneven edge. Compare images at similar central meridians and allow for the changing tilt of Mars. A cap can look smaller because it is tipped away, even without physical retreat. A bright atmospheric hood can hide the surface.\n\nDuring northern cap recession, look for the bright Olympia remnant and the dark separation traditionally called Rima Borealis. During southern recession, watch for detached bright patches including Novus Mons, the Mountains of Mitchel. These are challenging, conditional targets, not guaranteed features in every telescope. Olympia's historical bright patch is not identical to the mapped Olympia Undae dune field.\n\nWatch for changes in nearby dark terrain, white haze and yellowish dust. Use a time series to distinguish persistent surface frost from moving clouds. Tiny araneiform channels, individual dunes, ice pits and exposed layers are spacecraft-image targets, not details an amateur telescope can resolve.",
+      "sources": [
+        "https://britastro.org/section_information_/mars-section-overview/special-features-for-observation",
+        "https://britastro.org/section_information_/mars-section-overview/section-programme"
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Make observations comparable",
+      "summary": "Record geometry and processing, not just a beautiful picture.",
+      "body": "Observe when Mars is high above your horizon and the air is steady. Check the disk diameter and pole tilt in the observing tools. A favourable season alone does not ensure a useful view: the pole may face away, be in darkness, or be hidden by clouds and dust.\n\nCompare colour channels or filters. Blue can strengthen the contrast of white clouds; red commonly makes dark surface markings easier to follow through haze. Do not interpret a bright patch in one channel as proof of exposed ice. Camera orientation, sharpening, saturation and overexposure can create false cap edges.\n\nFor each observation save UTC, observing site, instrument, filter or camera, seeing, transparency, disk diameter, central meridian, polar tilt and solar longitude Ls. Keep unsharpened data. Repeat across nights and Martian years. Measure cap size only when its edge is well defined; record uncertainty and a cloud-obscured cap as unmeasurable.",
+      "sources": [
+        "https://britastro.org/2014/using-a-blue-filter-to-observe-the-white-clouds-on-mars",
+        "https://old.astroleague.org/files/u220/How_to_use_the_ALPO_Form.pdf"
+      ]
+    },
+    {
+      "id": "ices",
+      "title": "Two kinds of ice, two different caps",
+      "summary": "Seasonal carbon dioxide overlays longer-lived water-ice reservoirs.",
+      "body": "Both poles exchange carbon dioxide with the atmosphere during the annual cycle. In winter, carbon dioxide freezes onto the cold surface. Returning spring sunlight drives sublimation: solid changes directly to gas, rather than forming ordinary meltwater streams.\n\nThe north's exposed summer residual cap is predominantly water ice. At the south, a residual carbon-dioxide-ice cover survives above much larger water-ice-rich layered deposits. Seasonal frost, the summer residual cap and the underlying geological deposits are different things; their boundaries must not be used interchangeably.\n\nPolar hoods are clouds in the atmosphere, not the solid cap itself. Surface frost and cloud can both appear white. The atlas maps show historical terrain and selected observations, not a live snow-cover product.",
+      "sources": [
+        "https://www.esa.int/ESA_Multimedia/Images/2011/08/Mars_northern_polar_regions",
+        "https://science.nasa.gov/resource/seasonal-processes-omega-sublimation/",
+        "https://science.nasa.gov/photojournal/upper-surface-of-icy-layers-covering-mars-south-polar-region/"
+      ]
+    },
+    {
+      "id": "layers",
+      "title": "Layered deposits and climate",
+      "summary": "Ice and dust preserve a record of changing deposition and erosion.",
+      "body": "The polar plateaus contain stacked ice-rich layers, exposed in trough walls and scarps. Differences in dust content and texture help scientists reconstruct past climates. A visible layer is not automatically one Martian year: deposition, erosion and interruptions complicate the record.\n\nSpiral troughs and large chasmata provide views into this landscape. Winds interacting with slopes and ice contribute to its evolution. Orbital images and laser altimetry reveal structure that Earth-based observing cannot resolve.\n\nMOLA measures surface height. Radar sounding probes subsurface interfaces. A published MARSIS analysis found south polar layered deposits more than 3.7 km thick in places and an ice volume equivalent to roughly 11 m of water spread over Mars. These are regional scientific estimates, not the thickness of the bright residual cap everywhere.",
+      "sources": [
+        "https://pubs.usgs.gov/sim/3177/sim3177_pamphlet.pdf",
+        "https://science.nasa.gov/photojournal/upper-surface-of-icy-layers-covering-mars-south-polar-region/"
+      ]
+    },
+    {
+      "id": "jets",
+      "title": "Spring jets, fans and spiders",
+      "summary": "Read the seasonal south polar surface in spacecraft images.",
+      "body": "Sunlight returning to seasonal carbon-dioxide ice can produce gas beneath the ice. Gas escaping through openings can carry dark material onto the bright surface. Winds spread deposits into fans; changing fan direction records changing winds, not movement of the underlying bedrock.\n\nAraneiform terrain is a network of branching channels often nicknamed spiders. The name describes a shape, not an organism. These channels and seasonal fans are related scientific subjects but are not the same object. Look for repeated orbital coverage of the same location to investigate seasonal development.\n\nThe atlas fan ROI marks the centre of HiRISE observation PSP_003180_0945, at 85.4°S, 104.1°E. Acquired 4 April 2007 at Ls 210.8°, it provides a historical southern-spring example. The point marker is not a measured boundary or a prediction of activity today.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/dust-fans-on-the-seasonal-carbon-dioxide-polar-cap/",
+        "https://science.nasa.gov/resource/dry-ice-on-mars/"
+      ]
+    },
+    {
+      "id": "cycle",
+      "title": "Atmosphere and the seasonal cycle",
+      "summary": "The poles exchange material with the rest of Mars.",
+      "body": "Freezing and sublimating carbon dioxide alter atmospheric mass and contribute to the annual surface-pressure cycle. Pressure also changes with elevation, local weather and daily thermal tides, so a pressure measurement is not a direct measurement of cap area.\n\nWater vapour released from exposed northern ice participates in atmospheric transport and cloud formation. Seasonal winds move dust, which affects both the atmosphere and the brightness and heating of icy surfaces. Regional dust events can obscure the cap and complicate comparisons.\n\nLs measures Mars' orbital position: 0° begins northern spring, 90° summer, 180° autumn and 270° winter. The south has the opposite season. Mars' eccentric orbit makes these intervals unequal in elapsed time; seasonal tendencies are not a daily forecast.",
+      "sources": [
+        "https://science.nasa.gov/resource/pressure-cycles-on-mars/",
+        "https://doi.org/10.1007/s11214-024-01092-z"
+      ]
+    },
+    {
+      "id": "radar",
+      "title": "What remains uncertain",
+      "summary": "Strong radar reflections do not establish liquid lakes.",
+      "body": "Some bright reflections beneath the southern deposits have been interpreted as liquid brines. Other work finds that clays or other materials can reproduce strong radar returns under cold conditions. Radar brightness alone does not identify a unique substance. This remains an interpretation problem; the atlas does not mark confirmed underground lakes.\n\nSurface photographs, topography, spectra and radar each answer different questions. Their footprint, spatial resolution, season and viewing geometry differ. Compare the original scientific products before combining them into a single claim. Missing observations near the pole are shown as missing data, never filled with invented terrain.",
+      "sources": [
+        "https://www.nasa.gov/missions/mars-reconnaissance-orbiter/clays-not-water-are-likely-source-of-mars-lakes/",
+        "https://mars.asu.edu/data/mola_color/"
+      ]
+    },
+    {
+      "id": "pits",
+      "title": "Pits in the southern residual cap",
+      "summary": "Small-scale erosion exposes older surfaces.",
+      "body": "The southern residual cap contains dry ice layered with dust and water ice. Pits in its upper dry-ice sheet enlarge and expose older material beneath, probably water ice. The resulting appearance is often described as Swiss-cheese terrain.\n\nCompare repeated orbital images with similar illumination and scale to study pit-wall retreat. A single oblique or differently lit picture can exaggerate apparent changes. Local erosion and deposition do not establish that the entire Martian climate is warming.\n\nThese pits are not accessible to Earth-based amateur resolution. In a telescope, monitor the overall residual cap and its surrounding contrast; use the gallery for the detailed geological structure.",
+      "sources": [
+        "https://science.nasa.gov/photojournal/the-changing-ice-cap-of-mars/"
+      ]
+    }
+  ]
+}

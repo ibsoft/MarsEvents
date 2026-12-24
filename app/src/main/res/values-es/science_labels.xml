@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="science_entry">Ciencia, estaciones y aterrizajes de Marte</string>
+  <string name="science_explore_title">Explorar Marte</string>
+  <string name="science_library_tab">Biblioteca científica</string>
+  <string name="science_seasons_tab">Estaciones</string>
+  <string name="science_polar_tab">Casquetes polares</string>
+  <string name="science_moons_tab">Satélites</string>
+  <string name="science_landings_tab">Aterrizajes</string>
+  <string name="science_about_tab">Acerca de</string>
+  <string name="science_library_title">Biblioteca científica de Marte</string>
+  <string name="science_intro">Guía documentada y sin conexión de Marte y la ciencia de sus herramientas. Revisada el 24 dic 2026. La investigación continúa; consulte las fuentes de cada capítulo para las pruebas completas.</string>
+  <string name="science_search">Buscar en todos los capítulos</string>
+  <string name="science_clear">Borrar</string>
+  <string name="science_count">%1$d capítulos</string>
+  <string name="science_failed">No se pudo abrir la biblioteca incluida.</string>
+  <string name="science_no_match">No hay capítulos coincidentes. Pruebe hielo, metano, sol, atmósfera o aurora.</string>
+  <string name="science_read_arrow">Leer capítulo →</string>
+  <string name="science_read">Leer capítulo</string>
+  <string name="science_collapse">Contraer capítulo</string>
+  <string name="science_sources">Fuentes científicas</string>
+  <string name="science_chapter_title">Capítulo científico</string>
+  <string name="science_download_guide">Descargar guía científica completa · Markdown</string>
+  <string name="science_download_json">Descargar biblioteca científica · JSON</string>
+  <string name="science_download_chapter">Descargar capítulo · Markdown</string>
+  <string name="science_download_short">Descargar capítulo</string>
+  <string name="science_guide_heading">Guía científica de MarsEvents</string>
+  <string name="science_reviewed">Revisado %1$s</string>
+  <string name="atlas_title">El atlas polar</string>
+  <string name="atlas_polar_subtitle">Hielo • clima • lugares por explorar</string>
+  <string name="atlas_moon_subtitle">Dos pequeños mundos • un sistema extraordinario</string>
+  <string name="atlas_map_tab">Mapa y regiones</string>
+  <string name="atlas_observe_tab">Observar</string>
+  <string name="atlas_science_tab">Ciencia</string>
+  <string name="atlas_images_tab">Imágenes</string>
+  <string name="atlas_downloads_tab">Descargas</string>
+  <string name="atlas_failed">No se pudo abrir el atlas sin conexión.</string>
+  <string name="atlas_search">Buscar capítulos del atlas</string>
+  <string name="atlas_count">%1$d capítulos · revisados el 24 dic 2026</string>
+  <string name="atlas_no_match">No hay capítulos coincidentes. Pruebe hielo, cráter, órbita, nube o polvo.</string>
+  <string name="atlas_take_science">Lleve la ciencia consigo</string>
+  <string name="atlas_download_intro">Guarde capítulos sin conexión, imágenes con créditos y metadatos de fuentes. El archivo completo incluye todas las imágenes de esta sección; el polar también incluye ambos mapas anotados y coordenadas de regiones.</string>
+  <string name="atlas_download_zip">Descargar atlas completo · ZIP</string>
+  <string name="atlas_download_guide">Descargar guía científica · Markdown</string>
+  <string name="atlas_download_json">Descargar datos de capítulos · JSON</string>
+</resources>

@@ -1,0 +1,11 @@
+version: 1
+id: 744b6c23-f21d-4c69-a94a-1bc8666aa756
+name: nasa-rovers
+slug: nasa-rovers
+protocol: http
+port: 4503
+scenarios:
+  - name: default
+    path: ./default.js
+    default: true
+interceptRequests: true

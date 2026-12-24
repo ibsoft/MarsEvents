@@ -1,0 +1,10 @@
+MarsEvents polar and moon atlas — reviewed 24 December 2026
+
+Scientific guide prose and cartographic presentation: IBSoft / Ioannis A. Bouhras.
+NASA/JPL imagery: credits, source URLs, dates and checksums are recorded in atlas-images.json. Preserve these credits when sharing. Source products are historical, not live feeds. NASA/JPL media policy: https://www.jpl.nasa.gov/jpl-image-use-policy/ . No affiliation or endorsement implied.
+Hubble credits: NASA, Phil James (Univ. Toledo), Todd Clancy (Space Science Inst., Boulder, CO), Steve Lee (Univ. Colorado).
+MOLA terrain: NASA Mars Global Surveyor / MOLA; ASU distribution, USGS source mapping. Source https://mars.asu.edu/data/mola_color/ . USGS metadata: https://astrogeology.usgs.gov/search/map/mars_mgs_mola_global_color_shaded_relief_463m . Public-domain scientific map data. Derivation, source-tile hashes and coverage are in map-provenance.json.
+ROI centres: USGS Gazetteer of Planetary Nomenclature, modern MOLA planetocentric east-positive coordinates, plus NASA HiRISE observation centre. Point markers are not feature footprints, predicted active areas, or current cap outlines. Mars coordinates must not be interpreted as Earth GPS.
+Maps encode elevation, not visible surface colour or ice abundance. Missing polar coverage above 88 degrees is masked. Image zoom cannot add scientific resolution. Tiny pits, dunes, channels, layers and moon surface features are spacecraft-scale targets.
+Science chapter URLs identify evidence and further reading. Summaries distinguish established observations, models and unresolved interpretations. This curated guide is not an exhaustive research catalogue. Seasonal notes are tendencies, not daily forecasts.
+The ZIP contains full bundled JPEG bytes. Source-image links in atlas-images.json may offer other resolutions. Moons and polar atlases share the image metadata catalogue; each archive includes only its own section's images.

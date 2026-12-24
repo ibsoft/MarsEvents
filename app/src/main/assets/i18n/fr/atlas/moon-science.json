@@ -1,0 +1,67 @@
+{
+  "reviewed": "2026-12-24",
+  "chapters": [
+    {
+      "id": "phobos",
+      "title": "Phobos · le satellite intérieur",
+      "summary": "Un monde irrégulier et meurtri, dominé par le cratère Stickney.",
+      "body": "Phobos mesure environ 27 × 22 × 18 km. Stickney, large d’environ 9 km, domine un côté. Cratères, sillons et matériaux meubles révèlent une longue histoire d’impacts. Sa seule couleur sombre n’établit ni une composition précise ni une origine astéroïdale.\n\nIl ne possède pas d’atmosphère substantielle. Les matériaux fins se réchauffent et se refroidissent vite, créant de forts écarts de température entre jour et nuit. Les images montrent blocs et pentes ; ce sont des détails à l’échelle des sondes, pas des cibles pour les télescopes terrestres.\n\nL’évolution par les marées rapproche Phobos de Mars. La NASA indique une dérive d’environ 1.8 m par siècle ; une fragmentation en anneau ou un impact éventuel se situe à l’échelle de dizaines de millions d’années. Ce sont des scénarios de modèles, pas une collision datée. Asaph Hall a découvert Phobos en 1877 ; son nom évoque la peur.",
+      "sources": [
+        "https://science.nasa.gov/mars/moons/phobos/"
+      ]
+    },
+    {
+      "id": "deimos",
+      "title": "Déimos · le satellite extérieur",
+      "summary": "Un satellite plus petit, d’aspect relativement lisse et poussiéreux.",
+      "body": "Déimos mesure environ 15 × 12 × 11 km. Il reste irrégulier et cratérisé, mais les débris comblent partiellement les dépressions et adoucissent son aspect par rapport à Phobos. Sa faible gravité permet aux éjectas de quitter le sol ; certains peuvent rester en orbite martienne puis se redéposer.\n\nSa surface est sombre et couverte de régolithe. Les ressemblances avec des matériaux d’astéroïdes sombres sont des indices, pas une preuve définitive d’origine. Ses plus grands cratères ne font que quelques kilomètres. Les sondes révèlent une texture inaccessible aux images amateurs terrestres.\n\nAsaph Hall a découvert Déimos en 1877. Son nom est associé à l’effroi. Il circule plus loin de Mars que Phobos et met un peu plus d’un jour terrestre à accomplir une orbite.",
+      "sources": [
+        "https://science.nasa.gov/mars/moons/deimos/"
+      ]
+    },
+    {
+      "id": "orbits",
+      "title": "Orbites, rotation et perspective",
+      "summary": "Distinguer les valeurs orbitales descriptives des éphémérides précises.",
+      "body": "Le demi-grand axe orbital moyen de Phobos est d’environ 9375 km depuis le centre de Mars, avec une période d’environ 7.65 heures. Déimos orbite à environ 23457 km en 30.3 heures. Les distances depuis le centre ne sont pas des altitudes au-dessus de la surface. Les deux suivent des trajectoires presque circulaires et proches de l’équateur, en présentant globalement la même face à Mars.\n\nPhobos tourne autour de Mars plus vite que la planète ne tourne sur elle-même ; son mouvement apparent dans le ciel martien diffère donc de celui de Déimos. Depuis la Terre, la séparation projetée change continuellement ; l’élongation maximale aide à rechercher un satellite faible près de Mars brillante.\n\nLe planificateur existant utilise ses données JPL documentées dans les dates prises en charge. Les nombres arrondis de ce chapitre sont pédagogiques et ne doivent pas servir à calculer des positions ou des horaires précis.",
+      "sources": [
+        "https://ssd.jpl.nasa.gov/sats/elem/",
+        "https://science.nasa.gov/mars/moons/"
+      ]
+    },
+    {
+      "id": "origin",
+      "title": "Origines et exploration",
+      "summary": "Les modèles de capture et de formation par débris restent étudiés.",
+      "body": "Deux grandes idées sont la capture de matériaux astéroïdaux et la formation à partir de débris produits autour de Mars, notamment lors d’un grand impact. Spectres de surface, densités et propriétés orbitales imposent différentes contraintes. Aucune photographie couleur ne tranche à elle seule.\n\nLe programme Martian Moons eXploration de la JAXA vise à étudier Phobos par télédétection, investigations de surface et retour d’échantillons, et à observer Déimos. Les échantillons peuvent tester la composition et l’histoire de formation autrement que les seules images. Ce chapitre décrit des objectifs scientifiques, sans affirmer que des échantillons sont déjà revenus ; consultez la mission pour ses étapes actuelles.\n\nDes matériaux éjectés de Mars peuvent aussi atteindre ses satellites. Cette possibilité les rend intéressants pour l’ensemble du système martien, mais complique l’interprétation d’un petit échantillon de surface.",
+      "sources": [
+        "https://www.mmx.jaxa.jp/science/",
+        "https://www.isas.jaxa.jp/en/missions/spacecraft/current/mmx.html",
+        "https://planetb.sci.isas.jaxa.jp/aqua/pages/research.html"
+      ]
+    },
+    {
+      "id": "moon-observing",
+      "title": "Observer les satellites",
+      "summary": "Attendre des points faibles près d’une planète éblouissante, pas des paysages résolus.",
+      "body": "Utilisez le planificateur pour choisir une date prise en charge et une heure offrant une séparation projetée utile. Bonne transparence, turbulence faible et réduction de l’éblouissement sont importantes. Une position prévue ne garantit pas une détection ; instrument, luminosité du ciel et exposition influencent le résultat.\n\nUtilisez une série d’images et comparez les points candidats au mouvement prévu. Reflets, diffraction et étoiles d’arrière-plan peuvent imiter un satellite sur une seule image. Conservez heure de capture, orientation et échelle. Évitez les fausses détections dues à Mars saturée ou à un traitement excessif.\n\nDes engins sur Mars ont enregistré les satellites passant devant le Soleil. Ces observations proviennent du sol martien ; ce ne sont pas des transits solaires visibles depuis la Terre. Les photographies de la galerie sont également des vues de sondes : leurs détails ne sont pas attendus au télescope amateur.",
+      "sources": [
+        "https://ssd.jpl.nasa.gov/sats/orbits.html",
+        "https://science.nasa.gov/photojournal/martian-eclipses-deimos-and-phobos/"
+      ]
+    },
+    {
+      "id": "grooves",
+      "title": "Sillons, régolithe et structure interne",
+      "summary": "Phobos, laboratoire de géologie des petits corps.",
+      "body": "De longs sillons et des chaînes de dépressions sont bien visibles sur Phobos. Les explications proposées incluent les contraintes de marée et des matériaux se déplaçant ou impactant la surface. La morphologie est observée ; son interprétation n’est pas définitivement établie.\n\nLes modèles de fractures de marée étudient la réponse de l’intérieur et d’une couche externe plus cohésive aux forces de Mars. D’autres privilégient les débris d’impacts. Les familles de sillons peuvent avoir des histoires distinctes ; leur présence ne doit donc pas être présentée comme un compte à rebours précis avant fragmentation.\n\nL’angle de phase modifie la visibilité des reliefs peu prononcés. Une tache brillante peut venir de l’éclairage ou de la texture autant que de la composition. Combinez images, gravité, spectres et observations thermiques pour contraindre la porosité interne et les propriétés du régolithe.",
+      "sources": [
+        "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Mars_Express_tracks_the_phases_of_Phobos",
+        "https://www.nasa.gov/solar-system/mars-moon-phobos-is-slowly-falling-apart/"
+      ]
+    }
+  ],
+  "language": "fr",
+  "translation_source": "en",
+  "translation_reviewed": "2026-12-24"
+}
